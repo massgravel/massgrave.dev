@@ -23,28 +23,28 @@ import TabItem from '@theme/TabItem';
 
 **Windows Server 2025**
 
-Build - 26100.33828 (November 2026)
+Build - 26100.34034 (December 2026)
 
 | Language            | Arch | Link |
 |:--------------------|:-----|:---|
-| Czech               | x64  | [cs-cz_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/33HQgzj/)|
-| German              | x64  | [de-de_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/EEkySUt/)|
-| English             | x64  | [en-us_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/SX9A9G9/)|
-| Spanish             | x64  | [es-es_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/WNWLPw9/)|
-| French              | x64  | [fr-fr_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/rFfzaNW/)|
-| Hungarian           | x64  | [hu-hu_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/w4dwuvQ/)|
-| Italian             | x64  | [it-it_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/G4gXM7Y/)|
-| Japanese            | x64  | [ja-jp_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/umktGVw/)|
-| Korean              | x64  | [ko-kr_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/BzjwvGS/)|
-| Dutch-Netherlands   | x64  | [nl-nl_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/FZkM7kG/)|
-| Polish              | x64  | [pl-pl_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/rXAi6qH/)|
-| Portuguese-Brazil   | x64  | [pt-br_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/7CDTUJ7/)|
-| Portuguese-Portugal | x64  | [pt-pt_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/XhDJNDd/)|
-| Russian             | x64  | [ru-ru_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/zTz4ZBP/)|
-| Swedish             | x64  | [sv-se_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/zHAKPkL/)|
-| Turkish             | x64  | [tr-tr_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/QNPT2z9/)|
-| Chinese-Simplified  | x64  | [zh-cn_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/SMV5uKi/)|
-| Chinese-Traditional | x64  | [zh-tw_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso](https://zerofs.link/f/rLu6g9M/)|
+| Czech               | x64  | [cs-cz_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/aypWxoQC4GpcOh210ne_MGpeqxt6aF6IwaLaSrly3Ptt2Gc/)|
+| German              | x64  | [de-de_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/YNpAjYGd-LFVuRPzPINziFFZxnZdQk_zuQpbA5i0xuCQB8U/)|
+| English             | x64  | [en-us_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/lRcevRJrcZ732gCq4PiW7dyny5yRAIofg7y7msmaxJVWJ7U/)|
+| Spanish             | x64  | [es-es_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/hErdJrCNkn9DIJNa2xueU9YKNm8uLFODsgMQk8qH9FdVi5U/)|
+| French              | x64  | [fr-fr_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/KV1fINleUiMwn-QzUh6JqHqnv3nRWKBCVpsys1vVUrdiQhU/)|
+| Hungarian           | x64  | [hu-hu_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/ZpXCLxqnK0nLUoWMu4Hrksiq5EQl2ru1VoN292FiU-pExn0/)|
+| Italian             | x64  | [it-it_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/J6DeNwXzUmudSj7iGXWsoKzB1om7M64zxp0hAKntQiPFoYE/)|
+| Japanese            | x64  | [ja-jp_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/_9aSKHEpib0_SklxCp1lp3bHMq3jUnSMdM5MgAeIKgtYc3Y/)|
+| Korean              | x64  | [ko-kr_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/sswwrmZCtg6Okii2jrUsIBizI6Hu8jx5NqLPB2eXr1eYsoA/)|
+| Dutch-Netherlands   | x64  | [nl-nl_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/dj7N2grclW51V7advuPTbYwmMe5mctFYu9urKiPJQvL-L9w/)|
+| Polish              | x64  | [pl-pl_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/P1BLYu19oy1ejL8yq2_OU5ocKbK0Q2jAorDhm7sfJe_pFBY/)|
+| Portuguese-Brazil   | x64  | [pt-br_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/qzY9615pFStWi9RY_idWnOkbkYQUFVwrXkj8zA_NZD4WQn8/)|
+| Portuguese-Portugal | x64  | [pt-pt_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/e8UWa2YS2MG6qJpj3Jl7CnuLfFSp5xx7k0xb-anw-xagEek/)|
+| Russian             | x64  | [ru-ru_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/7ke_N3UpdM_kuKwE2mInG3BDPJjVvSsfYjNGogn1vFxy5tE/)|
+| Swedish             | x64  | [sv-se_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/AHBAIwNwTdAR9NN1BnnaWESU88msrOoQ-QdYOwFZjXBKZ8g/)|
+| Turkish             | x64  | [tr-tr_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/_1I9WcNiwfxewosW2SAGokSzVVJmhtykcQ0_WXa5kQC8meE/)|
+| Chinese-Simplified  | x64  | [zh-cn_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/DGOQ0oVm8zij7rsn0ulav_z3183zYZfSATtKr1XQFZkJ5EM/)|
+| Chinese-Traditional | x64  | [zh-tw_windows_server_2025_updated_dec_2026_x64_dvd_fb0e1986.iso](https://zerofs.link/f/bjbQdhlseokeDjze2xXGoAhc_iZbnCk9cqazSXMsG7ua41o/)|
 
 </TabItem>
 
@@ -52,28 +52,28 @@ Build - 26100.33828 (November 2026)
 
 **Windows Server 2022**
 
-Build - 20348.5873 (November 2026)
+Build - 20348.6019 (December 2026)
 
 | Language            | Arch | Link                                                                                                                                                           |
 |:--------------------|:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Czech               | x64  | [cs-cz_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/SKNRqs5/)|
-| German              | x64  | [de-de_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/iCkHYmz/)|
-| English             | x64  | [en-us_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/ECxczqJ/)|
-| Spanish             | x64  | [es-es_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/LKCvyns/)|
-| French              | x64  | [fr-fr_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/B4D54pU/)|
-| Hungarian           | x64  | [hu-hu_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/6ZLdw6R/)|
-| Italian             | x64  | [it-it_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/wwtLiA2/)|
-| Japanese            | x64  | [ja-jp_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/t96TX8K/)|
-| Korean              | x64  | [ko-kr_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/3e8X6Bd/)|
-| Dutch-Netherlands   | x64  | [nl-nl_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/bMFFNKq/)|
-| Polish              | x64  | [pl-pl_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/XyUYTna/)|
-| Portuguese-Brazil   | x64  | [pt-br_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/DwtxYng/)|
-| Portuguese-Portugal | x64  | [pt-pt_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/wkkhjCc/)|
-| Russian             | x64  | [ru-ru_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/utbULiV/)|
-| Swedish             | x64  | [sv-se_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/cbnpZNF/)|
-| Turkish             | x64  | [tr-tr_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/RpG9GR9/)|
-| Chinese-Simplified  | x64  | [zh-cn_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/dAZNLYA/)|
-| Chinese-Traditional | x64  | [zh-tw_windows_server_2022_updated_nov_2026_x64_dvd_2fd3d7d1.iso](https://zerofs.link/f/mTiRzMP/)|
+| Czech               | x64  | [cs-cz_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/_FzdnP-n79XN-v7NZgpIDosZ24m2CPUdAk6RwuTKmIYmdOo/)|
+| German              | x64  | [de-de_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/XbNioETZvR-fXzjIE8GBlYI9I4eJRupguntRHYQQxK48HlY/)|
+| English             | x64  | [en-us_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/SNIhWIjaK_hvPw712shNSb0FOa5j3GfJq_0P8HVoUDDeSN8/)|
+| Spanish             | x64  | [es-es_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/TkytC1Q8WLwdWJrqzMFUd3i0UcYOSIbWVJZ0aoVUVmQVEGU/)|
+| French              | x64  | [fr-fr_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/mljrB1PsX54EdBhBOfGlN3vLjJLILOAVLOIeS1p9LvYfpZY/)|
+| Hungarian           | x64  | [hu-hu_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/5MpuuRDONyhwaeSHGWKo4bHGCEqDLiRx2fw4jD6FWviaVMU/)|
+| Italian             | x64  | [it-it_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/gjYrY3P9y7HnABzuXDUZI7sRk2f5YkKcwDlS4OWdnTG7-1A/)|
+| Japanese            | x64  | [ja-jp_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/x4QvNvYLW6ZfMe2MYZB6oEaJJNS1CmXO-zOMMqNi7gKcPUk/)|
+| Korean              | x64  | [ko-kr_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/o9SNc8cbOGgE6kG2c-z70nP27Y7oLbgYyszRcUcYws3go6c/)|
+| Dutch-Netherlands   | x64  | [nl-nl_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/z0QYxpnGElbXL6rsb_jhbjZlRbrvE_IAQuUy67027V-kEtY/)|
+| Polish              | x64  | [pl-pl_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/yUOOKAPkAZIg7uaormaSbl-OBJuVZQtOcO23Q7DUt7D_090/)|
+| Portuguese-Brazil   | x64  | [pt-br_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/mI1mxQOxavdLFJTIoop-m9H9jo40jQLCye1Ck9-YSwzTAOM/)|
+| Portuguese-Portugal | x64  | [pt-pt_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/s1RHJRHS4CNj-IFSy9Z5TnuT0MIJiSdcB2AL6f-Mghec7ek/)|
+| Russian             | x64  | [ru-ru_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/5hEYpRG1CJykRX0P-O8viBKmb4sG56jU-mfwKtuKeLjfWTM/)|
+| Swedish             | x64  | [sv-se_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/NkBwWgN8KmVbafpWCnPat29Up4T-obEg7zjd-D3ZcioH3J0/)|
+| Turkish             | x64  | [tr-tr_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/YPF-P41rW-TZsqFrj4ozOGRocWi1UYpbNgJXC0i2Ux0MKeA/)|
+| Chinese-Simplified  | x64  | [zh-cn_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/5tncijOEtVNkKt9LvF6kGTXC9Eiv1lfhdZg2r3Zu0g_DaNk/)|
+| Chinese-Traditional | x64  | [zh-tw_windows_server_2022_updated_dec_2026_x64_dvd_951abccf.iso](https://zerofs.link/f/ys9s9Ju7kXZIlql5lBvWI8vMkXbKwrXpakhqHsKDg6otVUk/)|
 
 </TabItem>
 
@@ -116,29 +116,29 @@ The below file is a **full** ISO image.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x64  | [en_windows_server_2016_vl_x64_dvd_11636701.iso (Buzzheavier)](https://buzzheavier.com/8z7837t3v61l)<br/>[en_windows_server_2016_vl_x64_dvd_11636701.iso (ZeroFS)](https://zerofs.link/f/YD3cir6nwC6pBKTgTzzy5S6FFCcPqtnJ-bkKOBW2ziTCGl0/) |
+| English  | x64  | [en_windows_server_2016_vl_x64_dvd_11636701.iso (Buzzheavier)](https://buzzheavier.com/8z7837t3v61l)<br/>[en_windows_server_2016_vl_x64_dvd_11636701.iso (ZeroFS)](https://zerofs.link/f/wECzdZQbe12AVS6ktb0V-HcFmelENHiLyn32abFD-mjtTnU/) |
 
 The files below are **DVP patches** that use the above ISO image as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language            | Arch | Link |
 |:--------------------|:-----|:---|
-| Chinese-Simplified  | x64  | [cn_windows_server_2016_vl_x64_dvd_11636695.dvp](https://zerofs.link/f/3vJHf4vBK7-HVnlkYAmNCgUTx73NPt2qGDv8uhHTr20GujE/) |
-| Czech               | x64  | [cs_windows_server_2016_vl_x64_dvd_11636699.dvp](https://zerofs.link/f/ldrtU-69OnYRegrDT4mu_Qzt7u1L_oeNW6KXD_lZhrkZxew/) |
-| Chinese-Traditional | x64  | [ct_windows_server_2016_vl_x64_dvd_11636717.dvp](https://zerofs.link/f/M_4yM4eEXWjdUN4fLbifNwdcpizToO80gNvCusx6ma6hnoA/) |
-| German              | x64  | [de_windows_server_2016_vl_x64_dvd_11636696.dvp](https://zerofs.link/f/xsboVSkMn4Lg4gyXFTqFQogIh3y15tzXMW2Jakn-Wwo3wKI/) |
-| Spanish             | x64  | [es_windows_server_2016_vl_x64_dvd_11636712.dvp](https://zerofs.link/f/g_qJGTMOTHaRZLSEigfLR7pwELlkQhrK_2_7Our3wuSTlho/) |
-| French              | x64  | [fr_windows_server_2016_vl_x64_dvd_11636729.dvp](https://zerofs.link/f/793ImSmXJ-B5blns5BGFS_MD_RQ6u0iZPXSBFX_JDb-PRCE/) |
-| Hungarian           | x64  | [hu_windows_server_2016_vl_x64_dvd_11636720.dvp](https://zerofs.link/f/rvUireeoUsma_6SWWxEr79gbRjmZE_GuXKrAlfRAaI6AtFc/) |
-| Italian             | x64  | [it_windows_server_2016_vl_x64_dvd_11636710.dvp](https://zerofs.link/f/2skJnrDHgXbTdsf5uB15MhhD4zUZ1Vz6rb_H7S8fVJKwK4o/) |
-| Japanese            | x64  | [ja_windows_server_2016_vl_x64_dvd_11645964.dvp](https://zerofs.link/f/h29Yhtwmkc0JQzqXfUtm9GMj1L4j_MtKJ2iS-qlA6p-Y3xY/) |
-| Korean              | x64  | [ko_windows_server_2016_vl_x64_dvd_11636709.dvp](https://zerofs.link/f/hQEM9WgVrvcZ8DMkcxz_Q2MT0-F6Vo0J_sDwkYAhEV-e02g/) |
-| Dutch               | x64  | [nl_windows_server_2016_vl_x64_dvd_11636731.dvp](https://zerofs.link/f/UYf3DfxgztYZF7wwCF8qGgf-5GDMH5ttaN7PaUr_thGOVKg/) |
-| Polish              | x64  | [pl_windows_server_2016_vl_x64_dvd_11636719.dvp](https://zerofs.link/f/x4_AkxAN5aWMsYqbSBRqtgr3koqcaf4p6MbPGH-ZlnvnNRU/) |
-| Portuguese-Portugal | x64  | [pp_windows_server_2016_vl_x64_dvd_11637454.dvp](https://zerofs.link/f/EUYxRjiUQksoVayTVrV7gkADudvv22YA6NlMviSmDl2SIHU/) |
-| Portuguese-Brazil   | x64  | [pt_windows_server_2016_vl_x64_dvd_11636697.dvp](https://zerofs.link/f/hjCNauHHH3TkC6eAU-_LWVXIaSMwHa9ilWwO8AE1XLuL8qQ/) |
-| Russian             | x64  | [ru_windows_server_2016_vl_x64_dvd_11636694.dvp](https://zerofs.link/f/rtba2d1o0A3WcqTPOhrGn-cDq7TCFBf02YxOk7UWf-MyvLA/) |
-| Swedish             | x64  | [sv_windows_server_2016_vl_x64_dvd_11636706.dvp](https://zerofs.link/f/AziTTI96n8dIo2B9HsS89qEvcasS3x97V2XMzoC2I2f-zdY/) |
-| Turkish             | x64  | [tr_windows_server_2016_vl_x64_dvd_11636725.dvp](https://zerofs.link/f/hqkKb7gBGZ-CX-28uHZRNRFtInDG0m-3gG-5HpqfzXVemmI/) |
+| Chinese-Simplified  | x64  | [cn_windows_server_2016_vl_x64_dvd_11636695.dvp](https://zerofs.link/f/pfpZF4MHb5xaY3n6x36NAmrhn3x7r90f0jDJ-3dNR0fQ8xk/) |
+| Czech               | x64  | [cs_windows_server_2016_vl_x64_dvd_11636699.dvp](https://zerofs.link/f/EsOrQK8ydx7ANfEQlX6flBh16yTcQyRe7kiUDw7X6gMppJc/) |
+| Chinese-Traditional | x64  | [ct_windows_server_2016_vl_x64_dvd_11636717.dvp](https://zerofs.link/f/-mxVpVdaCnqNkDXtvBFOfSsC-RRv9mlPsai5U00aoRDBl_g/) |
+| German              | x64  | [de_windows_server_2016_vl_x64_dvd_11636696.dvp](https://zerofs.link/f/7tyrFdr7yiqU1JdBXnNh12_DzGwO3mp09tsVzFjaMmA4CFs/) |
+| Spanish             | x64  | [es_windows_server_2016_vl_x64_dvd_11636712.dvp](https://zerofs.link/f/bMhVH9KJcwOQ1KaHl3Pa_svxP1Lo8sv7umiJq_6vqfgaGek/) |
+| French              | x64  | [fr_windows_server_2016_vl_x64_dvd_11636729.dvp](https://zerofs.link/f/YjdEMfw-NdUZOTiDlCKZQZKz-cTJDMkZZdADzU3kcboJwKU/) |
+| Hungarian           | x64  | [hu_windows_server_2016_vl_x64_dvd_11636720.dvp](https://zerofs.link/f/pIg0amMekTQeBU3X9EZUHF3IN9EjAnbwWkl1RcpFtHJxNCo/) |
+| Italian             | x64  | [it_windows_server_2016_vl_x64_dvd_11636710.dvp](https://zerofs.link/f/jykGdT2jN4M-IjeuNaknPM-4HCe365tprJtIIt__Bo1T0v8/) |
+| Japanese            | x64  | [ja_windows_server_2016_vl_x64_dvd_11645964.dvp](https://zerofs.link/f/n2YAOlSt3flt-SHfklWIRhy_Fp0d0KWW6vri9XjlOCK2P_s/) |
+| Korean              | x64  | [ko_windows_server_2016_vl_x64_dvd_11636709.dvp](https://zerofs.link/f/U5luM5zUKrm2w55mSKXQDM4Q0gGR-A5cm-kkU3GAlAkSE74/) |
+| Dutch               | x64  | [nl_windows_server_2016_vl_x64_dvd_11636731.dvp](https://zerofs.link/f/efEwK9sojpdcLvgzdqa4IfPR-gQ-7qd5I9h844JGlhLHS9g/) |
+| Polish              | x64  | [pl_windows_server_2016_vl_x64_dvd_11636719.dvp](https://zerofs.link/f/kRhoX8XNSFLhGeyqVt--jF-fyFGv3J5SZnozb2AV5DM0Dss/) |
+| Portuguese-Portugal | x64  | [pp_windows_server_2016_vl_x64_dvd_11637454.dvp](https://zerofs.link/f/S5Dw0ARhfmZJgMAJQY1rty5AS5Sq9bO9Mu7tJVbjG5X9jOA/) |
+| Portuguese-Brazil   | x64  | [pt_windows_server_2016_vl_x64_dvd_11636697.dvp](https://zerofs.link/f/A3pzulstfNduv86lmd3dt5n4vR0IOQcJvO1h87i1Mh5efsQ/) |
+| Russian             | x64  | [ru_windows_server_2016_vl_x64_dvd_11636694.dvp](https://zerofs.link/f/1iSYrLjbqy5CwCUpHviLzDDfxnGP5h8-k9sRKh9WRz_JYnE/) |
+| Swedish             | x64  | [sv_windows_server_2016_vl_x64_dvd_11636706.dvp](https://zerofs.link/f/DiIlIk3_pSTSururZtempXvedWbZ7BmqZtGCMU1mTBLttzo/) |
+| Turkish             | x64  | [tr_windows_server_2016_vl_x64_dvd_11636725.dvp](https://zerofs.link/f/i6-2meWyDAOqt7WxmZ76QRpN3N8_C99XvcsmJ6ujWvRDqv4/) |
 
 </TabItem>
 
@@ -152,30 +152,30 @@ The below file is a **full** ISO image.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x64  | [en_windows_server_2012_r2_vl_with_update_x64_dvd_6052766.iso (Buzzheavier)](https://buzzheavier.com/kyuqt9v2erqr)<br/>[en_windows_server_2012_r2_vl_with_update_x64_dvd_6052766.iso (ZeroFS)](https://zerofs.link/f/IO07wehilGYN8_2uZMLjgMds_uYw3nDbR5JAMRlU9aNQCWA/) |
+| English  | x64  | [en_windows_server_2012_r2_vl_with_update_x64_dvd_6052766.iso (Buzzheavier)](https://buzzheavier.com/kyuqt9v2erqr)<br/>[en_windows_server_2012_r2_vl_with_update_x64_dvd_6052766.iso (ZeroFS)](https://zerofs.link/f/I8JM3PLuu3Ez5MaaesBcuaeFoa759X7kWOukkUg8rlorn-A/) |
 
 The files below are **DVP patches** that use the above ISO image as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language              | Arch | Link |
 |:----------------------|:-----|:---|
-| Chinese-Simplified    | x64  | [cn_windows_server_2012_r2_vl_with_update_x64_dvd_6052729.dvp](https://zerofs.link/f/T2PwI86hl32-bxTAdK4I-WSU0Ngit0MA5rqD48VltLhHsp4/) |
-| Czech                 | x64  | [cs_windows_server_2012_r2_vl_with_update_x64_dvd_6052752.dvp](https://zerofs.link/f/uTvrtSEGXktRr5w5e_pmUBmK13gDHtHC51eNgJ1WH0rfaJM/) |
-| German                | x64  | [de_windows_server_2012_r2_vl_with_update_x64_dvd_6052780.dvp](https://zerofs.link/f/tqDxCjC4hLT5B76udAK9wGgOJJpweGPFQwZVGZVCBNwfHiI/) |
-| Spanish               | x64  | [es_windows_server_2012_r2_vl_with_update_x64_dvd_6052831.dvp](https://zerofs.link/f/aQGJSHO0whtrWuFzCw6MdyBamE8g5xrc5MdPjmWS6AhZydQ/) |
-| French                | x64  | [fr_windows_server_2012_r2_vl_with_update_x64_dvd_6052772.dvp](https://zerofs.link/f/juW8qHlmEt02t0_lHAb0kIIbMt4FmWFhspzfu3IgGG41wAY/) |
-| Chinese-Hong Kong SAR | x64  | [hk_windows_server_2012_r2_vl_with_update_x64_dvd_6052739.dvp](https://zerofs.link/f/E1BjY5v5B2-bjFuste-QDqr5ke4i7uFcvzPYEmLp-8q8fTA/) |
-| Hungarian             | x64  | [hu_windows_server_2012_r2_vl_with_update_x64_dvd_6052786.dvp](https://zerofs.link/f/ORPiy4A9P7D0986ll8Go0YS_wVT5Sfxr4SS7uc8WdppSkNQ/) |
-| Italian               | x64  | [it_windows_server_2012_r2_vl_with_update_x64_dvd_6052792.dvp](https://zerofs.link/f/XykFHU5rwl35vw3p1MFTzgPi_kNiMCJLgyaxj3bdTtKkI7g/) |
-| Japanese              | x64  | [ja_windows_server_2012_r2_vl_with_update_x64_dvd_6052800.dvp](https://zerofs.link/f/V3hwHhE6CzNUlc9nmS5sEOrao54bqvsVoqnRVptQBwS4HtY/) |
-| Korean                | x64  | [ko_windows_server_2012_r2_vl_with_update_x64_dvd_6052806.dvp](https://zerofs.link/f/4u3KURM8aJvei5v5DoNY5UWLO0WFMAPn8qlbT93U0bHw6Jo/) |
-| Dutch                 | x64  | [nl_windows_server_2012_r2_vl_with_update_x64_dvd_6052760.dvp](https://zerofs.link/f/gSF4cn36FK701UozRk1gCNrRHmNwReLEmXJBqyjHk3sRWhE/) |
-| Polish                | x64  | [pl_windows_server_2012_r2_vl_with_update_x64_dvd_6052815.dvp](https://zerofs.link/f/GzTF5FlpggcNm31t2anpbUkWK7-10Ha7YJG8xO7B30RgxB8/) |
-| Portuguese-Portugal   | x64  | [pp_windows_server_2012_r2_vl_with_update_x64_dvd_6052823.dvp](https://zerofs.link/f/y301g9vvEctAGDA2dWIVXnhcIERE9mSQvLTuSYI6vC9RBeo/) |
-| Portuguese-Brazil     | x64  | [pt_windows_server_2012_r2_vl_with_update_x64_dvd_6052819.dvp](https://zerofs.link/f/EryNbtmFHd1nyTilbS3LgdolE205Q_gneU206o0XY3KyStM/) |
-| Russian               | x64  | [ru_windows_server_2012_r2_vl_with_update_x64_dvd_6052827.dvp](https://zerofs.link/f/q3a2HMCdqINRFSkS77A-EjvI6uEBPxLgaKpJ39SwF8RJHKY/) |
-| Swedish               | x64  | [sv_windows_server_2012_r2_vl_with_update_x64_dvd_6052835.dvp](https://zerofs.link/f/wkpww2haiLJzLdV9IBWRupB4DhZ8cYfw0Xt7bZB-63t8W0E/) |
-| Turkish               | x64  | [tr_windows_server_2012_r2_vl_with_update_x64_dvd_6052838.dvp](https://zerofs.link/f/EaavPuRNwc_GNO7IN8Em0I0ufn7onK3DckLdC_NTl-ai6C0/) |
-| Chinese-Traditional   | x64  | [tw_windows_server_2012_r2_vl_with_update_x64_dvd_6052746.dvp](https://zerofs.link/f/2JUbKZuNdHBWjasnOimNaLKmF2aiAAPWOO_zsics97H4Lco/) |
+| Chinese-Simplified    | x64  | [cn_windows_server_2012_r2_vl_with_update_x64_dvd_6052729.dvp](https://zerofs.link/f/Yc0UDRfnhwgSQ9Zid3pNiBqEwNtp0xHx_bmf5nl9T25jxhE/) |
+| Czech                 | x64  | [cs_windows_server_2012_r2_vl_with_update_x64_dvd_6052752.dvp](https://zerofs.link/f/iT_2-NqsJntECLVVcXvSiOn5h-jv8YP75lC7BFf-VR3tvL8/) |
+| German                | x64  | [de_windows_server_2012_r2_vl_with_update_x64_dvd_6052780.dvp](https://zerofs.link/f/iREDWXXVQpLcjHok19lugGATlXK0YKz7T9r06ACAmWuspGw/) |
+| Spanish               | x64  | [es_windows_server_2012_r2_vl_with_update_x64_dvd_6052831.dvp](https://zerofs.link/f/ET9_ZhqA4TA6lN3aL3lunJsqd595zyxsQUud0gczOt4feDk/) |
+| French                | x64  | [fr_windows_server_2012_r2_vl_with_update_x64_dvd_6052772.dvp](https://zerofs.link/f/gYaDG_A-v9eQ9K0xqkNQ8jq9h63OJU_IXFK8dSZzxEkG_To/) |
+| Chinese-Hong Kong SAR | x64  | [hk_windows_server_2012_r2_vl_with_update_x64_dvd_6052739.dvp](https://zerofs.link/f/jZ8Mupo4TKwHPnnLObsMWD2cpZ6af_TFD11oTEACOPEaMK0/) |
+| Hungarian             | x64  | [hu_windows_server_2012_r2_vl_with_update_x64_dvd_6052786.dvp](https://zerofs.link/f/sFo6-6345m6NYPGQ1C0GcxbR62Ok4ZaRYGmUnPvBc_iT5Tk/) |
+| Italian               | x64  | [it_windows_server_2012_r2_vl_with_update_x64_dvd_6052792.dvp](https://zerofs.link/f/9pc4BWBbPSzhwKz890kXb9_jCuatjjJ6Eumx-J4lNCXX_Ks/) |
+| Japanese              | x64  | [ja_windows_server_2012_r2_vl_with_update_x64_dvd_6052800.dvp](https://zerofs.link/f/MUmqRJ4foGxkqifvWHraT2edpEZByhSB30HwXgxCwmuIqjg/) |
+| Korean                | x64  | [ko_windows_server_2012_r2_vl_with_update_x64_dvd_6052806.dvp](https://zerofs.link/f/IcNvQS4TdMVyJcw1mY_gI4M6xcShlkl7bx7ka0O_xhsjihg/) |
+| Dutch                 | x64  | [nl_windows_server_2012_r2_vl_with_update_x64_dvd_6052760.dvp](https://zerofs.link/f/RJ3lHRq054ATqo9M9v79k1RGZqUzfKcvT0iLT8AV_jpTd84/) |
+| Polish                | x64  | [pl_windows_server_2012_r2_vl_with_update_x64_dvd_6052815.dvp](https://zerofs.link/f/WAGgliAoOdxtqPwhRhGnfkWsYnVPMRwG5JXQgQiHt8ImECw/) |
+| Portuguese-Portugal   | x64  | [pp_windows_server_2012_r2_vl_with_update_x64_dvd_6052823.dvp](https://zerofs.link/f/z2YkBNEEpAi6HOF08k_PnMwex7JNTAH_12kFoAhMfKfAZGg/) |
+| Portuguese-Brazil     | x64  | [pt_windows_server_2012_r2_vl_with_update_x64_dvd_6052819.dvp](https://zerofs.link/f/WSH_fGssaZFyjuG7r6jmBMVUZfr_mNAMWbZoV26FVlXB7cg/) |
+| Russian               | x64  | [ru_windows_server_2012_r2_vl_with_update_x64_dvd_6052827.dvp](https://zerofs.link/f/Ts8Jtk5Jx2YXGPED20txcaz1gYbXWR6p034jpfwFgQP7qC0/) |
+| Swedish               | x64  | [sv_windows_server_2012_r2_vl_with_update_x64_dvd_6052835.dvp](https://zerofs.link/f/IggkAuJx2l1sdo6ye-IE-QkUxhvDYXNJcW0iKg4UragvFe0/) |
+| Turkish               | x64  | [tr_windows_server_2012_r2_vl_with_update_x64_dvd_6052838.dvp](https://zerofs.link/f/zlcPQuJYLuhTG-yA2fdSJhVJP5vqKIpfSXVZdrIL9yD3ToM/) |
+| Chinese-Traditional   | x64  | [tw_windows_server_2012_r2_vl_with_update_x64_dvd_6052746.dvp](https://zerofs.link/f/_w-sihiVW6XTt36p7AdgUaX4Jqw4lZ9769Df3O0CxGyQQaA/) |
 
 </TabItem>
 
@@ -189,30 +189,30 @@ The below file is a **full** ISO image.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x64  | [en_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617403.iso (Buzzheavier)](https://buzzheavier.com/2wb9iq4819ev)<br/>[en_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617403.iso (ZeroFS)](https://zerofs.link/f/5-mhklqnq_x-mvHEoO3DtP6NROj4xxq3pZ9GNgpQaeFpF4I/) |
+| English  | x64  | [en_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617403.iso (Buzzheavier)](https://buzzheavier.com/2wb9iq4819ev)<br/>[en_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617403.iso (ZeroFS)](https://zerofs.link/f/oG6EHUNT4-fC0LMi-ZgHqHkg0QWNOIkGyfjAdVjjKy3WD0c/) |
 
 The files below are **DVP patches** that use the above ISO image as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language                | Arch | Link                                                                                                                                             |
 | :---------------------- | :--- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Chinese - Simplified    | x64  | [cn_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617396.dvp](https://zerofs.link/f/X4LLAI3yR8-hs5SHMaopoScL0oVQj7eIDJ78dVHyHD_P0lo/) |
-| Czech                   | x64  | [cs_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617402.dvp](https://zerofs.link/f/xEXvlQxACSEbtrz9XhXo088GRvjDdRFbLlAvf0ziHHulprU/) |
-| German                  | x64  | [de_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617404.dvp](https://zerofs.link/f/vnu9P0l2hHtjqPvILHV8wJDZFN-e9ZHXiAlrSId26TsaGLo/) |
-| Spanish                 | x64  | [es_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617410.dvp](https://zerofs.link/f/g-adyvL7DhSdBhcJJfOSKD77aQ8-iP7-gsQZap9rQGN--WE/) |
-| French                  | x64  | [fr_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617392.dvp](https://zerofs.link/f/9YggAI6S7cNAxX9zqB8Sx-Z0kgAj3OtjOkd5IHi6-cJw7bA/) |
-| Chinese - Hong Kong SAR | x64  | [hk_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617386.dvp](https://zerofs.link/f/RXIlLkVemG3hcy_h1HvN6Xln_ysmnN-P0-58ss3V5Yjg6oI/) |
-| Hungarian               | x64  | [hu_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617415.dvp](https://zerofs.link/f/HXtkr9X9lD4TTN-hVMHXPlUCwDjvULX9HSw-rva5UDAMhug/) |
-| Italian                 | x64  | [it_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_619596.dvp](https://zerofs.link/f/TzA1lF-Fh5APxMiHAwsyuW7S1rr2KS9ySdJA6c8p7g3BEHI/) |
-| Japanese                | x64  | [ja_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_631466.dvp](https://zerofs.link/f/ShqwIreY6KE_Yy7-8pEVosHgAJxJMoJHHK4LWxW21iRps54/) |
-| Korean                  | x64  | [ko_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617409.dvp](https://zerofs.link/f/xoqIrrsywraK0e0NcqWpkouBwXd-AFPwb8yaH5P7nIaZxwg/) |
-| Dutch                   | x64  | [nl_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617395.dvp](https://zerofs.link/f/u6Il4wwj74iRFyg0oeHpD7NpQLZLfe00nSBJ39EK5XLq_iQ/) |
-| Polish                  | x64  | [pl_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617397.dvp](https://zerofs.link/f/w0AAqLKNNW-mHhc1r20t_QMTZCzH3sCP5H8iTOTVwRM5BS0/) |
-| Portuguese - Portugal   | x64  | [pp_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617411.dvp](https://zerofs.link/f/cwh_N5InOhOKMZ9SqDjRTwbQs2nADkixuWrFb2Y9HI5hTn4/) |
-| Portuguese - Brazil     | x64  | [pt_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617394.dvp](https://zerofs.link/f/pqmb7a0F9C8FziCTBIfUYqccsvHy7tRhrE_7KIAeV66QIBc/) |
-| Russian                 | x64  | [ru_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617421.dvp](https://zerofs.link/f/FazBBbI6T_QKgyYOBhG3AzMG9CBKCfhPUeh8ICqv87ymR0A/) |
-| Swedish                 | x64  | [sv_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617400.dvp](https://zerofs.link/f/naZCTKNrhHfP2K2u2lNkVTtpF-ClQ5fyUV52PWIflts-u4E/) |
-| Turkish                 | x64  | [tr_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617416.dvp](https://zerofs.link/f/xSVGCvdqzFv6qyxB2CCYzXB1jHh56znw51rFyAG4WWCWhJw/) |
-| Chinese - Traditional   | x64  | [tw_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617405.dvp](https://zerofs.link/f/Asz5VQ46OLBN8MIP6OdX7bNVEOnEmgN8M9-CWnfmJBPfHd0/) |
+| Chinese - Simplified    | x64  | [cn_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617396.dvp](https://zerofs.link/f/BQJTAC-Ys09uFG9GE2Irf5-PRNOeceorbGNyI_aT-ZMBn6Q/) |
+| Czech                   | x64  | [cs_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617402.dvp](https://zerofs.link/f/wSfy13VK9z0FUZVeN-2fcJkn98Js_LmVZ8KMe47GIpFt1Io/) |
+| German                  | x64  | [de_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617404.dvp](https://zerofs.link/f/dHWXmKbkbkpCCTOXQ0rcWIQLlAnWjqOJS9EJOmqCgdpwKgk/) |
+| Spanish                 | x64  | [es_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617410.dvp](https://zerofs.link/f/Qy9-t5VGyj7fYKs3zpLitY81J_x1V0aYsXcKQ08i7Ut7u8c/) |
+| French                  | x64  | [fr_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617392.dvp](https://zerofs.link/f/NMW0_N4GfxE1zCMwUcRXx3fnGn9FTCYR2Qo1y1o1PSOV2E4/) |
+| Chinese - Hong Kong SAR | x64  | [hk_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617386.dvp](https://zerofs.link/f/Jq2A_SEwvbItY8kQG-5ko_IeVNQRRBjR4Zcy74cV0N5lW6g/) |
+| Hungarian               | x64  | [hu_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617415.dvp](https://zerofs.link/f/plT0w5k1oDfsdFwVM0Pko9O36Rx0WCfNnLmnr-jd0ptFHGs/) |
+| Italian                 | x64  | [it_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_619596.dvp](https://zerofs.link/f/AfPeSsOtdnYCdVEi0dXgQSEgA-OOtKNpKCq9Zp8zhhOoYxw/) |
+| Japanese                | x64  | [ja_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_631466.dvp](https://zerofs.link/f/Q2RMQO0cJMrxXduCVFG1PQd3LtSustUqTI6ngJrJqqsCY74/) |
+| Korean                  | x64  | [ko_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617409.dvp](https://zerofs.link/f/073nSsEL-8M8l0IV7yfk07P93dgki0SmQWeVvHKL9OV0bxA/) |
+| Dutch                   | x64  | [nl_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617395.dvp](https://zerofs.link/f/G1_uMq1KxGOQ3BoffTiuwN3qPgLsaho9obLfshw92R1Eb7Q/) |
+| Polish                  | x64  | [pl_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617397.dvp](https://zerofs.link/f/TpqJppD2Z4uGk5wc_J8s4zZRSfH6gtwd-Dj2jzuFHp-1sF4/) |
+| Portuguese - Portugal   | x64  | [pp_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617411.dvp](https://zerofs.link/f/NUxFEKGPbkt27Eg8vxJnRUPG12FPduFYXHR9JiUIbn3ufNw/) |
+| Portuguese - Brazil     | x64  | [pt_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617394.dvp](https://zerofs.link/f/7wrWWHj43E4yMoqRHi5kE-AtsUC9CdgNvQkj7sBCj9h9L2o/) |
+| Russian                 | x64  | [ru_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617421.dvp](https://zerofs.link/f/s4bFbWq6hU8GkzY0mhsf9_dW4Z06WBNHIovUCkIrYdkKEtw/) |
+| Swedish                 | x64  | [sv_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617400.dvp](https://zerofs.link/f/TqPwSvvkolVSxqY9P345KMGrGxxcgFrSLxdinunHoVhv-Dw/) |
+| Turkish                 | x64  | [tr_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617416.dvp](https://zerofs.link/f/XERYpT3azpPy5yIQDT6270_yUSuyVsag7puW5EPgVN-2y8g/) |
+| Chinese - Traditional   | x64  | [tw_windows_server_2008_r2_with_sp1_vl_build_x64_dvd_617405.dvp](https://zerofs.link/f/AcdEXcDzj6l9IIeXTh6g_gwqmhyzFiITs3ocjZ4JvmywzME/) |
 
 </TabItem>
 
@@ -226,49 +226,49 @@ The files below are **full** ISO images.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x64  | [en_windows_server_2008_with_sp2_x64_dvd_342336.iso (Buzzheavier)](https://buzzheavier.com/ris1mwjm0t3f)<br/>[en_windows_server_2008_with_sp2_x64_dvd_342336.iso (ZeroFS)](https://zerofs.link/f/_jJ51EKsCJAk658MHn2bRT8G-DLrr8XJaOTAAXk82za4K9I/) |
-| English  | x86  | [en_windows_server_2008_with_sp2_x86_dvd_342333.iso (Buzzheavier)](https://buzzheavier.com/c54iv572pqdg)<br/>[en_windows_server_2008_with_sp2_x86_dvd_342333.iso (ZeroFS)](https://zerofs.link/f/YLVaArJbtUU2SZPL9uegNANOef4-B0AGgVyIktWH9iTBGT8/) |
+| English  | x64  | [en_windows_server_2008_with_sp2_x64_dvd_342336.iso (Buzzheavier)](https://buzzheavier.com/ris1mwjm0t3f)<br/>[en_windows_server_2008_with_sp2_x64_dvd_342336.iso (ZeroFS)](https://zerofs.link/f/_r5P4LhNpwAs_F9M7UFrxHvQVHC4nFJ4XXqjEP14_Oy7kZQ/) |
+| English  | x86  | [en_windows_server_2008_with_sp2_x86_dvd_342333.iso (Buzzheavier)](https://buzzheavier.com/c54iv572pqdg)<br/>[en_windows_server_2008_with_sp2_x86_dvd_342333.iso (ZeroFS)](https://zerofs.link/f/os1fKX3DOtAtyZRXs9NOhxTgjtrr8vr5ugFfq3RzZlktOXY/) |
 
 The files below are **DVP patches** that use the above ISO images for their respective architectures as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language              | Arch | Link |
 |:----------------------|:-----|:---|
-| Chinese-Simplified    | x64  | [cn_windows_server_2008_with_sp2_x64_dvd_x15-41319.dvp](https://zerofs.link/f/kHUAUo_WTuzVr_kBTY4DYVyw45cIleV0gLja2ab1zZdmEc0/) |
-| Chinese-Simplified    | x86  | [cn_windows_server_2008_with_sp2_x86_dvd_x15-41045.dvp](https://zerofs.link/f/ljQ2VeajRVS8h4DSQvJj_12reRB4EShSklD7Wrr4a-H0WpE/) |
-| Czech                 | x64  | [cs_windows_server_2008_with_sp2_x64_dvd_x15-41331.dvp](https://zerofs.link/f/dCxlVz6uSNBEjUvoDM9eRXX3xmlk0lwrYlFXuBPvtX2KRbw/) |
-| Czech                 | x86  | [cs_windows_server_2008_with_sp2_x86_dvd_x15-41057.dvp](https://zerofs.link/f/0-jyzfOgt5Kd8_8tdNhnicvLecoTq0WqdUpQ3_xh5pLpZEQ/) |
-| German                | x64  | [de_windows_server_2008_with_sp2_x64_dvd_342381.dvp](https://zerofs.link/f/M_kSydJ7_2B-K8HIn8xmf2psbqHnDbXaIvfROpl63i_k7CI/)    |
-| German                | x86  | [de_windows_server_2008_with_sp2_x86_dvd_342378.dvp](https://zerofs.link/f/hV4Xb-cnfOq-nOXh5TMwOLgfoU-G8xGx6rB5hvJrM8FdsiY/)    |
-| Spanish               | x64  | [es_windows_server_2008_with_sp2_x64_dvd_342419.dvp](https://zerofs.link/f/gstfTTPLjkTkCGYGAo7hy1OA8s2bwOClECYH56ybHl278V8/)    |
-| Spanish               | x86  | [es_windows_server_2008_with_sp2_x86_dvd_342416.dvp](https://zerofs.link/f/rXRs2iZMJju7qmrExzzqk4ro87p3VClBE0ugSafI7NEjkXA/)    |
-| French                | x64  | [fr_windows_server_2008_with_sp2_x64_dvd_342359.dvp](https://zerofs.link/f/QwsO3U5h1RH7qufbpH8hUG5ZP8FDPexe-DdDxp91pBLscpU/)    |
-| French                | x86  | [fr_windows_server_2008_with_sp2_x86_dvd_342356.dvp](https://zerofs.link/f/zQYiBHaezA9NLV5o7AeHok77-usr3X5Ztbj0VI4FNL5XtUM/)    |
-| Chinese-Hong Kong SAR | x64  | [hk_windows_server_2008_with_sp2_x64_dvd_x15-41327.dvp](https://zerofs.link/f/wV7JOv8eMrpQVotmKcNepqEQmSmiSS2qzIHoq2n07cRrHKw/) |
-| Chinese-Hong Kong SAR | x86  | [hk_windows_server_2008_with_sp2_x86_dvd_x15-41053.dvp](https://zerofs.link/f/NASkDZMPvpps9p562ZP0r09yfYZPP2oGJkNCizjUx-DOooc/) |
-| Hungarian             | x64  | [hu_windows_server_2008_with_sp2_x64_dvd_x15-41339.dvp](https://zerofs.link/f/-wcsGgT8-3uYD0p2UAY4_mrIcdVbcrgSAIGcP0ky-hPwC8M/) |
-| Hungarian             | x86  | [hu_windows_server_2008_with_sp2_x86_dvd_x15-41065.dvp](https://zerofs.link/f/3nCyc3rFvn9olTEEo0gR1unQE6GKYt_XxCug_Ocz-z-7JNE/) |
-| Italian               | x64  | [it_windows_server_2008_with_sp2_x64_dvd_x15-41343.dvp](https://zerofs.link/f/Nbtl-X5YxarixUk3SGxp9tK0iXJQnTUMKC_-0ykKNhZSQaE/) |
-| Italian               | x86  | [it_windows_server_2008_with_sp2_x86_dvd_x15-41069.dvp](https://zerofs.link/f/btUzPZ5_aStiOOFc8lexTh2N9vPLtmIphrp8s0xEIL3RhP0/) |
-| Japanese              | x64  | [ja_windows_server_2008_with_sp2_x64_dvd_342397.dvp](https://zerofs.link/f/DD-iuDEndtj0oeLXV5fHIJQL0Vmz8tgH-zNvsWJYiA2oniI/)    |
-| Japanese              | x86  | [ja_windows_server_2008_with_sp2_x86_dvd_342394.dvp](https://zerofs.link/f/9jMVrvDlI5WKAz9nx8slG1qVsnihS5T2y7gi3HYaozYJVMI/)    |
-| Korean                | x64  | [ko_windows_server_2008_with_sp2_x64_dvd_x15-41347.dvp](https://zerofs.link/f/emZgz_7fw1-FbB9lAYkUnWGSEpbyDuJmnROPGvL-IxZF0YA/) |
-| Korean                | x86  | [ko_windows_server_2008_with_sp2_x86_dvd_x15-41073.dvp](https://zerofs.link/f/F_Pkt2fo9XqFt4-EwjOUVKdatbjc76fSHcR7IOTKu8-4V8U/) |
-| Dutch                 | x64  | [nl_windows_server_2008_with_sp2_x64_dvd_x15-41335.dvp](https://zerofs.link/f/_rcNyNhVV0VOeVCNsFdf_kOV7aspOkZbhR2caZSP63rNyx0/) |
-| Dutch                 | x86  | [nl_windows_server_2008_with_sp2_x86_dvd_x15-41061.dvp](https://zerofs.link/f/E1biXx84U5mmGRcKLA_AyS1TgSxGaRZxynILVYgbyKnG6X0/) |
-| Polish                | x64  | [pl_windows_server_2008_with_sp2_x64_dvd_x15-41351.dvp](https://zerofs.link/f/oo48c7Wx8Y3weOcNCqIi0GTWXSy-VQT8QiODqyAXk_iofsg/) |
-| Polish                | x86  | [pl_windows_server_2008_with_sp2_x86_dvd_x15-41077.dvp](https://zerofs.link/f/HizDrCsPTiK251DiJVsAzHRi1RFq3DNPH116YBHsUVKVnjU/) |
-| Portuguese-Portugal   | x64  | [pp_windows_server_2008_with_sp2_x64_dvd_x15-41355.dvp](https://zerofs.link/f/u1NdIHfZyMvX1yCkdk-RQfQIP3huIhSqE2M_aW8k6QwQ7Qg/) |
-| Portuguese-Portugal   | x86  | [pp_windows_server_2008_with_sp2_x86_dvd_x15-41081.dvp](https://zerofs.link/f/qTxPgHmgPrXrfr4RLfCe1BevcLjs3RnGs_uQWS8IxvLooek/) |
-| Portuguese-Brazil     | x64  | [pt_windows_server_2008_with_sp2_x64_dvd_x15-41315.dvp](https://zerofs.link/f/3A38_p4vglBDtqxsITkKUGKiV8m5poROIXuSY1vxfjTEW9s/) |
-| Portuguese-Brazil     | x86  | [pt_windows_server_2008_with_sp2_x86_dvd_x15-41041.dvp](https://zerofs.link/f/fqoIkyzqDuMXHNz50r53oApcxo5DIJ9EKkIvFnwV7pByxP8/) |
-| Russian               | x64  | [ru_windows_server_2008_with_sp2_x64_dvd_x15-41359.dvp](https://zerofs.link/f/7lhGMVfwkdKuGos-otneEeAnqCfV-re9-XFkpOP0mQtyVUE/) |
-| Russian               | x86  | [ru_windows_server_2008_with_sp2_x86_dvd_x15-41085.dvp](https://zerofs.link/f/SvT0o3QQP_f2HlaRF-Tn8dP5cpC_gttgsZGu2j8OEJSu5eY/) |
-| Swedish               | x64  | [sv_windows_server_2008_with_sp2_x64_dvd_x15-41363.dvp](https://zerofs.link/f/fbvJ-FXFMtJ7-AKNA7IE5DsYYPQuoxpSLMwIYU48U61ffXk/) |
-| Swedish               | x86  | [sv_windows_server_2008_with_sp2_x86_dvd_x15-41089.dvp](https://zerofs.link/f/Qy11xfCHM5KWVesWYZ43xi_HJ3lU0j8LcnmKDax-KBzxNhU/) |
-| Turkish               | x64  | [tr_windows_server_2008_with_sp2_x64_dvd_x15-41367.dvp](https://zerofs.link/f/_bZ2GzQxCMc6HO2b_1oNWeLDYirLYXOKBAfjDh-PuabAwKc/) |
-| Turkish               | x86  | [tr_windows_server_2008_with_sp2_x86_dvd_x15-41093.dvp](https://zerofs.link/f/9Nz_V12KMvrNzFDDmHocb7KayzOE5wzR5hWy2tgcce-qZco/) |
-| Chinese-Traditional   | x64  | [tw_windows_server_2008_with_sp2_x64_dvd_x15-41323.dvp](https://zerofs.link/f/B2RttuEjMvXusvbSehGnYoGkkEJ1RjO1VUD9-GE1QHVMQVc/) |
-| Chinese-Traditional   | x86  | [tw_windows_server_2008_with_sp2_x86_dvd_x15-41049.dvp](https://zerofs.link/f/fsbx_YEFN4wsq7ufl6mrCEj1qmEGsnWc7HgZvn1v8DmbYaA/) |
+| Chinese-Simplified    | x64  | [cn_windows_server_2008_with_sp2_x64_dvd_x15-41319.dvp](https://zerofs.link/f/Dhtq1aTpoUYjldmb8iVYfjWjgmp9aYGfGhctnhdHMRErWtE/) |
+| Chinese-Simplified    | x86  | [cn_windows_server_2008_with_sp2_x86_dvd_x15-41045.dvp](https://zerofs.link/f/VcFzSEE3bmZbGUMFmDJ7qP_LReNHjqyYrqPCHT2PkX4S_OI/) |
+| Czech                 | x64  | [cs_windows_server_2008_with_sp2_x64_dvd_x15-41331.dvp](https://zerofs.link/f/NGvLmp9RX0lf1lsbnk6CmxIEIXymHr8vU7x6cWibujploqg/) |
+| Czech                 | x86  | [cs_windows_server_2008_with_sp2_x86_dvd_x15-41057.dvp](https://zerofs.link/f/fJmxFzC-IeyOTZ6iG_DOYiY2VU2OIGqf9tB76WMmrQCvL8c/) |
+| German                | x64  | [de_windows_server_2008_with_sp2_x64_dvd_342381.dvp](https://zerofs.link/f/mmifXZj151hxMjw0BATqg138fLuyq6Mbt49r9rcUuht2Ujo/)    |
+| German                | x86  | [de_windows_server_2008_with_sp2_x86_dvd_342378.dvp](https://zerofs.link/f/0VIs0_3UQuydlaZmCgSWMr1hq91g3BZEwW6u_8RIAt2_fFE/)    |
+| Spanish               | x64  | [es_windows_server_2008_with_sp2_x64_dvd_342419.dvp](https://zerofs.link/f/-dnVJp6OtuVWkg1mM-OoQ6vvbnv4u_iF_d9yCEh3W5omVwY/)    |
+| Spanish               | x86  | [es_windows_server_2008_with_sp2_x86_dvd_342416.dvp](https://zerofs.link/f/JcwsE3gmd0m8n0FbPT1FLg1k3tBARO_YunhuSbc-XxzV5GY/)    |
+| French                | x64  | [fr_windows_server_2008_with_sp2_x64_dvd_342359.dvp](https://zerofs.link/f/sIU-A4D1b1bTNruY9YWy2Si2lkdcXASgbpXXJLDykPtf2Ns/)    |
+| French                | x86  | [fr_windows_server_2008_with_sp2_x86_dvd_342356.dvp](https://zerofs.link/f/y-u5uCwhF6uRvdJkToqMIt5T3Iu1JyGMGHLoAdTgoGRj7xU/)    |
+| Chinese-Hong Kong SAR | x64  | [hk_windows_server_2008_with_sp2_x64_dvd_x15-41327.dvp](https://zerofs.link/f/yAI4GNDrIRd4SCkyWZgF6fFzydYYb57xiu3JMmY1c2iZdWM/) |
+| Chinese-Hong Kong SAR | x86  | [hk_windows_server_2008_with_sp2_x86_dvd_x15-41053.dvp](https://zerofs.link/f/XSIvUzJKmpmIBnNJnMylOCgm8FumgyNP_2ayU-_mEQGtyII/) |
+| Hungarian             | x64  | [hu_windows_server_2008_with_sp2_x64_dvd_x15-41339.dvp](https://zerofs.link/f/AOW8wuM7a4gb1EXjvzoTjzHIrctsj1df1nFzrlz2BGeo-6I/) |
+| Hungarian             | x86  | [hu_windows_server_2008_with_sp2_x86_dvd_x15-41065.dvp](https://zerofs.link/f/1HnmLQi4A6VCF-X1KgzbR5SivGcFpcX1hSCIggf0yObt2jQ/) |
+| Italian               | x64  | [it_windows_server_2008_with_sp2_x64_dvd_x15-41343.dvp](https://zerofs.link/f/epnmwX4pMIohTKXXwhxQ4GN87Gg3mwVk-UyJkX0OY875WRA/) |
+| Italian               | x86  | [it_windows_server_2008_with_sp2_x86_dvd_x15-41069.dvp](https://zerofs.link/f/hQGpPnK1ojWI9KWLpjyZxziBnVwj7Mk1t_8i-vqCmbmILeI/) |
+| Japanese              | x64  | [ja_windows_server_2008_with_sp2_x64_dvd_342397.dvp](https://zerofs.link/f/dWbVEb9NrcF-lfn24MDMKqVoESt7YnpaeRR0dFbqF9fu69k/)    |
+| Japanese              | x86  | [ja_windows_server_2008_with_sp2_x86_dvd_342394.dvp](https://zerofs.link/f/qGIYrdMzGNHFqeD39B-iLK3GvkJLTKVmFGFid984K_me2Js/)    |
+| Korean                | x64  | [ko_windows_server_2008_with_sp2_x64_dvd_x15-41347.dvp](https://zerofs.link/f/m0gTtkDKmexzALM5evRXsb8OTYVgAY7LsmSFwKo-N0nDUmU/) |
+| Korean                | x86  | [ko_windows_server_2008_with_sp2_x86_dvd_x15-41073.dvp](https://zerofs.link/f/y6oSg-ZVTlAeBL-3os3exCgv7KWD252Ih4AILoaRCDYmo7A/) |
+| Dutch                 | x64  | [nl_windows_server_2008_with_sp2_x64_dvd_x15-41335.dvp](https://zerofs.link/f/i7A6mKKGRNpHp7UkATkAsaJ24xFLSfnpZG4m111V5KY5J3k/) |
+| Dutch                 | x86  | [nl_windows_server_2008_with_sp2_x86_dvd_x15-41061.dvp](https://zerofs.link/f/MLvPKmLaGpMZxPyMm2h2kHLe1D9cHOc45OJxaYkQN9RGhMM/) |
+| Polish                | x64  | [pl_windows_server_2008_with_sp2_x64_dvd_x15-41351.dvp](https://zerofs.link/f/gTbs5xUAXuwA5mojof74HO9LO07MHXbqrULHkJ3vgJL8O9E/) |
+| Polish                | x86  | [pl_windows_server_2008_with_sp2_x86_dvd_x15-41077.dvp](https://zerofs.link/f/vacHbCYlbP8W-Iv6KGqrmY8xMdGDj_W7C_WZPJ1JNXaDCNA/) |
+| Portuguese-Portugal   | x64  | [pp_windows_server_2008_with_sp2_x64_dvd_x15-41355.dvp](https://zerofs.link/f/jbCaQyzOJOFdq95_9b2RCSm8XVa9Qu_8OsKSachy8jL2vUI/) |
+| Portuguese-Portugal   | x86  | [pp_windows_server_2008_with_sp2_x86_dvd_x15-41081.dvp](https://zerofs.link/f/UTGlZIncufPvcKUx9GYL2Zi2vCaK_6189dg-LpykfMzXtsg/) |
+| Portuguese-Brazil     | x64  | [pt_windows_server_2008_with_sp2_x64_dvd_x15-41315.dvp](https://zerofs.link/f/PJEio_L1lk0EulZfNSGZti_yJd4cVcjSijhQ2MvXZN8jeOA/) |
+| Portuguese-Brazil     | x86  | [pt_windows_server_2008_with_sp2_x86_dvd_x15-41041.dvp](https://zerofs.link/f/4Bohd3DcHPhA1qbQsYiBtTmCIBu0ftTy19PrKZf386Smpuk/) |
+| Russian               | x64  | [ru_windows_server_2008_with_sp2_x64_dvd_x15-41359.dvp](https://zerofs.link/f/pT-7PZv1d5vS0k3moxHroL_guihsh9W4L_iZ9yz2dNnURPE/) |
+| Russian               | x86  | [ru_windows_server_2008_with_sp2_x86_dvd_x15-41085.dvp](https://zerofs.link/f/ll5XIRYrPAW23GlVUe1aY5euwoEPk2fQ4LmLEfggLj6qAXc/) |
+| Swedish               | x64  | [sv_windows_server_2008_with_sp2_x64_dvd_x15-41363.dvp](https://zerofs.link/f/H3BTD5pl4nKAvKJ8wmx_9FraHsP_ktqpmFu6aqr-cX0EJUs/) |
+| Swedish               | x86  | [sv_windows_server_2008_with_sp2_x86_dvd_x15-41089.dvp](https://zerofs.link/f/ND3SWlN96_Y6Rctb914lgWqJ9XtGzgUdAnhnVaG83KTxWWI/) |
+| Turkish               | x64  | [tr_windows_server_2008_with_sp2_x64_dvd_x15-41367.dvp](https://zerofs.link/f/6_kG8qUFjSzzw-6sd6Mm-yZvpiAyF-789dimZwNxTnAupdI/) |
+| Turkish               | x86  | [tr_windows_server_2008_with_sp2_x86_dvd_x15-41093.dvp](https://zerofs.link/f/HuUrR3zgkVo3faTqgYxb0vTb4u-EVg30CD1oqME2HfvQJ6M/) |
+| Chinese-Traditional   | x64  | [tw_windows_server_2008_with_sp2_x64_dvd_x15-41323.dvp](https://zerofs.link/f/YjTg8Rl74U4CXGidBlQKxIZyFkC0z2gY_1aRP3IX0Th3H7o/) |
+| Chinese-Traditional   | x86  | [tw_windows_server_2008_with_sp2_x86_dvd_x15-41049.dvp](https://zerofs.link/f/u13o7Ukhv_jiBVxsaBVR6z7rrLmoQ1z73gqKGciartWmhRw/) |
 
 </TabItem>
 
@@ -287,31 +287,31 @@ The files below are **full** ISO images.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x86  | [en_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46616.iso (Buzzheavier)](https://buzzheavier.com/qdrfjz1jz9a7)<br/>[en_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46616.iso (ZeroFS)](https://zerofs.link/f/GX_K_fzAAR9VYFF9iG_zx9o4wiRn2Z0kTuVivIrWrRE43n4/)         |
-| English  | x86  | [en_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49318.iso (Buzzheavier)](https://buzzheavier.com/8es5k6oihzt6)<br/>[en_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49318.iso (ZeroFS)](https://zerofs.link/f/5kZPOnAE-ffuS2qJoVZH-o6D2K7ff39VWjf9eidoQLeyEfM/)         |
-| English  | x64  | [en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47474.iso (Buzzheavier)](https://buzzheavier.com/9z73qrzdj87n)<br/>[en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47474.iso (ZeroFS)](https://zerofs.link/f/WtM_18rFGaxqRpt8YOX75rOHfwNMmzsULhhcEotKg2M2n-o/) |
-| English  | x64  | [en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-49386.iso (Buzzheavier)](https://buzzheavier.com/h3ufrx79pltw)<br/>[en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-49386.iso (ZeroFS)](https://zerofs.link/f/o845847_isE_4qtEB9XCgz-kYaoVDoGMdmZcjgbZX3lLiIQ/) |
+| English  | x86  | [en_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46616.iso (Buzzheavier)](https://buzzheavier.com/qdrfjz1jz9a7)<br/>[en_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46616.iso (ZeroFS)](https://zerofs.link/f/lCQefV4ZR9OXvUgbew1VGfhvzewfqO3ewKm9dG95vXPUfRQ/)         |
+| English  | x86  | [en_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49318.iso (Buzzheavier)](https://buzzheavier.com/8es5k6oihzt6)<br/>[en_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49318.iso (ZeroFS)](https://zerofs.link/f/1BD_TcgavUnSa9BqS-SxW9qYhvzRqO9iUqgfjAAWNq9QpRc/)         |
+| English  | x64  | [en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47474.iso (Buzzheavier)](https://buzzheavier.com/9z73qrzdj87n)<br/>[en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47474.iso (ZeroFS)](https://zerofs.link/f/bM05Pen_Rq9GId0A1zfoAuAdO7untirWbgp05sMd1_HR_Dg/) |
+| English  | x64  | [en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-49386.iso (Buzzheavier)](https://buzzheavier.com/h3ufrx79pltw)<br/>[en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-49386.iso (ZeroFS)](https://zerofs.link/f/MuEgl6TLxjhdu9JQ2tWpBrWUXDbMaABqIMw4xGvC44Atp-0/) |
 
 The files below are **DVP patches** that use the above ISO images for their respective architectures as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language                | Arch | Link                                                                                                                                             |
 | :---------------------- | :--- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
-| German                  | x86  | [de_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46628.dvp](https://zerofs.link/f/1HZwnI3LQnhmPqbUVmKR1grGQohG7uyHX4_MoqL_sOuX7hc/)           |
-| German                  | x86  | [de_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49315.dvp](https://zerofs.link/f/Z3tHhWBYdfjKOL_tduKyso-H2Wyca__wOWwxv9iOoXhAKUs/)           |
-| German                  | x64  | [de_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47450.dvp](https://zerofs.link/f/fIZj2FBreJXMrtQlOoiaQ2m7is6rzlQSjFMKurz_AlyUFPE/)       |
-| German                  | x64  | [de_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-62768.dvp](https://zerofs.link/f/xUFwWvzzC8C5iBhX87v3h-PGGFst20KFdmIdfip6bKmYjg4/)       |
-| Spanish                 | x86  | [es_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46636.dvp](https://zerofs.link/f/jXMUrt2mM_ke8RcKR7OMJmGFZmZfl6l6AEBdmgdgE0Y5O6M/)           |
-| Spanish                 | x86  | [es_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49317.dvp](https://zerofs.link/f/_CvEQSrNyQCRFBkc1xhe10q99Pt6OmemFlO_HRV57cehdtY/)           |
-| Spanish                 | x64  | [es_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47466.dvp](https://zerofs.link/f/MNoJ7PzOHvH1e7NSvO1WEyo2qS4oJ_GbKaFEAYpaka73_HA/)       |
-| Spanish                 | x64  | [es_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-62767.dvp](https://zerofs.link/f/51R_yAK1u2TBdtIx-pi6BLKcSB9qow9CLyT2e9e-mvyUCy0/)       |
-| French                  | x86  | [fr_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46624.dvp](https://zerofs.link/f/7TcbG00Y2RxIYgwo-N_38r-6DTu6soj_Ee2VEKCewpsWeQE/)           |
-| French                  | x86  | [fr_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49319.dvp](https://zerofs.link/f/XR7f5oVci6YD4CwF9sJZUxcBI1pJ6ZkYiVu7YZq3j3wuzP4/)           |
-| French                  | x64  | [fr_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47438.dvp](https://zerofs.link/f/0HlTAFh1FYcS7OWFgzUZpT-9trKgJZR2kYb9tMp4_oVJo1k/)       |
-| French                  | x64  | [fr_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-62766.dvp](https://zerofs.link/f/i86ZcuCPO2lCAgPppSb13DiCLyZlRsjnSGLkCGa1PhKyCtA/)       |
-| Japanese                | x86  | [ja_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46632.dvp](https://zerofs.link/f/a_3d0c7NVqhLSrnDXKP9e0fj3nMqzngXIhMxnWGzxlFOtlg/)           |
-| Japanese                | x86  | [ja_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49316.dvp](https://zerofs.link/f/fZxOdtqjC0i2mmOFeVkMZRrh-tlNP6xmH-YjF8SWB1q8eCU/)           |
-| Japanese                | x64  | [ja_win_srv_2003_r2_datacenter_x64_with_sp2_vl_disc1_dvd_x13-66824.dvp](https://zerofs.link/f/bRX1ZKHuNrXRhAv4Pfe4S6KlstSElXqadHr7wS33iK3ZoEg/) |
-| Japanese                | x64  | [ja_win_srv_2003_r2_datacenter_x64_with_sp2_vl_disc2_cd_x13-49385.dvp](https://zerofs.link/f/BZWOoNJ5hWBEzG11oLj5YBnYqAQpeK7Kto8j_pGQCR5D9v8/)  |
+| German                  | x86  | [de_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46628.dvp](https://zerofs.link/f/9YxFKQajN80mUO3H5LndvpzAfpBfJPib-0AXRG_O8VMFQ-A/)           |
+| German                  | x86  | [de_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49315.dvp](https://zerofs.link/f/Yvhh3S-hliNG-p5VsaS16mBp4OquGzgumG8ryaULBlo79M8/)           |
+| German                  | x64  | [de_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47450.dvp](https://zerofs.link/f/T95HBF82_wLQQIgznS9dS0GrQCX4LIOJb9SuVxHyDtYhaRk/)       |
+| German                  | x64  | [de_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-62768.dvp](https://zerofs.link/f/FBXzNqDcRKu8fAU8tetqmROW_lIfn35X1WbJ0JThliXLgxs/)       |
+| Spanish                 | x86  | [es_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46636.dvp](https://zerofs.link/f/fTT1IK0pFMn0EDgOF_FRs4F41jEl6EHKtlZkwi1NjjxM-ig/)           |
+| Spanish                 | x86  | [es_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49317.dvp](https://zerofs.link/f/3lciaFGpPbWmINfja9Rh_QfrLtvGqb4Wrb3vIjf1n9XGdg8/)           |
+| Spanish                 | x64  | [es_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47466.dvp](https://zerofs.link/f/eRyYV61_s0LN-TPFDejDxUsUSzzFZGZAeiA2UtmL9KeVbkk/)       |
+| Spanish                 | x64  | [es_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-62767.dvp](https://zerofs.link/f/0ATXsM-SA1fVZAwJOiPh5y842TMMLngGEqXg0NxWJRZbLO4/)       |
+| French                  | x86  | [fr_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46624.dvp](https://zerofs.link/f/fITLjWE4GPoMx7uf6xysf_GHTOvwHtmAmPYsOyTrgdl4EVU/)           |
+| French                  | x86  | [fr_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49319.dvp](https://zerofs.link/f/dsOvk9XVPM2Ox-av9EB6_9DN-st7mgILbWTpcOdRdqlzoik/)           |
+| French                  | x64  | [fr_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47438.dvp](https://zerofs.link/f/GH08dpIXHX4GQ_mZyN9bgKprTYKxMP9VgVU3iayRmvtXBGk/)       |
+| French                  | x64  | [fr_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd2_x13-62766.dvp](https://zerofs.link/f/4iUDR3wtO7ZfB8yXykf_U5Z9VQW4frZ4OHztv81PNvUHGpA/)       |
+| Japanese                | x86  | [ja_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46632.dvp](https://zerofs.link/f/z1jS41wbLqRsBny6RrJwsjdObXfRB0MF3bEYhr3V9_nQ_0Y/)           |
+| Japanese                | x86  | [ja_win_srv_2003_r2_datacenter_with_sp2_vl_cd2_x13-49316.dvp](https://zerofs.link/f/vshfx7y-Gp56H7KVc2tJSlsAqb49H_wYMs_1QWjeiqWZMII/)           |
+| Japanese                | x64  | [ja_win_srv_2003_r2_datacenter_x64_with_sp2_vl_disc1_dvd_x13-66824.dvp](https://zerofs.link/f/iPKr8-ezzuI1tzGXzBzJ9sZw8_eBrExmtCDBwhEFpHAgdzc/) |
+| Japanese                | x64  | [ja_win_srv_2003_r2_datacenter_x64_with_sp2_vl_disc2_cd_x13-49385.dvp](https://zerofs.link/f/IoW5R3Lle20a5eTWmMgnlV_a1yUDiIey0saELoNWewi_WTg/)  |
 
 </TabItem>
 
@@ -323,69 +323,69 @@ The files below are **full** ISO images.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x86  | [en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso (Buzzheavier)](https://buzzheavier.com/9k2o022l4t82)<br/>[en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso (ZeroFS)](https://zerofs.link/f/EhFGG6siHRn2F_DWW8JrMt_OwJfRyO7VAc63tMJ2Yq4QD5w/)         |
-| English  | x86  | [en_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-68584.iso (Buzzheavier)](https://buzzheavier.com/gtn3i1acwjqr)<br/>[en_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-68584.iso (ZeroFS)](https://zerofs.link/f/P8jknhghJ_fAhcNM0rqAPyiyvlY3Aiosahm5GAr1Axe8YJ8/)         |
-| English  | x64  | [en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48614.iso (Buzzheavier)](https://buzzheavier.com/mkm78rqxwnbc)<br/>[en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48614.iso (ZeroFS)](https://zerofs.link/f/LBJHSpcU4UmSD0Ku4UKhVYzzTds-qj3VU5s0BCthbaG_Z6I/) |
-| English  | x64  | [en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-68588.iso (Buzzheavier)](https://buzzheavier.com/ndxk8ve0fooy)<br/>[en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-68588.iso (ZeroFS)](https://zerofs.link/f/r4OpXoogrKRHPISqF_9VPpoRNgNjbWsNMafWrKAjidEMTeE/) |
+| English  | x86  | [en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso (Buzzheavier)](https://buzzheavier.com/9k2o022l4t82)<br/>[en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso (ZeroFS)](https://zerofs.link/f/EpzlTn_nX1yG8lb7Kzj_vgynaOQMcbCq75zQwofnpCmVJP4/)         |
+| English  | x86  | [en_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-68584.iso (Buzzheavier)](https://buzzheavier.com/gtn3i1acwjqr)<br/>[en_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-68584.iso (ZeroFS)](https://zerofs.link/f/iCgo06wN8vxPFR6y_2gDzKIwEulSsa3ne2bfdYRFtUt0hWQ/)         |
+| English  | x64  | [en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48614.iso (Buzzheavier)](https://buzzheavier.com/mkm78rqxwnbc)<br/>[en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48614.iso (ZeroFS)](https://zerofs.link/f/d0kQ9oPSD1zrj8SYK5I2XswtYTzYJAv6PmeBgY-X0IxdBFo/) |
+| English  | x64  | [en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-68588.iso (Buzzheavier)](https://buzzheavier.com/ndxk8ve0fooy)<br/>[en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-68588.iso (ZeroFS)](https://zerofs.link/f/mheYIgPrkmOrMH6FxBHk98QYNtE3YY9jS91bWwJ8mGgqmi0/) |
 
 The files below are **DVP patches** that use the above ISO images for their respective architectures as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language                | Arch | Link                                                                                                                                             |
 | :---------------------- | :--- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46428.dvp](https://zerofs.link/f/hcVy-ZEfxSZKP7hYEPjjYkM2Wf74cskBwOhByWPJn6eKAe8/)           |
-| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-27638.dvp](https://zerofs.link/f/aRXdzJCodeEs3hao6QM1tejCwu-mXcKlIEHFS5SIsosB5iY/)           |
-| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-47307.dvp](https://zerofs.link/f/I7fXFalvuVvNYlxkxpaaD7t_qwpDz2TjLCm_WGs_swNxmys/)       |
-| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-30863.dvp](https://zerofs.link/f/ZQp4BvDmBQWic44NVpYLWLWNmSWHkrsPdC8iVpNqV3kwJz0/)       |
-| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46432.dvp](https://zerofs.link/f/SmQ2V5hLJLWLBL6F_IzxYDiKueq4CkgdyyJ0O2_xU18z0iY/)           |
-| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-13895.dvp](https://zerofs.link/f/6ZlcAayrHMPSAoWkGa7EJqgzM2i-gKaRpmAiKj8bsThI0Fw/)           |
-| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-47314.dvp](https://zerofs.link/f/4nKTlIK675aiMYaVYuyi7MGjpEX4x0r2loj0NX3bpW7oA1c/)       |
-| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-35321.dvp](https://zerofs.link/f/WVyjLdpELfdlswasvjaf0dQVAumd1pQNLRUxEhu5_LSD2ZA/)       |
-| Czech                   | x86  | [cs_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46444.dvp](https://zerofs.link/f/z8Sl35C_-5YNUjPWiHg8vJFuaxhS-oUeePfGI9LKYBMA4q4/)           |
-| Czech                   | x86  | [cs_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38995.dvp](https://zerofs.link/f/G2TfNsx-2fPA-n400nzxH-sd1paYejG8c4ukY6aIDvHV1nQ/)           |
-| German                  | x86  | [de_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46456.dvp](https://zerofs.link/f/2YaFl1BrJOIT1E0UtrqJcWzF7Muobjf3HAGgJCSBgQhr-JI/)           |
-| German                  | x86  | [de_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-12133.dvp](https://zerofs.link/f/urQw_CG8b2S8x8dBvcH-rWKalhyvV4EUSqEF_1VZV2760dk/)           |
-| German                  | x64  | [de_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48622.dvp](https://zerofs.link/f/26WbYPXWSwDVl8fc509kkkN674HinQy_bZtEMU9egyCpMO4/)       |
-| German                  | x64  | [de_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-18830.dvp](https://zerofs.link/f/fDFTeHYVDCmmyEno2PUXh7yu0Xa_T7SToLMWiVM79ii9Gbk/)       |
-| Spanish                 | x86  | [es_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46488.dvp](https://zerofs.link/f/b3HTnfNM6v3qkhURYnGywfBZU1kAnYNH2yxdZrYxYJhMY54/)           |
-| Spanish                 | x86  | [es_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-12164.dvp](https://zerofs.link/f/XuCs111SN49L9Nf8ltTr6qnQl_bR7yIp0Pkq1Up_CzcdwDk/)           |
-| Spanish                 | x64  | [es_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48642.dvp](https://zerofs.link/f/rXjEoqRArDLWExttf0Tsn9h0iQ5LLeaaSsogUgoO-InyjQw/)       |
-| Spanish                 | x64  | [es_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-18843.dvp](https://zerofs.link/f/OqwOi9dLd_E5FStzSUiDZEuJrW1hT134SXj7sbshSHH9z6I/)       |
-| French                  | x86  | [fr_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46452.dvp](https://zerofs.link/f/CT6um4TyYx80Q2jdnWpaAN6AthLzpa1GIdfy6gQaA08UOQc/)           |
-| French                  | x86  | [fr_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-12148.dvp](https://zerofs.link/f/_1hMdGu2j7JPIIFcEaDMTCFfS6rMHqt5H7H292rpQEWKCvY/)           |
-| French                  | x64  | [fr_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48618.dvp](https://zerofs.link/f/DUBejffb1ZMPVZlwiooA4xTD--CKYYsl5oPDtNOgNWbNcK0/)       |
-| French                  | x64  | [fr_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-18818.dvp](https://zerofs.link/f/rjdkIjXE0ujyVQ0ft1taoav7SSQWD_AtAOnF-j5QLKY6b-Q/)       |
-| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46540.dvp](https://zerofs.link/f/rqvqaPfFGg-T8KT1_m0cTGzXDAfz0CzqXHejlY9_6XLvMHs/)           |
-| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-13679.dvp](https://zerofs.link/f/dGc6V57KkyAHlqnPd8khNvE4yXE6CRuQ4-jt2vk3OWkA0aw/)           |
-| Hungarian               | x86  | [hu_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46460.dvp](https://zerofs.link/f/tAdD8RyFw-EK5R8Z4b0ZR_xZ0jWqQkcptQkPGfx-QevG-ko/)           |
-| Hungarian               | x86  | [hu_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38994.dvp](https://zerofs.link/f/QNQvRwTdnGgHeXPkjDB5q32r1W8GGaRQOW04uqgFOlB3HhQ/)           |
-| Italian                 | x86  | [it_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46464.dvp](https://zerofs.link/f/vqtRbcTy63-GpCpr6KtrpZUg3VaY6w0e-z18kLzMXI5_2BQ/)           |
-| Italian                 | x86  | [it_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-29180.dvp](https://zerofs.link/f/eRpV4FFwCJI9iLZaLjkgVDfxTa2QUUJ8PtFm4UYFKi7lPZI/)           |
-| Italian                 | x64  | [it_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48626.dvp](https://zerofs.link/f/g6ZGnwIgloKhEzbYDc81cWIAijzY2a7MjpVl-iQYkcuKso0/)       |
-| Italian                 | x64  | [it_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-29203.dvp](https://zerofs.link/f/Wkq317O_EYAAqfOs7hfoMksTjB5a8UekhsPEFAWT2mXSCOs/)       |
-| Japanese                | x86  | [ja_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46468.dvp](https://zerofs.link/f/yUf4dnWiZreBRQl_JftendUCT9412ElnOTWkDTjxoBEw7e0/)           |
-| Japanese                | x86  | [ja_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-41712.dvp](https://zerofs.link/f/DfpSs3Xr7CzleCwLwaAohbG8IQGf5DJ1Zt8PZPwa0hpGoVU/)           |
-| Japanese                | x64  | [ja_win_srv_2003_r2_enterprise_x64_with_sp2_vl_disc1_dvd_x13-66816.dvp](https://zerofs.link/f/dkWLEnNvG6pn9aCmFyIgj0jLdwmG113omWZ1fHqXepejIBs/) |
-| Japanese                | x64  | [ja_win_srv_2003_r2_enterprise_x64_with_sp2_vl_disc2_cd_x13-41718.dvp](https://zerofs.link/f/n89g45wOwAFbBpAy5b_QPl9S01hNHTrJiyqX3_dHyXSjqfI/)  |
-| Korean                  | x64  | [ko_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48634.dvp](https://zerofs.link/f/4bhaHuW1PmtfYp1j-l-U1MOfnONpA8CEjShgrB7tRDGTLZM/)       |
-| Korean                  | x64  | [ko_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-28746.dvp](https://zerofs.link/f/OnQQOYyrmlsopiQfq3qHhz1bGqVdCocv2cuVFuP4RWqAZJA/)       |
-| Dutch                   | x86  | [nl_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46448.dvp](https://zerofs.link/f/zds-rOOFiSX7wh6aZ_Kyg8DOaeSGb5X1h9KWg0wIOsuL_4k/)           |
-| Dutch                   | x86  | [nl_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38996.dvp](https://zerofs.link/f/0a_K_S0mx47HE7FuXgjrpg2pMek2BCo8oQoEz9iU3geLp04/)           |
-| Polish                  | x86  | [pl_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46476.dvp](https://zerofs.link/f/bJ5wgJI3EjIlpDlc0u24KsahDps9vw5YSMDXDUBMObRWKEU/)           |
-| Polish                  | x86  | [pl_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38991.dvp](https://zerofs.link/f/P3u-AnZ2wFB4o3DYuRPN0K5qKseTwwdkc33-RojZqrCW-F8/)           |
-| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46480.dvp](https://zerofs.link/f/DL5EkWcP4WRZZSSncKiyZ0FaQ3ry6Q3lgfE2MABH7Xf2Sqw/)           |
-| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38989.dvp](https://zerofs.link/f/K66G6WrT8eLuvADmeJGwNTGgUt_jHQ8E7kcW0V6h1PWGTB0/)           |
-| Russian                 | x86  | [ru_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46484.dvp](https://zerofs.link/f/wdjmsoWGAdAo-fZzKcX2PfXLSLrB73XHZFK6ib6uFek4Ww8/)           |
-| Russian                 | x86  | [ru_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38990.dvp](https://zerofs.link/f/lz-URumjZuaIjRlc-fpJ49iRkyg_FRY91ANGLV2MiMkpEtY/)           |
-| Russian                 | x64  | [ru_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48638.dvp](https://zerofs.link/f/H73_L_0og-cV3woTXALweLkOs8G83Ddjwe4pOZfv8l47lTs/)       |
-| Russian                 | x64  | [ru_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-40440.dvp](https://zerofs.link/f/-1u2lU3_u_vG4fUWfM-Gzbd7XAWkDeeqJunYoKt6L71sgKo/)       |
-| Swedish                 | x86  | [sv_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46492.dvp](https://zerofs.link/f/SuR_WnsNd-fqinGHmlirMS5IFXdRMFs-WbhVHU3FTl4NtPc/)           |
-| Swedish                 | x86  | [sv_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38992.dvp](https://zerofs.link/f/TvFJwhCsaIxymMtWmYudeyIByQY_P5HN4jFEmDZB_a2z7_s/)           |
-| Turkish                 | x86  | [tr_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46496.dvp](https://zerofs.link/f/w6WlosHdAeWJyI1kK0Gy3YC3sQ_XB4fvt-xOMSl74gaQ56g/)           |
-| Turkish                 | x86  | [tr_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38993.dvp](https://zerofs.link/f/VRjGrx3cAfBz4uf0Ku-6yAABaro7Z9-u8W34Sfx-A7EUJ1w/)           |
-| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46436.dvp](https://zerofs.link/f/Cx-ScWR0HvwZ_80gJtfYvU0aPoX0hl3KnEfwZVNvGlE3Jdo/)           |
-| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-13678.dvp](https://zerofs.link/f/vSVeJlPvIoy9o_tuSs453stQPImWpFwZbE_WrCtq1OKUy9k/)           |
-| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-47321.dvp](https://zerofs.link/f/ssXAzL_1I_GK-n7v2ZxFsrhxth1m20gq0D2Be2smUs0cChM/)       |
-| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-28745.dvp](https://zerofs.link/f/XbCJG9FKoUE6ZpzKQ189TkAbbaGX6kJ7nV7ewe7jB6D6AE0/)       |
+| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46428.dvp](https://zerofs.link/f/LZ4A3LclLLWqZ6QYn07gAI7EZwsFAS6JiAhVU3iZPBlyx6g/)           |
+| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-27638.dvp](https://zerofs.link/f/nqIv-n9BeRJCTgLDY5YIZ2jNbPwrkOOg2V3p8WpRuanaXko/)           |
+| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-47307.dvp](https://zerofs.link/f/X9WBDb6xk5WqOw_IK8SzuZ40odwwsp9yZ3J08yxvf8LSK5A/)       |
+| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-30863.dvp](https://zerofs.link/f/LMkipBxgGkd49W2NZx4eXxI8zFYMiORoKSK7okIvKdUJMug/)       |
+| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46432.dvp](https://zerofs.link/f/2mQAFQB4hSI8_ybF8Ou58MXDPnnn87YvajvCWvsiGwflYrA/)           |
+| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-13895.dvp](https://zerofs.link/f/ZvOa62F6CFNQaB9o0LLOIK0dJe5HfpbQAFFbfoJTIoPiEDM/)           |
+| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-47314.dvp](https://zerofs.link/f/dce5T28h5N590KY0kuhXCbq1lWm6N1kxTGMIIPu479lMWyk/)       |
+| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-35321.dvp](https://zerofs.link/f/hjAulrw8yHwJ_6wqCGz-gNpqeGOd_7f52tQvzDGqIV4fr8Q/)       |
+| Czech                   | x86  | [cs_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46444.dvp](https://zerofs.link/f/jQe357G1WsdyaatT2aiIqDb0sPDOHAPv2_kDd6LsX--YrUY/)           |
+| Czech                   | x86  | [cs_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38995.dvp](https://zerofs.link/f/QTXcakoGS44CkSxUKnr9qnIHiAv1x6Ost1PuBMK-qs5uTjI/)           |
+| German                  | x86  | [de_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46456.dvp](https://zerofs.link/f/0lhPaNWdU5ihCa6C7cjox3onfNI53t1WAW18wtw9BgddQAE/)           |
+| German                  | x86  | [de_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-12133.dvp](https://zerofs.link/f/naIZpvvHX4k4ad6GOoYpS0z-7zXsgl-M4KuRsRUoq55hbmM/)           |
+| German                  | x64  | [de_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48622.dvp](https://zerofs.link/f/HFrJeC9vcqy6HFMSpS-X44tNkUC_3fdcdeshriSYcKRfE3I/)       |
+| German                  | x64  | [de_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-18830.dvp](https://zerofs.link/f/u6iveey9qW_uS1aPZSNSKxm1pMjnoHhkTHAAUiixtxLFKpw/)       |
+| Spanish                 | x86  | [es_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46488.dvp](https://zerofs.link/f/NajrWhYvtABhBizMmRjDFdY9c0mSwWG-0SbBoMvOiimKZig/)           |
+| Spanish                 | x86  | [es_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-12164.dvp](https://zerofs.link/f/9n4tRdmfoFN33xLCbS99ZcxX-n8UHeUOyzyMJtZUTNgJZpI/)           |
+| Spanish                 | x64  | [es_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48642.dvp](https://zerofs.link/f/RZhjvNYRfIR57H9F_Eq1onJBvSBNHezMug7h8w8FNQNJIFA/)       |
+| Spanish                 | x64  | [es_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-18843.dvp](https://zerofs.link/f/y0h-PyXnXFNqP-UPfltt-HScLhaN9pGIK-4jMMWKVM5Wi8M/)       |
+| French                  | x86  | [fr_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46452.dvp](https://zerofs.link/f/3DqtEvJ9n9siRzg29dvIcwaTKiEtpy34U7eAdnhKbX0w3vg/)           |
+| French                  | x86  | [fr_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-12148.dvp](https://zerofs.link/f/c8XacFhIe6YbSd4XYZDZbrEmj54rzAkX1t_6puVxyiqhjwY/)           |
+| French                  | x64  | [fr_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48618.dvp](https://zerofs.link/f/mlYk2t6Cpvs1Uw75zp7TNibIvG1GjG1v_b07Z_Dj1WDDMGQ/)       |
+| French                  | x64  | [fr_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-18818.dvp](https://zerofs.link/f/9Sy4M9v7oUba3LskstSkViC4VfZblDkCNIGQv63ttcLduvY/)       |
+| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46540.dvp](https://zerofs.link/f/-u8nUge_gOmZB22wPK8g4BDhDOLwL9O6MPKnvx3fs7iGXaQ/)           |
+| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-13679.dvp](https://zerofs.link/f/hxeUAbLpS2PfSTjkT6kMDaz6YMnFjf1E_gO0QDEw-7pbNpI/)           |
+| Hungarian               | x86  | [hu_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46460.dvp](https://zerofs.link/f/e6C6EzTllrSyxs0VhGvcl-4vo4Vr4JcJ0-umfyDVHghz6mE/)           |
+| Hungarian               | x86  | [hu_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38994.dvp](https://zerofs.link/f/fFSgbonSrIQeJ0Attx9wMaABa6kI_xCwH9OMxAtVZtSvUD4/)           |
+| Italian                 | x86  | [it_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46464.dvp](https://zerofs.link/f/fAlsQhQ5CCkZbW3oiBYgoAI6GhfimDbwWWpfAWMVDgjXC6E/)           |
+| Italian                 | x86  | [it_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-29180.dvp](https://zerofs.link/f/l9Pox3v6uxv2E8cWxBvuupenKitwYHIZub_6Mb4Zh1E53JE/)           |
+| Italian                 | x64  | [it_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48626.dvp](https://zerofs.link/f/2BoX3XZs50uKf-G89b_zrb4S5N0Ad6fVsJ7IxFO3M39Nov4/)       |
+| Italian                 | x64  | [it_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-29203.dvp](https://zerofs.link/f/chnu3g9eDNIcMuOvEV7MZHUI8xZnno7E4_6RdVJYMfLGkRM/)       |
+| Japanese                | x86  | [ja_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46468.dvp](https://zerofs.link/f/joismUZRiiGL-flZ8x8N3YvUoAg_9bHg37wKebzBZ1Ox30Y/)           |
+| Japanese                | x86  | [ja_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-41712.dvp](https://zerofs.link/f/M2pGU-mvE_N8vH_xmeeRcAw7608kJVcZkeCde6NzTyLQBUc/)           |
+| Japanese                | x64  | [ja_win_srv_2003_r2_enterprise_x64_with_sp2_vl_disc1_dvd_x13-66816.dvp](https://zerofs.link/f/RysjUIunddM0TW_IGU6gPd54BarkEbdmqwNE9iNJhpJlbuI/) |
+| Japanese                | x64  | [ja_win_srv_2003_r2_enterprise_x64_with_sp2_vl_disc2_cd_x13-41718.dvp](https://zerofs.link/f/TKhZxH9GA-kj2buMAi8T3G3eS4cT2z5XSxs2PtIFqgebI1s/)  |
+| Korean                  | x64  | [ko_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48634.dvp](https://zerofs.link/f/3q4EkaMCWYX3TRPBC_9prssNkPNls5Dsrnfqq4rUdfX6bus/)       |
+| Korean                  | x64  | [ko_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-28746.dvp](https://zerofs.link/f/ngamJnwu9THczZj0NZhBB_S-NQoIvmW46JMVzvKCRbYZPZs/)       |
+| Dutch                   | x86  | [nl_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46448.dvp](https://zerofs.link/f/6n3ee04Wib4Ujm8aGh9lggw_gxeJ31yQa1WekFAyjKW5uzc/)           |
+| Dutch                   | x86  | [nl_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38996.dvp](https://zerofs.link/f/QaIVYzg7rwkV9y1pqdWN8g4r5uspkoFiakIISSBw-9QkFyE/)           |
+| Polish                  | x86  | [pl_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46476.dvp](https://zerofs.link/f/2O5uZLQzWGVU79GnhzWcn78ST3nGQbshX_xNn1EHufw4BCY/)           |
+| Polish                  | x86  | [pl_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38991.dvp](https://zerofs.link/f/BN4WO8-BaGa5yvuUyIUuoPDLPLcRVWhAQs1BVXYp9jEQe8U/)           |
+| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46480.dvp](https://zerofs.link/f/q7XQQ7gWwQghvGicRWxDcRkRU25kdA4YSWIL3LmVQUSWTRE/)           |
+| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38989.dvp](https://zerofs.link/f/y_eSBPvI5voGr3RXwPI_N_r8G4nB82zlLExPbXFyMvkjJD8/)           |
+| Russian                 | x86  | [ru_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46484.dvp](https://zerofs.link/f/zEf_4Ey7ocOl_mtc15VyApro3_BpT4iADpvG_FI93jJtryA/)           |
+| Russian                 | x86  | [ru_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38990.dvp](https://zerofs.link/f/hZWquUyRjdO3tMxZPXdiKkyR65t4jkIMD7WOMuVTuHGtvuA/)           |
+| Russian                 | x64  | [ru_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48638.dvp](https://zerofs.link/f/nZ-e4DBmadWn-IdEEMcS4c6-1bUDt7LoPCkXL8MUwbE-_ts/)       |
+| Russian                 | x64  | [ru_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-40440.dvp](https://zerofs.link/f/btPowg3TBa7Zqsuq4nSZJhzgOebDx81Ngm_MKiYpWDPkeQ4/)       |
+| Swedish                 | x86  | [sv_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46492.dvp](https://zerofs.link/f/ew9HlH7GhHC1uOtr-jPOFHHuG-hL01zUIiLm_0s7FaYxD68/)           |
+| Swedish                 | x86  | [sv_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38992.dvp](https://zerofs.link/f/zMpZyeLNHPwfZHo0URWkYgWWr1_qMoQEAWrp_LlagPx_yqU/)           |
+| Turkish                 | x86  | [tr_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46496.dvp](https://zerofs.link/f/YneHYTh-8hGvz1DMU0jhfpKwNjvL0BjLwXih7o3RPFY_4Qc/)           |
+| Turkish                 | x86  | [tr_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-38993.dvp](https://zerofs.link/f/6n3Fj3q1KJz0papRviSRrikab_DVbtsI2BboAolttDYUKU0/)           |
+| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-46436.dvp](https://zerofs.link/f/beOlG71zm1rbyrFoaRLtuGHuqP4MAaUMjLPmkxCVSemMwu0/)           |
+| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_enterprise_with_sp2_vl_cd2_x13-13678.dvp](https://zerofs.link/f/thXKkOfNLxuPTfRYZPBIfTrCSLAfdbw_1M3gXuSoh2W4avA/)           |
+| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-47321.dvp](https://zerofs.link/f/J8D5YdmkdwIDk5NntOwv4sk3DnC0FqVe1fJ9dd3X5I1nYZE/)       |
+| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd2_x13-28745.dvp](https://zerofs.link/f/uZigikV2DVzNpYPrHHH7W_ZGFPnOHj3efXCsyIO41YDESjo/)       |
 
 </TabItem>
 
@@ -397,69 +397,69 @@ The files below are **full** ISO images.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x86  | [en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso (Buzzheavier)](https://buzzheavier.com/lexu5gxk38kx)<br/>[en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso (ZeroFS)](https://zerofs.link/f/a4_2NlTV-iUQvKBL-cyn7XbCx77PDzgoS5Kz3vJjIo3LFA0/)           |
-| English  | x86  | [en_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-68583.iso (Buzzheavier)](https://buzzheavier.com/x61527gl3b2q)<br/>[en_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-68583.iso (ZeroFS)](https://zerofs.link/f/jt6P63cIkwBrkulbWrqwnwhoZpZ4OUPdqwo_hOohfI9rtpY/)         |
-| English  | x64  | [en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47808.iso (Buzzheavier)](https://buzzheavier.com/3ccju6b17gkj)<br/>[en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47808.iso (ZeroFS)](https://zerofs.link/f/ltli1JU5ujP-9JG5YCfgYB8w03J697FOvdgk3k9qiHz7eUo/) |
-| English  | x64  | [en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-68587.iso (Buzzheavier)](https://buzzheavier.com/7i3r93cwaqbf)<br/>[en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-68587.iso (ZeroFS)](https://zerofs.link/f/r6BbtheEUWueeft_ArOWRv8SQFB9GbTkS8j4VaDHcgU6BLI/) |
+| English  | x86  | [en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso (Buzzheavier)](https://buzzheavier.com/lexu5gxk38kx)<br/>[en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso (ZeroFS)](https://zerofs.link/f/rowDWkeFDubumjlVGxW0Y6mqFkxvHCKcYhaO75Gt7jJpOWc/)           |
+| English  | x86  | [en_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-68583.iso (Buzzheavier)](https://buzzheavier.com/x61527gl3b2q)<br/>[en_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-68583.iso (ZeroFS)](https://zerofs.link/f/UdqpC0a_qIP3i-SvdeqlHh5oahrPlX_Zc1yCaMOWNNyNk3E/)         |
+| English  | x64  | [en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47808.iso (Buzzheavier)](https://buzzheavier.com/3ccju6b17gkj)<br/>[en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47808.iso (ZeroFS)](https://zerofs.link/f/fswV5ZfCkpec25VTZtkVPDImWEEqRuPL_uE5UJNn4At2m-M/) |
+| English  | x64  | [en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-68587.iso (Buzzheavier)](https://buzzheavier.com/7i3r93cwaqbf)<br/>[en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-68587.iso (ZeroFS)](https://zerofs.link/f/RIFGiN0-sQZgEVVTXuaK1NUFzJ6xmPBZx5fy5_RlQ7keEcc/) |
 
 The files below are **DVP patches** that use the above ISO images for their respective architectures as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language                | Arch | Link                                                                                                                                             |
 | :---------------------- | :--- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46528.dvp](https://zerofs.link/f/yb_wfOg50bDgHcoUFZtpuEhXdRWhNE7gK0OsGeFxxEbaRds/)           |
-| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-27857.dvp](https://zerofs.link/f/m6n1IlTx6vEq9MNxkkm-kOTXSrCUPK__-Rz1im1hxaKHwRI/)           |
-| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47353.dvp](https://zerofs.link/f/xRKzT5yVAy4XJX-LjM5i1CTBPijKHL6Ah6AW5uRqO2IMsuI/)       |
-| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-32642.dvp](https://zerofs.link/f/NXA9a3-vqbLawfvi1NmFQl8RhmLNs_MhgI6Ely9x9OFxEwE/)       |
-| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46532.dvp](https://zerofs.link/f/HCHXV9YdUwFKtQ5JYnHgvCH4x-ga6v_oyY6bpsWnA4DzWXU/)           |
-| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-13942.dvp](https://zerofs.link/f/Bo-U4bfpQ-Bv86GwhpMC9asnjkeD-QtfdfUZWmD9VuXQfD0/)           |
-| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47363.dvp](https://zerofs.link/f/-byA4jMIo2KE74DraBQxCUZ9A12aw3dJzQbC7-YMwtrQvVI/)       |
-| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-28819.dvp](https://zerofs.link/f/rTXVRRuzmZ094fFkcm_AvJYsXihsGtJxAwgXC36pcwwWVxU/)       |
-| Czech                   | x86  | [cs_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46544.dvp](https://zerofs.link/f/d3j1Fca8htH_g-N1AyNrsD7qOjzc3UIV8cVN1yeytTuTnIo/)           |
-| Czech                   | x86  | [cs_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40657.dvp](https://zerofs.link/f/gAuqaif3XSlgRIfSlYHghmOUB4-n7CnUbgRskLTcIFcDI8Y/)           |
-| German                  | x86  | [de_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46556.dvp](https://zerofs.link/f/ek8fULOWqaazQdRKpysalCK2l0kU6z5igjosYCEXQvwiu-w/)           |
-| German                  | x86  | [de_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-12185.dvp](https://zerofs.link/f/PAZMTga6cyFfuq-usNzXoLLnRJ1_9vlzhX-eAAk2a-rg-N4/)           |
-| German                  | x64  | [de_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47718.dvp](https://zerofs.link/f/eB4Xz7DcotwsRa_bRmkt7tFlzGl_xkaL0Qp13WGABkDMke8/)       |
-| German                  | x64  | [de_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-20479.dvp](https://zerofs.link/f/Z6_8gWeEbk-XOo_LLKJa4tVEOCVDmUBbjgyVOoKHfeDYVGY/)       |
-| Spanish                 | x86  | [es_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46588.dvp](https://zerofs.link/f/Q2nT-KG39257GBpzMhgf9inzxTLQn_gXW394GpsTShmHODs/)           |
-| Spanish                 | x86  | [es_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-12300.dvp](https://zerofs.link/f/FOQdSVEpQgFAJ8RtajwCbWwf-x6rCyr9vUOPx8EqPGqJOwk/)           |
-| Spanish                 | x64  | [es_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47652.dvp](https://zerofs.link/f/338mLkdEbgLWP0HCgY1RYc7A73HDi6zDQ_S0fIzZL7l8n3k/)       |
-| Spanish                 | x64  | [es_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-20488.dvp](https://zerofs.link/f/4H3f915oKdOO4upTiI9yeehz2QfZtRM_9O4oWO-I-oWOANw/)       |
-| French                  | x86  | [fr_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46552.dvp](https://zerofs.link/f/i9n_UC7DUk644cboipfxTEZ5g0Xob0zY2_2yFvs51KelurU/)           |
-| French                  | x86  | [fr_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-12291.dvp](https://zerofs.link/f/dfQyQ7hvKnRDA1sAGHsGhFTV3UbiqBebWLEXiQe4RAE7_3g/)           |
-| French                  | x64  | [fr_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47708.dvp](https://zerofs.link/f/at3duT3qasQiaXWWkuypKYKhXhuzwG8LHzlW_WFOvWLfE-A/)       |
-| French                  | x64  | [fr_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-20455.dvp](https://zerofs.link/f/RSS2NFjOicEvC5c5BTZPqdqaZCg_MATk0Ktry5o5xgYAzEQ/)       |
-| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46440.dvp](https://zerofs.link/f/bNMqBtEvFuWasJc-ouWa7j7CWi1OkBmBlWhqxUlXbZUL22E/)           |
-| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-13943.dvp](https://zerofs.link/f/GFy0XwHK-DDyiaO8zqrDtZ3kxk-u8ygu0JyBENmcZRc7xY4/)           |
-| Hungarian               | x86  | [hu_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46560.dvp](https://zerofs.link/f/Xr6xXA3Y9hITcv9KXozV4VI5-nUxfKJlXpAUL1CI3z0_8s8/)           |
-| Hungarian               | x86  | [hu_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40660.dvp](https://zerofs.link/f/cqASiDvLF3oSiY7UNsUDjAiR54zWC2VFQIh5ZjWq0sNyr94/)           |
-| Italian                 | x86  | [it_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46564.dvp](https://zerofs.link/f/3p2kSQLY7K9wmyCgEhb-hkgH5KNYE27cqdyVd0odZpetRF4/)           |
-| Italian                 | x86  | [it_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-29193.dvp](https://zerofs.link/f/FMie76VlR9HHSMKjZJmqoV7KMnzyXOle7Wb7DXOxEozv2OM/)           |
-| Italian                 | x64  | [it_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47386.dvp](https://zerofs.link/f/miVV7ds5n_nHcbTsPUzBMCGm9enSuNyN2Hupy2Qz1zkOIMo/)       |
-| Italian                 | x64  | [it_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-29791.dvp](https://zerofs.link/f/pX6ov7gm1cqZKZb-GyaOGIsUA44sm6p6ddtJbpVTz_waXnM/)       |
-| Japanese                | x86  | [ja_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46568.dvp](https://zerofs.link/f/HWuVbp9HvWDqpxxWuSRPXenLTy02MOTmgn4RufxVzBY9Sa0/)           |
-| Japanese                | x86  | [ja_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-41709.dvp](https://zerofs.link/f/H_9_E5KIKWgCHYrXML4T_9GW2mCUd6neIgDWE8Nr1IBHCqU/)           |
-| Japanese                | x64  | [ja_win_srv_2003_r2_standard_x64_with_sp2_vl_disc1_dvd_x13-66820.dvp](https://zerofs.link/f/MBuL4Tq9gTx33Urs-MKHzuiyD0pInmeQkEMORWeMFgjGuIo/) |
-| Japanese                | x64  | [ja_win_srv_2003_r2_standard_x64_with_sp2_vl_disc2_cd_x13-41715.dvp](https://zerofs.link/f/vReNaMKO759oYi6BHDY0j4BCC_jFwFttgv74_G-rSB4iGvE/)  |
-| Korean                  | x64  | [ko_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47636.dvp](https://zerofs.link/f/MSnpYGj650cFPiuKgh2QDaFuAGSTrI3reVw8OSWeF06QGqk/)       |
-| Korean                  | x64  | [ko_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-28821.dvp](https://zerofs.link/f/22F1ZwhMAv82W_8mGC6sizUteFJ0oXU-TFXummMkJhlRruU/)       |
-| Dutch                   | x86  | [nl_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46548.dvp](https://zerofs.link/f/GjBOCPeivEBrkUrvgD2Clr_r3E_PWfE7BiNpT2FNaSL5e20/)           |
-| Dutch                   | x86  | [nl_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40655.dvp](https://zerofs.link/f/cW6fsy1755_Kdec7GOlULfX9_XWEAY9rks7nK5rNRPEOC0s/)           |
-| Polish                  | x86  | [pl_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46576.dvp](https://zerofs.link/f/7zfPTtXUSiBhUPcvWXLfoMJK2is8R7I2ZqqOwF_4hEC6mRE/)           |
-| Polish                  | x86  | [pl_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40654.dvp](https://zerofs.link/f/g7QxtaK2m-H1zLB2oruzEzZiM1eKWeP5jq76PPdcTTZZKtA/)           |
-| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46580.dvp](https://zerofs.link/f/s1oFxIHsj6KZ-ksM1n_GAr8JsNlED0h_QHyfU7GGeoV9cC4/)           |
-| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40653.dvp](https://zerofs.link/f/RANIj7Gs_FsUe8ZcAQ5dNg1f5Rh7Fc0ho4J3nTULVj9WKc4/)           |
-| Russian                 | x86  | [ru_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46584.dvp](https://zerofs.link/f/R3QCi49XzlUXLggGs9ltDKDlS96dyWFcyjPHymqyRmDISas/)           |
-| Russian                 | x86  | [ru_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40656.dvp](https://zerofs.link/f/fD4E1PCDy0Ujaxq4wL3SI81DDP0F5e3Ctp9rmUe7cFVUQr4/)           |
-| Russian                 | x64  | [ru_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-48326.dvp](https://zerofs.link/f/vIOFiPLDaFm0jPtyMmxdIozW8Gy-zYVyjebQh5NtG_SEARQ/)       |
-| Russian                 | x64  | [ru_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-40704.dvp](https://zerofs.link/f/4w8u6J5Lsi1D9h4C4RKfXcAb-8aoGQZHmFbIMBm5f_8mPjE/)       |
-| Swedish                 | x86  | [sv_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46592.dvp](https://zerofs.link/f/1zg9o42T_BDnK5K-8tZaIn02yKzHo2oEoCFVTr6fZ8IJs9g/)           |
-| Swedish                 | x86  | [sv_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40658.dvp](https://zerofs.link/f/11GAQa5Yo6SX_y2tMG5aEe0UFXRNm41TSa3Xf2Cm0NniGCI/)           |
-| Turkish                 | x86  | [tr_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46596.dvp](https://zerofs.link/f/3BEi9z2BZ3uCgecK8UcNQhf94IQM6V_U2VRbWWSt1Wy9BFM/)           |
-| Turkish                 | x86  | [tr_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40659.dvp](https://zerofs.link/f/ftjk3Cwt3WDQwJ6IjFgr4GN19bJNQPYwXoDjeAWuTFxMH5I/)           |
-| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46536.dvp](https://zerofs.link/f/DYyO_ml2dvNl8YoQKPPqfA6LaIAx-VTrk7PS6hP9NF8Y_fQ/)           |
-| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-13941.dvp](https://zerofs.link/f/dH_smi6SQQtWaRYaN3kEIKkTf4C2CJOZlvac4HSn-zoSlPU/)           |
-| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47698.dvp](https://zerofs.link/f/xTB8Y_m64aA6Cra3KuWo0Qa5M3Ge3jHhhUVSkfFkk8jBvlk/)       |
-| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-28820.dvp](https://zerofs.link/f/PzRP9AzQN96HlwjByAu_4_tHmw6Rjti3gFeeSkT9G5dZT4A/)       |
+| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46528.dvp](https://zerofs.link/f/nirVCexUGKYO7Af3Zu5IeFruGNU1mNfHIIqHDXnv1qsewc4/)           |
+| Portuguese - Brazil     | x86  | [br_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-27857.dvp](https://zerofs.link/f/RoZFagmUlREI21HDXL7re3c48d65Vu6aGXGo4eE8n4tvVm4/)           |
+| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47353.dvp](https://zerofs.link/f/G0eopiYbG-XutMp-QicBUVKtbCPEeEx7aiOnnguoxtfgs6A/)       |
+| Portuguese - Brazil     | x64  | [br_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-32642.dvp](https://zerofs.link/f/x1cLRDqxbnTDo5LO0bbjKay0VkeK_8rIe_80wTqzF9UlBWI/)       |
+| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46532.dvp](https://zerofs.link/f/Bw5FQ3Am9TSaJe9qLMxTnH4tKSwLbBQJP1ZqCJnTkB76arE/)           |
+| Chinese - Simplified    | x86  | [cn_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-13942.dvp](https://zerofs.link/f/AlCzlXI-GU73eOskS8hdKn7f_CfY9N32rIvtI2fiaY3xbhs/)           |
+| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47363.dvp](https://zerofs.link/f/mIHxKb915Z4XC6eDKPGTYWrWaVL1qjoMgVjiccgOatPq3bw/)       |
+| Chinese - Simplified    | x64  | [cn_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-28819.dvp](https://zerofs.link/f/W0McbDOCOnU3flyXlQverXdwrm3lxzzqk-qazED0RX7ohp0/)       |
+| Czech                   | x86  | [cs_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46544.dvp](https://zerofs.link/f/WN1z5f3SG9Bm4oaHcxKgAwthcVxEo5rCeAHiSPeFqJ46Cjs/)           |
+| Czech                   | x86  | [cs_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40657.dvp](https://zerofs.link/f/nRXZWvix271VgovcrCVKrrof10RLu-_LL0e51x89R0ucqiM/)           |
+| German                  | x86  | [de_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46556.dvp](https://zerofs.link/f/1RRUdj59BSp19dpFTeNCQHG9guI2Q4X7KEVr130nxlNUOLY/)           |
+| German                  | x86  | [de_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-12185.dvp](https://zerofs.link/f/Q1_35daQvZs-tD4LusyFZYncBNqJHnfpzN89ewUmy0q0Wn0/)           |
+| German                  | x64  | [de_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47718.dvp](https://zerofs.link/f/Ny5UtlHBeLrgh9FvzDF2cnfMLIuz4ykQ-QNeWbldrirGUIE/)       |
+| German                  | x64  | [de_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-20479.dvp](https://zerofs.link/f/68EI3slwdLfXSA5Ew4wr3Nr4BVmtNhf2T_HWQx6k8LvB7mM/)       |
+| Spanish                 | x86  | [es_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46588.dvp](https://zerofs.link/f/1T3BxhPMcogYHtfC7dac-3JlOU_Lh0gb0eYwvBLGLyNMC3k/)           |
+| Spanish                 | x86  | [es_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-12300.dvp](https://zerofs.link/f/YTdtgQJg3RRw3vpWNrp_40C2RDcqcLwqoQ0yFvQKHMDQEHU/)           |
+| Spanish                 | x64  | [es_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47652.dvp](https://zerofs.link/f/VTr_jN_LUPpnXJEy6Bml3W7Am1upJVb9u-RyyMomnR_QEf8/)       |
+| Spanish                 | x64  | [es_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-20488.dvp](https://zerofs.link/f/CeSZ-08UoTNdRnrMBARhVyr8GWi-wwuXoPDFgHl6BDgaV6Q/)       |
+| French                  | x86  | [fr_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46552.dvp](https://zerofs.link/f/4Jh-rFi2d8_AfhG3_jFbxAvW2xAjnJfdeaiQxyzsTVSPr0U/)           |
+| French                  | x86  | [fr_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-12291.dvp](https://zerofs.link/f/_WWOBqxyadSmUytXqZkXEBncH-C8F8wHkLZ-CYp3eUaREtM/)           |
+| French                  | x64  | [fr_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47708.dvp](https://zerofs.link/f/L1u3hTSw-VaCPYEHFYU9EbGyyf4dVUzSfhisJbTiqF4DjEM/)       |
+| French                  | x64  | [fr_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-20455.dvp](https://zerofs.link/f/5TK5U1f_RtEdu19sIRXBT6FkLZkzzqGJ1soX2fw-W-D8cSc/)       |
+| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46440.dvp](https://zerofs.link/f/IAn8zJ6RVCwag1sbmMGVKmM0fa-a_NI_y2wXDz4mbSTJLpw/)           |
+| Chinese - Hong Kong SAR | x86  | [hk_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-13943.dvp](https://zerofs.link/f/27_xfXXxrIjq2fxYSROAqjEU85ZaMuu-Y7JJb7eAplq1U80/)           |
+| Hungarian               | x86  | [hu_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46560.dvp](https://zerofs.link/f/NYKaBNaYFrG31kAkYHV4wECbIdvxPQDvAFSQpPbdCqmTXv0/)           |
+| Hungarian               | x86  | [hu_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40660.dvp](https://zerofs.link/f/9V_-uZkGNJSvxdf0Dieskf6XOmNBUJh4GaA7wh_qIihik-I/)           |
+| Italian                 | x86  | [it_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46564.dvp](https://zerofs.link/f/lP2x4xSTZx5GXHCRQvdVjaB2GMgycddCFBwsfHUGGmweJmE/)           |
+| Italian                 | x86  | [it_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-29193.dvp](https://zerofs.link/f/-exF4aBtgq3rkMZwOmIhCW4ZKokZiEBd5eh70-G7wJRRQu0/)           |
+| Italian                 | x64  | [it_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47386.dvp](https://zerofs.link/f/zHrkfuhMK1Pv8o-XVR0T0adMhb6l7Ozs6iEANPEHjpYxBNA/)       |
+| Italian                 | x64  | [it_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-29791.dvp](https://zerofs.link/f/X_IP6b9Qo6MWuCQWAiLBXxDNTr0zfLCf1823tP2l5PGRIxs/)       |
+| Japanese                | x86  | [ja_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46568.dvp](https://zerofs.link/f/BtCRMTKUqZtRIomjNcXHcmT1hZR2icpFADnrqKRIgm0PnBc/)           |
+| Japanese                | x86  | [ja_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-41709.dvp](https://zerofs.link/f/0nFaM0VKARL2IaDrNLN9UsO_Q6McZFDTQ4vf9cQc8lccIx8/)           |
+| Japanese                | x64  | [ja_win_srv_2003_r2_standard_x64_with_sp2_vl_disc1_dvd_x13-66820.dvp](https://zerofs.link/f/ltagmPU6h2QOEGNDYUlOl5vndCzJ8OuYz_BxBpIXLduQYNc/) |
+| Japanese                | x64  | [ja_win_srv_2003_r2_standard_x64_with_sp2_vl_disc2_cd_x13-41715.dvp](https://zerofs.link/f/W8UiUo8cVIFtvHmlmqI7OnwfygeYB04bByKyVZYvls0oiqs/)  |
+| Korean                  | x64  | [ko_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47636.dvp](https://zerofs.link/f/ObcHu40Yez6u8OSoLDII-WUMnNsl2lnJ40Uh6XEDKYaT2SI/)       |
+| Korean                  | x64  | [ko_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-28821.dvp](https://zerofs.link/f/-YGlIIbxov80tJVqH-yMegmCmmOAhsIIxmcx9qUeaPupU_s/)       |
+| Dutch                   | x86  | [nl_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46548.dvp](https://zerofs.link/f/C4JBcaGUfDeYTOlqwUXaXB4375GotrTwX9rgujwqUYu_yJM/)           |
+| Dutch                   | x86  | [nl_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40655.dvp](https://zerofs.link/f/C9uECYY0rHym2ECbLyJuz6IFXFkvabkz0qYEYPnwMkrb-GY/)           |
+| Polish                  | x86  | [pl_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46576.dvp](https://zerofs.link/f/17VdyGNRsBLZS1aHKxI7-8zpvKeTc8biFCo_FghtZeGlxXA/)           |
+| Polish                  | x86  | [pl_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40654.dvp](https://zerofs.link/f/ckcqh-pYyrWQXH9CNauUbMnxX8a73slGGTH3LuL36SY8PaA/)           |
+| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46580.dvp](https://zerofs.link/f/u7lgDBkkVT35i0cC6iKvjpJqYfbAOs0UP3EaOUI56o9qak4/)           |
+| Portuguese - Portugal   | x86  | [pt_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40653.dvp](https://zerofs.link/f/UJgbY1xLbC4DYkH8lbHK5ui9yJiuyYPkXJdcm4tfaCX7y0E/)           |
+| Russian                 | x86  | [ru_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46584.dvp](https://zerofs.link/f/1MYNd0X7h8gKmMH_EKCPd7RM_AE9sdMFFijs9WqHwIuqskU/)           |
+| Russian                 | x86  | [ru_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40656.dvp](https://zerofs.link/f/MflRYmhdPlCs7J9Df1bqOe6rtOLS8IIQVvQdg8vviQVEnsQ/)           |
+| Russian                 | x64  | [ru_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-48326.dvp](https://zerofs.link/f/ayugbtt9DWb19EsIil4cIIMEgArmbo0k6riNSnzlJhnm_mM/)       |
+| Russian                 | x64  | [ru_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-40704.dvp](https://zerofs.link/f/t2bNC07AK9qUVrExZ_OXHARnjaWD3kLuBUpEY_gZtWgX8Eo/)       |
+| Swedish                 | x86  | [sv_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46592.dvp](https://zerofs.link/f/Gwy96cUqvVwFqScDwbHc77Vf_5tqsLSDOdgMArDfaTHQtuI/)           |
+| Swedish                 | x86  | [sv_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40658.dvp](https://zerofs.link/f/xya_OpLrXL0Zos4ssmQMK5F_bHZ47HW17hDMLfsa7YvwOm4/)           |
+| Turkish                 | x86  | [tr_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46596.dvp](https://zerofs.link/f/ZBdtX4MfotvxUpJ13u8KlgmHX-khyeSjQGC4BhUD_UDkOVo/)           |
+| Turkish                 | x86  | [tr_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-40659.dvp](https://zerofs.link/f/EA91pFvoDGU6tRSc3jf4gtyQCnwEWtFWvDz4t9e_6AFS30I/)           |
+| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_standard_with_sp2_vl_cd1_x13-46536.dvp](https://zerofs.link/f/VNcJoAHX6AWK93yNZg5loeXjzh-Z4x3vIDLwX3llxW_JYBY/)           |
+| Chinese - Traditional   | x86  | [zh_win_srv_2003_r2_standard_with_sp2_vl_cd2_x13-13941.dvp](https://zerofs.link/f/2DAtnkInHLXiNcdxGtCQ4lkwv-Z-S8K3HqIX-rMIMSjmJMk/)           |
+| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47698.dvp](https://zerofs.link/f/N4B8y29AnxR0gogYtzRR1d4_RFYToxNy3sH_x5h8yjrRpnQ/)       |
+| Chinese - Traditional   | x64  | [zh_win_srv_2003_r2_standard_x64_with_sp2_vl_cd2_x13-28820.dvp](https://zerofs.link/f/aYP-6tfb4gpA6yr8ENeL_FSkfkOwUPg7ndk0r3c80EdIHhA/)       |
 
 </TabItem>
 
@@ -475,7 +475,7 @@ Build - 25398.2274 (Apr 2026)
 
 | Language  | Arch | Link                                                                                                                                                                                                             |
 |:----------|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| English   | x64  | [en-us_windows_server_version_23h2_updated_april_2026_x64_dvd_2a1af4bb.iso](https://zerofs.link/f/6oC-vUX85ib85NfNjQJl9pN83gvN4-BZACUfT49C-fVbTuSnZWm1gMOJwkJZ0L1-e-E/)|
+| English   | x64  | [en-us_windows_server_version_23h2_updated_april_2026_x64_dvd_2a1af4bb.iso](https://zerofs.link/f/s191O1UT3_pTAC-Jye-ppkb87KPAqsXWHZSASvzH57dxKchPS90dZ2qM4PnVkTISV5Y/)|
 
 </TabItem>
 

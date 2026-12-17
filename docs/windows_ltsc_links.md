@@ -382,87 +382,87 @@ The files below are **full** ISO images.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x64  | [en_windows_10_enterprise_ltsc_2019_x64_dvd_5795bb03.iso (Buzzheavier)](https://buzzheavier.com/kmr0i1zoz8g8)<br/>[en_windows_10_enterprise_ltsc_2019_x64_dvd_5795bb03.iso (ZeroFS)](https://zerofs.link/f/lFXu4lcuqq4SW1_FAVk_jVzsmy5AgoT38v2kJuWucpfRSNI/) |
-| English  | x86  | [en_windows_10_enterprise_ltsc_2019_x86_dvd_892869c9.iso (Buzzheavier)](https://buzzheavier.com/9es30p2w8fsb)<br/>[en_windows_10_enterprise_ltsc_2019_x86_dvd_892869c9.iso (ZeroFS)](https://zerofs.link/f/121sRU1h4CUfCmGLTvWYWlkjC4ZTS0Z_iOwagyykz49ARVg/) |
+| English  | x64  | [en_windows_10_enterprise_ltsc_2019_x64_dvd_5795bb03.iso (Buzzheavier)](https://buzzheavier.com/kmr0i1zoz8g8)<br/>[en_windows_10_enterprise_ltsc_2019_x64_dvd_5795bb03.iso (ZeroFS)](https://zerofs.link/f/gfAWqyHvMGgPw5ZaksPzPwhbYSs-0sgVcEQWGT3BrOdgPOA/) |
+| English  | x86  | [en_windows_10_enterprise_ltsc_2019_x86_dvd_892869c9.iso (Buzzheavier)](https://buzzheavier.com/9es30p2w8fsb)<br/>[en_windows_10_enterprise_ltsc_2019_x86_dvd_892869c9.iso (ZeroFS)](https://zerofs.link/f/srZOMxhCrLuIcdYnyqQmtfVNBGQzgTOkJ_G_aTs7Gdg5Ilk/) |
 
 The files below are **DVP patches** that use the above ISO images for their respective architectures as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language               | Arch | Link                                                                                                                                                   |
 |:-----------------------|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Arabic                 | x64  | [ar_windows_10_enterprise_ltsc_2019_x64_dvd_a1f42c56.dvp](https://zerofs.link/f/GwMmoLL3ENIaRH55r6crdwQ6W_a-y2wZXIgJU5PBWo7vnmg/) |
-| Arabic                 | x86  | [ar_windows_10_enterprise_ltsc_2019_x86_dvd_8faea15c.dvp](https://zerofs.link/f/F-7pfsDhw1qKCj5lZ5RB3GF00NamCXomlqpwP-IkhXM2fVw/) |
-| Bulgarian              | x64  | [bg_windows_10_enterprise_ltsc_2019_x64_dvd_65c7e0c3.dvp](https://zerofs.link/f/ipiIfsjZo-mbHViwdSjapiP5WLRgit929KSasCIbaufzdcc/) |
-| Bulgarian              | x86  | [bg_windows_10_enterprise_ltsc_2019_x86_dvd_73c555b7.dvp](https://zerofs.link/f/nz00FzJEavv_-8Gqfzhug3OkSwvw6ioWmt8X3cVw4SGBxOI/) |
-| Chinese-Simplified     | x64  | [cn_windows_10_enterprise_ltsc_2019_x64_dvd_9c09ff24.dvp](https://zerofs.link/f/f7rRP65eJIKsjSS7AhFz8xvIMkr5JqZYtekg4TBs10WqosM/) |
-| Chinese-Simplified     | x86  | [cn_windows_10_enterprise_ltsc_2019_x86_dvd_1814dbab.dvp](https://zerofs.link/f/On2-2rJk4wESgNZQ1zQpk_T3lwvrSbulJ_WEukA9zgsoz8g/) |
-| Czech                  | x64  | [cs_windows_10_enterprise_ltsc_2019_x64_dvd_b15b47cf.dvp](https://zerofs.link/f/KOe3otnsDIOqaFh2R3vsHWeCkEpRwY8czTNWkBnkFpl9XL8/) |
-| Czech                  | x86  | [cs_windows_10_enterprise_ltsc_2019_x86_dvd_b3b102f8.dvp](https://zerofs.link/f/q3kUYNq2i-OW048Z6qhEySKQ1ao1vYsHUqDC5m9Z8iONwcU/) |
-| Chinese-Traditional    | x64  | [ct_windows_10_enterprise_ltsc_2019_x64_dvd_c301154f.dvp](https://zerofs.link/f/Jh7u0-whHimUjGOy9LEzj61zFHtertHWZW7seaHtq_V4ssM/) |
-| Chinese-Traditional    | x86  | [ct_windows_10_enterprise_ltsc_2019_x86_dvd_9096dec8.dvp](https://zerofs.link/f/TLQ6__vYy0duSkareTLwTIR8R4ot7F_hi_ordVt_06W-s30/) |
-| Danish                 | x64  | [da_windows_10_enterprise_ltsc_2019_x64_dvd_772bd569.dvp](https://zerofs.link/f/TTlvNJyaVFLk-RzQUjsTlYO4aS9Ot2XmI2wxSuiVLeQNxtw/) |
-| Danish                 | x86  | [da_windows_10_enterprise_ltsc_2019_x86_dvd_54ea3b7c.dvp](https://zerofs.link/f/7PQ3_Ali4RzRUSRRGBbdk70qPPbUBk1Zj4aR3Z4w__JkPZA/) |
-| German                 | x64  | [de_windows_10_enterprise_ltsc_2019_x64_dvd_34efbe54.dvp](https://zerofs.link/f/S5lEGB3DgGIMpF94BLfplSCsGcJHFSVVPCsZ0zEzpnzyuYw/) |
-| German                 | x86  | [de_windows_10_enterprise_ltsc_2019_x86_dvd_b003dc50.dvp](https://zerofs.link/f/SIGJ5JMuTni3lg4oYAgSBimgZOUw-FjiOfTAjNQ-GocTbnY/) |
-| Greek                  | x64  | [el_windows_10_enterprise_ltsc_2019_x64_dvd_25ea66b9.dvp](https://zerofs.link/f/q1XYyMTjEt_U3iuHZ1x2QwdVWoBifRkwaWfaZJIepaZSPHg/) |
-| Greek                  | x86  | [el_windows_10_enterprise_ltsc_2019_x86_dvd_d8746855.dvp](https://zerofs.link/f/jOCu8vpM63OLNbhQD4XKC-wyaK9JB1azByO_7JkeWyd7XHw/) |
-| English-United Kingdom | x64  | [en-uk_windows_10_enterprise_ltsc_2019_x64_dvd_723dfbc1.dvp](https://zerofs.link/f/F_yszgjd6_XemlKGh4Iepo1rR2qNRqq0GAPGzh7GlH8O_WU/) |
-| English-United Kingdom | x86  | [en-uk_windows_10_enterprise_ltsc_2019_x86_dvd_ae3afea1.dvp](https://zerofs.link/f/Y-cy1T-KaANC9K-fITuBWToyU7mZHdokEUhibYiDGa6cXOM/) |
-| Spanish                | x64  | [es_windows_10_enterprise_ltsc_2019_x64_dvd_44a5b896.dvp](https://zerofs.link/f/hzzv66OtxLKKD3lWjGq2SGQ0jtRPbolvhcZXk65L0rS8BLA/) |
-| Spanish                | x86  | [es_windows_10_enterprise_ltsc_2019_x86_dvd_84f6ff1d.dvp](https://zerofs.link/f/RkAPcqaIw7U87pGIdBHHdszfdqbYSRnvzalGDnQmeyJqLB0/) |
-| Spanish-Mexico         | x64  | [es-mx_windows_10_enterprise_ltsc_2019_x64_dvd_686cdfbe.dvp](https://zerofs.link/f/sbZkYunCWxzVyS1JRf_xXzgNAakd-Zhxu7laTPg6CrtGS4s/) |
-| Spanish-Mexico         | x86  | [es-mx_windows_10_enterprise_ltsc_2019_x86_dvd_a706f07d.dvp](https://zerofs.link/f/yoQkeKkh449CiWEdTa9BvyAiLFZjXa2fF2Dq8CFKILThJDc/) |
-| Estonian               | x64  | [et_windows_10_enterprise_ltsc_2019_x64_dvd_509e0d4c.dvp](https://zerofs.link/f/lWoFQGDyTDvs1wEs5HQ48zpOl8y4OQZtljBMWzS4rDI8hLI/) |
-| Estonian               | x86  | [et_windows_10_enterprise_ltsc_2019_x86_dvd_56908605.dvp](https://zerofs.link/f/_1AQ40I4ND7WAscdicU7Edn_CISRgZShg2ZQIfg0E0YEiy8/) |
-| Finnish                | x64  | [fi_windows_10_enterprise_ltsc_2019_x64_dvd_8e6aaf2c.dvp](https://zerofs.link/f/vhhFd6Ar5EsHlyAZGUWc1giCTsfLWsVf7EuDm6zKlzWqLYQ/) |
-| Finnish                | x86  | [fi_windows_10_enterprise_ltsc_2019_x86_dvd_8016a99b.dvp](https://zerofs.link/f/HbQI3AVXs-v282k3F2IUDkoz4yDrCnQjbH9KCUXMG-3-3wY/) |
-| French                 | x64  | [fr_windows_10_enterprise_ltsc_2019_x64_dvd_d64b363d.dvp](https://zerofs.link/f/HltoQodVd9XpuZ2jvuYGuzMcYeWvpSnf0BxuDflsVnNWf-U/) |
-| French                 | x86  | [fr_windows_10_enterprise_ltsc_2019_x86_dvd_6718a277.dvp](https://zerofs.link/f/lgHBOuUPv4sDF3SBwSAKinrBXlEf2XY0LduWYd2IDbI67yE/) |
-| French-Canada          | x64  | [fr-ca_windows_10_enterprise_ltsc_2019_x64_dvd_a77dd2c4.dvp](https://zerofs.link/f/H-5d_fl_rqS7Qx0rZXyi6UZvicrIsQKTOmKY0rT3ZLKsPpE/) |
-| French-Canada          | x86  | [fr-ca_windows_10_enterprise_ltsc_2019_x86_dvd_21e007a6.dvp](https://zerofs.link/f/jA3fTrMmjB9X2yMhaVNP96t6__hz8Z5ujo5IjJvv7ilZv9c/) |
-| Hebrew                 | x64  | [he_windows_10_enterprise_ltsc_2019_x64_dvd_a5032f00.dvp](https://zerofs.link/f/Y5iNJTdpcLSkaZZx28KgHmW1u68cJpswnFJVoyB3TpBAMwI/) |
-| Hebrew                 | x86  | [he_windows_10_enterprise_ltsc_2019_x86_dvd_e35105b4.dvp](https://zerofs.link/f/PGg7w6iCADFGNaKYLxjzO-DaBGT5eDlXZxHnT6jxqAq_3DY/) |
-| Croatian               | x64  | [hr_windows_10_enterprise_ltsc_2019_x64_dvd_0154a57e.dvp](https://zerofs.link/f/81flJEJrtIzhvJNI0tiDa78dgkTELcLmNvZsorpH6pBoLqc/) |
-| Croatian               | x86  | [hr_windows_10_enterprise_ltsc_2019_x86_dvd_978cda23.dvp](https://zerofs.link/f/ey4tO1xvIsTAMNxXiuUNn7mzC3U_zff3pJcGgdwlM2DyT9c/) |
-| Hungarian              | x64  | [hu_windows_10_enterprise_ltsc_2019_x64_dvd_7afb1447.dvp](https://zerofs.link/f/jbmQiFxsAQ8irzE08mhwKtjRo8P8gNqpiJ0tPsfhK6dkajA/) |
-| Hungarian              | x86  | [hu_windows_10_enterprise_ltsc_2019_x86_dvd_c59bde73.dvp](https://zerofs.link/f/1zeEKCgx3h0_jPKSg-I67V4KI-hNkwt9LzKiI-jl8OVAFVE/) |
-| Italian                | x64  | [it_windows_10_enterprise_ltsc_2019_x64_dvd_e8629a2f.dvp](https://zerofs.link/f/sSfSEfHuS3irXnguCwL9rxEnlWKOCpUMexCSS0S-XxcaLkQ/) |
-| Italian                | x86  | [it_windows_10_enterprise_ltsc_2019_x86_dvd_0908d54b.dvp](https://zerofs.link/f/79ViA5vdAnqunQKkBD7mu07484B11vCQNwXvkaJTWxA-lE4/) |
-| Japanese               | x64  | [ja_windows_10_enterprise_ltsc_2019_x64_dvd_c67b830b.dvp](https://zerofs.link/f/ddeO1izgtm56fWX0wQOYuF_SzL88LizOYse57LM37Z2BCDA/) |
-| Japanese               | x86  | [ja_windows_10_enterprise_ltsc_2019_x86_dvd_72e8b031.dvp](https://zerofs.link/f/UVmjJb9mJzgn4z2Q3WCdo7G_59ABmOfwefkWDFqySIWtT4E/) |
-| Korean                 | x64  | [ko_windows_10_enterprise_ltsc_2019_x64_dvd_67887e3e.dvp](https://zerofs.link/f/A285oj6rINSIfen7fViTlOkgJjjAr17moAdY9WS8bTqPP_8/) |
-| Korean                 | x86  | [ko_windows_10_enterprise_ltsc_2019_x86_dvd_4df783b1.dvp](https://zerofs.link/f/mGMtjLEMKXClH3UL42gyyKGt0NecUD78r4jIoMbvuO41n8s/) |
-| Lithuanian             | x64  | [lt_windows_10_enterprise_ltsc_2019_x64_dvd_5f505ee8.dvp](https://zerofs.link/f/EAVsTv5dvcvcb4_Juf7yLvVI0Afm_TsAIpnpvEjnHMpFccY/) |
-| Lithuanian             | x86  | [lt_windows_10_enterprise_ltsc_2019_x86_dvd_d3df66d2.dvp](https://zerofs.link/f/oEQoE39NZ7JRs6KBBjvgwqARQ_2YsIt5rdk2jGtA3tkwX0w/) |
-| Latvian                | x64  | [lv_windows_10_enterprise_ltsc_2019_x64_dvd_410d73cd.dvp](https://zerofs.link/f/YHc6V2Twd83UBxQ7ymsj1EaITNynfd-mwPYt4mJHdLu12h8/) |
-| Latvian                | x86  | [lv_windows_10_enterprise_ltsc_2019_x86_dvd_c4ab014e.dvp](https://zerofs.link/f/kW3YVuG6l8K5Ub4t7og_v7HPqGZ3bki20Oaf8cz9hSzkYms/) |
-| Norwegian-Bokmal       | x64  | [nb_windows_10_enterprise_ltsc_2019_x64_dvd_512b1b80.dvp](https://zerofs.link/f/UEmtwRITYQY3ybRGSn7bY7zJPVytZwbT8SVXgahCely_MjU/) |
-| Norwegian-Bokmal       | x86  | [nb_windows_10_enterprise_ltsc_2019_x86_dvd_4411d908.dvp](https://zerofs.link/f/7PGloiRAhITrUMKPIVa06VnC12cbeu_teTeH62UV3tR9JyM/) |
-| Dutch                  | x64  | [nl_windows_10_enterprise_ltsc_2019_x64_dvd_6b4c874e.dvp](https://zerofs.link/f/Uq802U6-1gtnsRO0WSRsKZRag-mFANdU5XazpUW2XC0Rdrw/) |
-| Dutch                  | x86  | [nl_windows_10_enterprise_ltsc_2019_x86_dvd_7de5cbe9.dvp](https://zerofs.link/f/PzCwcsd85A_tLnV-DDkGNETntiWDAiTq3B670RrTNN1Henk/) |
-| Polish                 | x64  | [pl_windows_10_enterprise_ltsc_2019_x64_dvd_e896167a.dvp](https://zerofs.link/f/OGnoG10M2bXfUckuSiHInAJKSEi4NQfdwzBch4zgdX5gEYk/) |
-| Polish                 | x86  | [pl_windows_10_enterprise_ltsc_2019_x86_dvd_83c5bbde.dvp](https://zerofs.link/f/wSoFZdzeu7Zu7lBblgGFz1zFOI4flL-UY-D3pxhn83RlM4g/) |
-| Portuguese-Portugal    | x64  | [pp_windows_10_enterprise_ltsc_2019_x64_dvd_c8d2470d.dvp](https://zerofs.link/f/oywhhBb0zkHPY1Zpp7xRZQgfQqBOma21Y4TequCXoZpVe_o/) |
-| Portuguese-Portugal    | x86  | [pp_windows_10_enterprise_ltsc_2019_x86_dvd_206310fd.dvp](https://zerofs.link/f/Lvif7DNaABr46dQuaeXXoG-R8VC7aSvyVFgTyN_QtxmaM7w/) |
-| Portuguese-Brazil      | x64  | [pt_windows_10_enterprise_ltsc_2019_x64_dvd_d43dcbad.dvp](https://zerofs.link/f/OGp7WhXUkoAvmL5dqdz6W_OiJ53I5Yazw-S6PSS7Ex15EZI/) |
-| Portuguese-Brazil      | x86  | [pt_windows_10_enterprise_ltsc_2019_x86_dvd_208df283.dvp](https://zerofs.link/f/TafDrjp75LmHTi0xfxSe3R4W4je8E7F3Z0G42KhOcrFqqls/) |
-| Romanian               | x64  | [ro_windows_10_enterprise_ltsc_2019_x64_dvd_47b6116b.dvp](https://zerofs.link/f/_3sJmkwUz7tm8KNNp5CWzEZmd-SmfCA0_c_QOqJTOizLtCI/) |
-| Romanian               | x86  | [ro_windows_10_enterprise_ltsc_2019_x86_dvd_d1a09b2f.dvp](https://zerofs.link/f/lgRQ_Kup5-LG0yZsvJxk540RYmcg4WGMBrViGPb6Dm273n0/) |
-| Russian                | x64  | [ru_windows_10_enterprise_ltsc_2019_x64_dvd_78e7853a.dvp](https://zerofs.link/f/G6JjHrUpnBMcebYG-I-9gQ0Dn07nqW7LPB1NvTFNN4ZjaTY/) |
-| Russian                | x86  | [ru_windows_10_enterprise_ltsc_2019_x86_dvd_196b5dad.dvp](https://zerofs.link/f/SOMZPUQHJgEBOsJCPfmD2lQOOY_gh80_H7exIU1HUbFcV7I/) |
-| Slovak                 | x64  | [sk_windows_10_enterprise_ltsc_2019_x64_dvd_47437358.dvp](https://zerofs.link/f/G7IA4tgz0PdlacUCV4s5j8zXJHZlk65ZJRi3sRYQmUPxcnE/) |
-| Slovak                 | x86  | [sk_windows_10_enterprise_ltsc_2019_x86_dvd_dede1f66.dvp](https://zerofs.link/f/bgapSsQD3y_KwFAQXZfNztVjqqdnSwJ-fTIzljTz9uy3S8U/) |
-| Slovenian              | x64  | [sl_windows_10_enterprise_ltsc_2019_x64_dvd_05f349aa.dvp](https://zerofs.link/f/h-RF3fNB25XBL80oE40fkW9k__iJe3-AgkXJHZgsiQhhlJQ/) |
-| Slovenian              | x86  | [sl_windows_10_enterprise_ltsc_2019_x86_dvd_3b3b7261.dvp](https://zerofs.link/f/o_oscsu1hJvtD-bnj6mIkHQD0eK9TFP6tZj0xjnaX2aY7GI/) |
-| Serbian-Latin          | x64  | [sr_windows_10_enterprise_ltsc_2019_x64_dvd_8b47ec8a.dvp](https://zerofs.link/f/Do9_adFBRGmgggTCk8NFVLMaXHDuPjWd3vWmlXDRhiADaaQ/) |
-| Serbian-Latin          | x86  | [sr_windows_10_enterprise_ltsc_2019_x86_dvd_973a9911.dvp](https://zerofs.link/f/zMd_KkswOd8drGeQ6S6vVEd2A71M0uXuD4ZaKkdGM3-5bh4/) |
-| Swedish                | x64  | [sv_windows_10_enterprise_ltsc_2019_x64_dvd_4b25e231.dvp](https://zerofs.link/f/r9DKzU7AC7Prvczx5gKOh2zh53elkBb-WxuZ_UaiCC4SFkc/) |
-| Swedish                | x86  | [sv_windows_10_enterprise_ltsc_2019_x86_dvd_5618a7ff.dvp](https://zerofs.link/f/P5Mq9_XcxKaoizIDmS-UKaUMEaW93T6UkdHJJ0JAvTRFy5s/) |
-| Thai                   | x64  | [th_windows_10_enterprise_ltsc_2019_x64_dvd_ae87916a.dvp](https://zerofs.link/f/d3QDz-c0JdPExVYVnyx8zF0B-G_9SKFvHHMc9fBtX0EpCAE/) |
-| Thai                   | x86  | [th_windows_10_enterprise_ltsc_2019_x86_dvd_5e37c638.dvp](https://zerofs.link/f/rKFpvfUOS5zokWSUazhtz04p8HOUC2sqWP1VjA3mQFTqxb0/) |
-| Turkish                | x64  | [tr_windows_10_enterprise_ltsc_2019_x64_dvd_f2b90518.dvp](https://zerofs.link/f/ZqoRoSrrUEoXrnsetaqSa5MSiP8Cg3hyX7H8Li_CqB7wd28/) |
-| Turkish                | x86  | [tr_windows_10_enterprise_ltsc_2019_x86_dvd_1d5513a0.dvp](https://zerofs.link/f/iIWMwlPiWDSGG1AepCd-4vaZyNQx_b5yjQPlJC2H6B_YN4M/) |
-| Ukrainian              | x64  | [uk_windows_10_enterprise_ltsc_2019_x64_dvd_d40a905a.dvp](https://zerofs.link/f/d--X_YeEkUpRnEC65pX3D-PUFLDTv-0sAzWdZHx6UNPcffc/) |
-| Ukrainian              | x86  | [uk_windows_10_enterprise_ltsc_2019_x86_dvd_e3b4eb4d.dvp](https://zerofs.link/f/2jErtpb_jzP7XN4mcEr46ae88-Gl2JwWLMYFtIZNMEE_QHM/) |
+| Arabic                 | x64  | [ar_windows_10_enterprise_ltsc_2019_x64_dvd_a1f42c56.dvp](https://zerofs.link/f/9gFVufQXAbuU-PJPu58v63OcO6qFFLxGLcT3a2OobmeH6hk/) |
+| Arabic                 | x86  | [ar_windows_10_enterprise_ltsc_2019_x86_dvd_8faea15c.dvp](https://zerofs.link/f/btEQWKV-UwPk6Le6bH90lsk8A76vZopbZvDUjewdXqLoeW4/) |
+| Bulgarian              | x64  | [bg_windows_10_enterprise_ltsc_2019_x64_dvd_65c7e0c3.dvp](https://zerofs.link/f/PAo_eq-s0F1EYb2S_Mh7E65b8boSwecsITA0hfIgoTGmrMo/) |
+| Bulgarian              | x86  | [bg_windows_10_enterprise_ltsc_2019_x86_dvd_73c555b7.dvp](https://zerofs.link/f/wkcVZClPWHBTb2UrMLH6vWT6554LJU9N7RxQnbXcQf0vN7I/) |
+| Chinese-Simplified     | x64  | [cn_windows_10_enterprise_ltsc_2019_x64_dvd_9c09ff24.dvp](https://zerofs.link/f/6pJSlPpZ_urrEvihNSuDYSkPNQfofJeLTit9qzFn1FJFeRk/) |
+| Chinese-Simplified     | x86  | [cn_windows_10_enterprise_ltsc_2019_x86_dvd_1814dbab.dvp](https://zerofs.link/f/OMK5rBxsm9LE4Bo3MwD01UbbqcRe5a_CgOQNABDRsva4QBo/) |
+| Czech                  | x64  | [cs_windows_10_enterprise_ltsc_2019_x64_dvd_b15b47cf.dvp](https://zerofs.link/f/6xdEMS2eLfiDRnuHqmaCactOdQ9hywBq40gaj9NF7Ai-xfw/) |
+| Czech                  | x86  | [cs_windows_10_enterprise_ltsc_2019_x86_dvd_b3b102f8.dvp](https://zerofs.link/f/D1IR8yh5iQhMiLjoi9V8evqzmrq84-B2lkd6TGCPWJDg9gI/) |
+| Chinese-Traditional    | x64  | [ct_windows_10_enterprise_ltsc_2019_x64_dvd_c301154f.dvp](https://zerofs.link/f/2a-Sbcz683ovqwKJm1cov8hr0jQdzoL6W35MRHne3QPjj4E/) |
+| Chinese-Traditional    | x86  | [ct_windows_10_enterprise_ltsc_2019_x86_dvd_9096dec8.dvp](https://zerofs.link/f/OdBqTAArE1Xq8KRnFA-MoPrPNOsz76gZQrcC1XQ9gOB0zZw/) |
+| Danish                 | x64  | [da_windows_10_enterprise_ltsc_2019_x64_dvd_772bd569.dvp](https://zerofs.link/f/8mY6KHxrRVG6ZwkePiiEMz3lklk7ERlOcw8cUiu75TS_2hU/) |
+| Danish                 | x86  | [da_windows_10_enterprise_ltsc_2019_x86_dvd_54ea3b7c.dvp](https://zerofs.link/f/Tes9xjQzccyNR7hPgfv66R_HXUMjGLklW0WReWpVIEY2CC8/) |
+| German                 | x64  | [de_windows_10_enterprise_ltsc_2019_x64_dvd_34efbe54.dvp](https://zerofs.link/f/V8RUiTYrzHMwuRTbGH7lv8Mk97hhAJf_hSQn8MKPSmuCln8/) |
+| German                 | x86  | [de_windows_10_enterprise_ltsc_2019_x86_dvd_b003dc50.dvp](https://zerofs.link/f/6pLl5gnFDE0Z-7UP6hB5E1XJwvQUZ19ZMexh7psDkUOT6EA/) |
+| Greek                  | x64  | [el_windows_10_enterprise_ltsc_2019_x64_dvd_25ea66b9.dvp](https://zerofs.link/f/tRDrt870LfpkeyMr-_ZxPJRJuAzL4xD2tnu_9kWSRgPCndY/) |
+| Greek                  | x86  | [el_windows_10_enterprise_ltsc_2019_x86_dvd_d8746855.dvp](https://zerofs.link/f/eViVQseyDsW56-1VXDE-woS_yCLV-tgmx0F84sGYJzdXQTA/) |
+| English-United Kingdom | x64  | [en-uk_windows_10_enterprise_ltsc_2019_x64_dvd_723dfbc1.dvp](https://zerofs.link/f/57Hx4HR8tzkWYOm1KaGhGS3EyYBSxwepnaDfid724oVipr8/) |
+| English-United Kingdom | x86  | [en-uk_windows_10_enterprise_ltsc_2019_x86_dvd_ae3afea1.dvp](https://zerofs.link/f/wdUO_WUGykGp8E0R6Hq7B5hOfIESK2AxWdR6pHj_8HxWy8Q/) |
+| Spanish                | x64  | [es_windows_10_enterprise_ltsc_2019_x64_dvd_44a5b896.dvp](https://zerofs.link/f/pTLV6NFmxkFj7rabAgPmJfDkDVMRPAMtDZQ599Gmf6mRypI/) |
+| Spanish                | x86  | [es_windows_10_enterprise_ltsc_2019_x86_dvd_84f6ff1d.dvp](https://zerofs.link/f/bF0VI8C5gF7y13qdsTkNP8_zPOj8KPmYhhbvNzzSwVJgPRQ/) |
+| Spanish-Mexico         | x64  | [es-mx_windows_10_enterprise_ltsc_2019_x64_dvd_686cdfbe.dvp](https://zerofs.link/f/P6YTgXAszJmvxjkWlILIz9Qjz7oRroHFyD9_img2YnqjyGw/) |
+| Spanish-Mexico         | x86  | [es-mx_windows_10_enterprise_ltsc_2019_x86_dvd_a706f07d.dvp](https://zerofs.link/f/XDzEAjVsm75jClde6zD0arzQiVzOkj-7yD0yrdGCCI0eZMc/) |
+| Estonian               | x64  | [et_windows_10_enterprise_ltsc_2019_x64_dvd_509e0d4c.dvp](https://zerofs.link/f/Vjl83v27oq_Omy0THcXzR338zibPCVdQNDef91oSVFgchqk/) |
+| Estonian               | x86  | [et_windows_10_enterprise_ltsc_2019_x86_dvd_56908605.dvp](https://zerofs.link/f/kG-XtnLnrQKPIaMyMHOKNWouRlUNbA0yPp_3szdzK62wYoc/) |
+| Finnish                | x64  | [fi_windows_10_enterprise_ltsc_2019_x64_dvd_8e6aaf2c.dvp](https://zerofs.link/f/4YTnKDX9pFgcxwz6dgxC31dKTF0r4_mWlXTtBEZIQpEyo-U/) |
+| Finnish                | x86  | [fi_windows_10_enterprise_ltsc_2019_x86_dvd_8016a99b.dvp](https://zerofs.link/f/VW6Z4tDYFbyhQUxtfglzLv1BLF8ayXCfnTcCIPPtd90bQXk/) |
+| French                 | x64  | [fr_windows_10_enterprise_ltsc_2019_x64_dvd_d64b363d.dvp](https://zerofs.link/f/FB-6UdHL2_MXwJZz2pLp16oFl1tQo4ZKtXacnWXznsnc9gY/) |
+| French                 | x86  | [fr_windows_10_enterprise_ltsc_2019_x86_dvd_6718a277.dvp](https://zerofs.link/f/cnurZGr3etBBAce5fx4nS2f8VBRx5OTN90-hY3Puczzitb8/) |
+| French-Canada          | x64  | [fr-ca_windows_10_enterprise_ltsc_2019_x64_dvd_a77dd2c4.dvp](https://zerofs.link/f/kkJtPZS_4N2rRoWbIqbphBEJe2-Fho3BKm2PEjydvdJM_Q4/) |
+| French-Canada          | x86  | [fr-ca_windows_10_enterprise_ltsc_2019_x86_dvd_21e007a6.dvp](https://zerofs.link/f/YZO-m4NNpxFeQB37TgwditB1gBbAibqLobLN6EmgZdZ5Rm4/) |
+| Hebrew                 | x64  | [he_windows_10_enterprise_ltsc_2019_x64_dvd_a5032f00.dvp](https://zerofs.link/f/D6WoTAWxE6bacyu_kFGttd6UVo46AnBCwq6UrPwbKwk2Pf4/) |
+| Hebrew                 | x86  | [he_windows_10_enterprise_ltsc_2019_x86_dvd_e35105b4.dvp](https://zerofs.link/f/_R2pXHIgy0SSV4dn3NNp6VYP1ot1lUE-w-KuvcdXBnyAS4Y/) |
+| Croatian               | x64  | [hr_windows_10_enterprise_ltsc_2019_x64_dvd_0154a57e.dvp](https://zerofs.link/f/ZQgg5uxBXlMP0OOMbLhOldCr-2W9kgW6caE3YQtGVJh3X5o/) |
+| Croatian               | x86  | [hr_windows_10_enterprise_ltsc_2019_x86_dvd_978cda23.dvp](https://zerofs.link/f/eec90WC_d-mYMKB_grRPsOP5Aqm2JHMOpOZbiNO5K9bugzM/) |
+| Hungarian              | x64  | [hu_windows_10_enterprise_ltsc_2019_x64_dvd_7afb1447.dvp](https://zerofs.link/f/cht30sZp98FsTnYEErr9ZW8wBfPubgTApYwTod0keYM3OfY/) |
+| Hungarian              | x86  | [hu_windows_10_enterprise_ltsc_2019_x86_dvd_c59bde73.dvp](https://zerofs.link/f/L5hGA_2eLuOuW-jiZRs6Jn6LXMkMY4Scp5t8B25ilvx4LCw/) |
+| Italian                | x64  | [it_windows_10_enterprise_ltsc_2019_x64_dvd_e8629a2f.dvp](https://zerofs.link/f/UW6Oy-vvKejMkme3tZSXMc7z2IlMeEA7n55A2hAmrhdAqSU/) |
+| Italian                | x86  | [it_windows_10_enterprise_ltsc_2019_x86_dvd_0908d54b.dvp](https://zerofs.link/f/4g16-Ze4UfuqMcpJoi9POXwp1zT4ZYsYFp2JuIFA9KJxV7w/) |
+| Japanese               | x64  | [ja_windows_10_enterprise_ltsc_2019_x64_dvd_c67b830b.dvp](https://zerofs.link/f/PADk9tR2TmE8-qzDyLfrIgzMbE6GENpmNKS6olLW76uLRac/) |
+| Japanese               | x86  | [ja_windows_10_enterprise_ltsc_2019_x86_dvd_72e8b031.dvp](https://zerofs.link/f/woKp3nK2UXs5ZV8-Vt7qP5gV27u6jLLuXPm6NV6u6vvI-20/) |
+| Korean                 | x64  | [ko_windows_10_enterprise_ltsc_2019_x64_dvd_67887e3e.dvp](https://zerofs.link/f/URNXM-w4eo8UoGfB7fKCXvxdaR8I0xB4Q-T-QqwA9xcgR18/) |
+| Korean                 | x86  | [ko_windows_10_enterprise_ltsc_2019_x86_dvd_4df783b1.dvp](https://zerofs.link/f/b6kSAG9gZ4LYwVFMEdZvlDrh4JxRFURM5hjf9d3MfY6GI7I/) |
+| Lithuanian             | x64  | [lt_windows_10_enterprise_ltsc_2019_x64_dvd_5f505ee8.dvp](https://zerofs.link/f/6NwdVyLFD3EvHgY7ChyLs9-iPctMWl5ZEk7eOSDva1aWQWg/) |
+| Lithuanian             | x86  | [lt_windows_10_enterprise_ltsc_2019_x86_dvd_d3df66d2.dvp](https://zerofs.link/f/0lD1-w7LXigAAV-33AXHLT8EFZB9UnqZWjadrdQscu5iXJI/) |
+| Latvian                | x64  | [lv_windows_10_enterprise_ltsc_2019_x64_dvd_410d73cd.dvp](https://zerofs.link/f/vCObZn9Zjl75AgmyQTm7ZcNkYqa3WDZ5zzo3utiYU0T-tNg/) |
+| Latvian                | x86  | [lv_windows_10_enterprise_ltsc_2019_x86_dvd_c4ab014e.dvp](https://zerofs.link/f/F4g2PWc-0KLuS7Bw5ec3OcE5N3mRSd8Z_uDg0WWBTVaRSkw/) |
+| Norwegian-Bokmal       | x64  | [nb_windows_10_enterprise_ltsc_2019_x64_dvd_512b1b80.dvp](https://zerofs.link/f/WPlYa48llLrrBdmyR8x7dsUwq1QwSMVhdIvgcwyr01czc6Q/) |
+| Norwegian-Bokmal       | x86  | [nb_windows_10_enterprise_ltsc_2019_x86_dvd_4411d908.dvp](https://zerofs.link/f/nJWbFFB3jK2G5Ppwr7O6e0M0Y2_MRwHeoCfi0elgI2BpORw/) |
+| Dutch                  | x64  | [nl_windows_10_enterprise_ltsc_2019_x64_dvd_6b4c874e.dvp](https://zerofs.link/f/MyJie2KGcHdQgwlcX1kPNQMR-AGO-z9uldyaXq1fQ8mS-YE/) |
+| Dutch                  | x86  | [nl_windows_10_enterprise_ltsc_2019_x86_dvd_7de5cbe9.dvp](https://zerofs.link/f/o2vqd5mCxFtf7B6NhdVNI5J0sYdeRwqLHeUf5OCnuK_UAeg/) |
+| Polish                 | x64  | [pl_windows_10_enterprise_ltsc_2019_x64_dvd_e896167a.dvp](https://zerofs.link/f/WKkx6UokHo4aAb_-9aBehqh1eygdEHSPZ0HCs10o6GiktO4/) |
+| Polish                 | x86  | [pl_windows_10_enterprise_ltsc_2019_x86_dvd_83c5bbde.dvp](https://zerofs.link/f/hD9TmVVp7MG4qEm0B3tkVBZdej-elmj78quMLW7FS7npQyk/) |
+| Portuguese-Portugal    | x64  | [pp_windows_10_enterprise_ltsc_2019_x64_dvd_c8d2470d.dvp](https://zerofs.link/f/aEE6eNo-cBwEkS0PxjUOe0jFoXFt-Rc_jW1NM9TxGKB9wwY/) |
+| Portuguese-Portugal    | x86  | [pp_windows_10_enterprise_ltsc_2019_x86_dvd_206310fd.dvp](https://zerofs.link/f/EkOf3vKxJWW4GqwJQDj1cIJ4KPZqJFNx9Lctrwf4cJbX2mE/) |
+| Portuguese-Brazil      | x64  | [pt_windows_10_enterprise_ltsc_2019_x64_dvd_d43dcbad.dvp](https://zerofs.link/f/JszHCAewlsnPwUagIFQCvrczpRpengMkJoWeFyU1t0Q4HR0/) |
+| Portuguese-Brazil      | x86  | [pt_windows_10_enterprise_ltsc_2019_x86_dvd_208df283.dvp](https://zerofs.link/f/x4NNjtF_LLzszLT7iXySlnlYkArxr-jNZQWWoNBIDmHKDKc/) |
+| Romanian               | x64  | [ro_windows_10_enterprise_ltsc_2019_x64_dvd_47b6116b.dvp](https://zerofs.link/f/B4PkzjgLTrplBBI2qQP2JfhBE9jX4brtsSsjrabYN2i1k-w/) |
+| Romanian               | x86  | [ro_windows_10_enterprise_ltsc_2019_x86_dvd_d1a09b2f.dvp](https://zerofs.link/f/h9onPtmaCbmwBB0rdoXqjxoBvz5wTUDnaFoybf9DHGM95L8/) |
+| Russian                | x64  | [ru_windows_10_enterprise_ltsc_2019_x64_dvd_78e7853a.dvp](https://zerofs.link/f/eUVAswe4sDsW5tg3xJSdbbM_iviRVghP_TVzP3IC9fPQaDs/) |
+| Russian                | x86  | [ru_windows_10_enterprise_ltsc_2019_x86_dvd_196b5dad.dvp](https://zerofs.link/f/wotNoYuZR1oCk47hYQr3kfK9_YToZiu_NTL7dJKehzhhmlw/) |
+| Slovak                 | x64  | [sk_windows_10_enterprise_ltsc_2019_x64_dvd_47437358.dvp](https://zerofs.link/f/7HqmyituZjwdam59paPqrJ1mRbIxmr6xl73NIQBNh4k3rd0/) |
+| Slovak                 | x86  | [sk_windows_10_enterprise_ltsc_2019_x86_dvd_dede1f66.dvp](https://zerofs.link/f/odv_Im8PqSZqWkeAVQkulI7zvctGjObi03UMsNucFHdndPM/) |
+| Slovenian              | x64  | [sl_windows_10_enterprise_ltsc_2019_x64_dvd_05f349aa.dvp](https://zerofs.link/f/AiUE-Zs6ou28KNwy9BdEMxZwrunMBC14jtMvdKjrtwxe3fE/) |
+| Slovenian              | x86  | [sl_windows_10_enterprise_ltsc_2019_x86_dvd_3b3b7261.dvp](https://zerofs.link/f/RJyUuRM54j5y_ApFvy760AYei7nctB9gAteUjgmzaeDfPCs/) |
+| Serbian-Latin          | x64  | [sr_windows_10_enterprise_ltsc_2019_x64_dvd_8b47ec8a.dvp](https://zerofs.link/f/06uq3lVXY69usLgK5qZwaJPA4ZfIGk6o4mRH8LRH0JnhmKc/) |
+| Serbian-Latin          | x86  | [sr_windows_10_enterprise_ltsc_2019_x86_dvd_973a9911.dvp](https://zerofs.link/f/RSYvxdsq4eBMKUgg2r_EpK3fl537hwpj4QBFxcUrp9tDKPk/) |
+| Swedish                | x64  | [sv_windows_10_enterprise_ltsc_2019_x64_dvd_4b25e231.dvp](https://zerofs.link/f/afg5lk8loiuD4Q7qdV-Z2Az8HejW4LS9GpbLsXb_REf1ZuM/) |
+| Swedish                | x86  | [sv_windows_10_enterprise_ltsc_2019_x86_dvd_5618a7ff.dvp](https://zerofs.link/f/1wmHoZd4FbgZXcqjYL-EI-5ReWJrOIWSU8b1LnjazNQTJ8I/) |
+| Thai                   | x64  | [th_windows_10_enterprise_ltsc_2019_x64_dvd_ae87916a.dvp](https://zerofs.link/f/sG4zmRQlfHY2fRu1wTXaBkROOyor_7gyUnPMw3jofR7xpjs/) |
+| Thai                   | x86  | [th_windows_10_enterprise_ltsc_2019_x86_dvd_5e37c638.dvp](https://zerofs.link/f/UmFMtugAMAh11qf071u6MfsP1eXNIhC9Rglxkpujqg7h0Wc/) |
+| Turkish                | x64  | [tr_windows_10_enterprise_ltsc_2019_x64_dvd_f2b90518.dvp](https://zerofs.link/f/olVM2eUZTsgEcOcPhs95EnN7potmUDBJ5A-l2399NVBQu10/) |
+| Turkish                | x86  | [tr_windows_10_enterprise_ltsc_2019_x86_dvd_1d5513a0.dvp](https://zerofs.link/f/_p1V9qd7Rwv5k6ZaMrW-Li9T4p3SkJyaUGYEhiYckChrRzM/) |
+| Ukrainian              | x64  | [uk_windows_10_enterprise_ltsc_2019_x64_dvd_d40a905a.dvp](https://zerofs.link/f/xZJomrfLP6WS1Br0Nyzp4PRg2pec2IwAeYs0yPgk904hZgU/) |
+| Ukrainian              | x86  | [uk_windows_10_enterprise_ltsc_2019_x86_dvd_e3b4eb4d.dvp](https://zerofs.link/f/9vdVU6fOOW8peyPkjsCCLR1bnLvjl8vQvEo3pb9P2N_NdVg/) |
 
 </TabItem>
 <TabItem value="Windows 10 LTSB 2016" label="Windows 10 LTSB 2016" default>
@@ -475,87 +475,87 @@ The files below are **full** ISO images.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x64  | [en_windows_10_enterprise_2016_ltsb_x64_dvd_9059483.iso (Buzzheavier)](https://buzzheavier.com/ae46jbvqybiz)<br/>[en_windows_10_enterprise_2016_ltsb_x64_dvd_9059483.iso (ZeroFS)](https://zerofs.link/f/YVmnN9DsjrIeRLffvvCegR4-Fvj9rv9Oza3vCaMf-Tdjno4/) |
-| English  | x86  | [en_windows_10_enterprise_2016_ltsb_x86_dvd_9060010.iso (Buzzheavier)](https://buzzheavier.com/kym06wh8mo3o)<br/>[en_windows_10_enterprise_2016_ltsb_x86_dvd_9060010.iso (ZeroFS)](https://zerofs.link/f/iPM1YPbbKaQpn11VBGDCwOwmKqv_a70_b15Y7J8uXBViCbg/) |
+| English  | x64  | [en_windows_10_enterprise_2016_ltsb_x64_dvd_9059483.iso (Buzzheavier)](https://buzzheavier.com/ae46jbvqybiz)<br/>[en_windows_10_enterprise_2016_ltsb_x64_dvd_9059483.iso (ZeroFS)](https://zerofs.link/f/VyMw7brnS8LuPhB0dpsqu9reUQDDYtfl0IW4XfHy47SwTMI/) |
+| English  | x86  | [en_windows_10_enterprise_2016_ltsb_x86_dvd_9060010.iso (Buzzheavier)](https://buzzheavier.com/kym06wh8mo3o)<br/>[en_windows_10_enterprise_2016_ltsb_x86_dvd_9060010.iso (ZeroFS)](https://zerofs.link/f/mBSYof08kyfGhRzHgk3YsytXve50NtA-EI0c2OBiwUeGI9A/) |
 
 The files below are **DVP patches** that use the above ISO images for their respective architectures as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language               | Arch | Link                                                                                                                                                   |
 |:-----------------------|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Arabic                 | x64  | [ar_windows_10_enterprise_2016_ltsb_x64_dvd_9059481.dvp](https://zerofs.link/f/siFuTJGHZhacLyb0UtAE7yeyBTfSD0SBAWUy70DIfosu6Qw/) |
-| Arabic                 | x86  | [ar_windows_10_enterprise_2016_ltsb_x86_dvd_9060006.dvp](https://zerofs.link/f/pzTxAq4Bg7l68qjLHkgzG76RgSpjo0UsvEoH0eZcsnmMo94/) |
-| Bulgarian              | x64  | [bg_windows_10_enterprise_2016_ltsb_x64_dvd_9060109.dvp](https://zerofs.link/f/jBjyFA9TZ7288QRZtyq1P5JmKw2AU71NCa3MKmwrUJFX1pw/) |
-| Bulgarian              | x86  | [bg_windows_10_enterprise_2016_ltsb_x86_dvd_9060079.dvp](https://zerofs.link/f/iWycavlYw-3ul-_V9u_h5GUmIQPqvuT0XEC6CRF2syDzVTc/) |
-| Chinese-Simplified     | x64  | [cn_windows_10_enterprise_2016_ltsb_x64_dvd_9060409.dvp](https://zerofs.link/f/kuRagF0ZFzm_21Gvqtz8eKFP56bQPTOo6H6T-BlTocHTgTQ/) |
-| Chinese-Simplified     | x86  | [cn_windows_10_enterprise_2016_ltsb_x86_dvd_9057089.dvp](https://zerofs.link/f/-B4Mmy3FUow6m8isAkZZnoFhvtgdvwJcJEnykyQOqms4Pfo/) |
-| Czech                  | x64  | [cs_windows_10_enterprise_2016_ltsb_x64_dvd_9058277.dvp](https://zerofs.link/f/WooqkjU9YT9fzLer25I1zZpb9VkiXtC6PBNSqPaf2JdQquQ/) |
-| Czech                  | x86  | [cs_windows_10_enterprise_2016_ltsb_x86_dvd_9058253.dvp](https://zerofs.link/f/XypFHcts4eiX9rKA-QOWjnXownMGKGD2GQaC2ABdIEqtZLY/) |
-| Chinese-Traditional    | x64  | [ct_windows_10_enterprise_2016_ltsb_x64_dvd_9057374.dvp](https://zerofs.link/f/Fw9NhL7JUCFplen3yO3V9vBd3qmM-LZU_MLYbA7MriWMurg/) |
-| Chinese-Traditional    | x86  | [ct_windows_10_enterprise_2016_ltsb_x86_dvd_9057437.dvp](https://zerofs.link/f/C-TC1qNLReGTRzuIEVoIsJLJBO0HWxAdlFZSOSYElWuW6To/) |
-| Danish                 | x64  | [da_windows_10_enterprise_2016_ltsb_x64_dvd_9058601.dvp](https://zerofs.link/f/X6Csp9lDieLrSEbJNhI2MmhlhAs7cQQ3LomzIuau_kdV3v0/) |
-| Danish                 | x86  | [da_windows_10_enterprise_2016_ltsb_x86_dvd_9058895.dvp](https://zerofs.link/f/ypHxYENI6b8k3LInqAvHuys99ZNmalLxUpRmCTa22L6Qizc/) |
-| German                 | x64  | [de_windows_10_enterprise_2016_ltsb_x64_dvd_9058605.dvp](https://zerofs.link/f/4HDDLUByJ3k_u4kL0GzZdacq2Bn2hM5Tp7OHlAsI5qM8dvM/) |
-| German                 | x86  | [de_windows_10_enterprise_2016_ltsb_x86_dvd_9058899.dvp](https://zerofs.link/f/zYf91bKbmZhkrbLPXcJ2lNSg4Znr-cPOGEFv4VE1vkUVRyM/) |
-| Greek                  | x64  | [el_windows_10_enterprise_2016_ltsb_x64_dvd_9059317.dvp](https://zerofs.link/f/fYYvlAhaM5TGWbdqqcQfhD-87Izt7Mtg_OJgJdFb0Q3ANQc/) |
-| Greek                  | x86  | [el_windows_10_enterprise_2016_ltsb_x86_dvd_9059530.dvp](https://zerofs.link/f/_ilZkAmc1wpJcxKvjL5CZhXq7Im2UOl5PmO3SyWjoKipUlE/) |
-| English-United Kingdom | x64  | [en-gb_windows_10_enterprise_2016_ltsb_x64_dvd_9060114.dvp](https://zerofs.link/f/ZmGbb6Aae8WsTeKTte3HRfO-UKEmWPv3kJpJ6_26waP4xQk/) |
-| English-United Kingdom | x86  | [en-gb_windows_10_enterprise_2016_ltsb_x86_dvd_9060085.dvp](https://zerofs.link/f/EZKs2LBQ4ZSoxmEceptIIUN1YkH8NMisROOh7njPnFKsbjQ/) |
-| Spanish                | x64  | [es_windows_10_enterprise_2016_ltsb_x64_dvd_9059485.dvp](https://zerofs.link/f/2pLR2uCVF2mNMX0IY7ePIXXTrKcAoCqX2x-BD-Aj2YAMbfs/) |
-| Spanish                | x86  | [es_windows_10_enterprise_2016_ltsb_x86_dvd_9060020.dvp](https://zerofs.link/f/daDOHX0aN2pk7DCv9Q3RXlwFzZ7SAC_j4I1ML4rJcZgrG5g/) |
-| Spanish-Mexico         | x64  | [es-mx_windows_10_enterprise_2016_ltsb_x64_dvd_9060115.dvp](https://zerofs.link/f/nxpbf6NhORoph3cWYYfqTwVsYSPKWtvBtntkl2TQhlW_Ih0/) |
-| Spanish-Mexico         | x86  | [es-mx_windows_10_enterprise_2016_ltsb_x86_dvd_9060090.dvp](https://zerofs.link/f/Mw9Y7GTl3WKl_fF1xvgaHk9n-J7M5O8XCcfTvmdpHBlP9ys/) |
-| Estonian               | x64  | [et_windows_10_enterprise_2016_ltsb_x64_dvd_9060433.dvp](https://zerofs.link/f/CnQ6arCAi2L3Z6k24Vs8jqrhemo5s-3dOX9AwpEr0-umzi4/) |
-| Estonian               | x86  | [et_windows_10_enterprise_2016_ltsb_x86_dvd_9057091.dvp](https://zerofs.link/f/F60La-ylUSk9jUnORiPb-4Ajae-e5Us5CwT_K5MV3xXAPJ4/) |
-| Finnish                | x64  | [fi_windows_10_enterprise_2016_ltsb_x64_dvd_9057376.dvp](https://zerofs.link/f/tRaNcFrZ7d9q51Ciy-tIyRYk9AT0DGk10F0ld-9m-49UZDQ/) |
-| Finnish                | x86  | [fi_windows_10_enterprise_2016_ltsb_x86_dvd_9057439.dvp](https://zerofs.link/f/m-1xLirsR1cq63b0r6XqLTNz5RSDT_f1JMupU1yzuawdxog/) |
-| French                 | x64  | [fr_windows_10_enterprise_2016_ltsb_x64_dvd_9057871.dvp](https://zerofs.link/f/w9m0muog7RtkxaKnlXrTeW4Anxue739Xz2ydja9RQB9muP8/) |
-| French                 | x86  | [fr_windows_10_enterprise_2016_ltsb_x86_dvd_9058127.dvp](https://zerofs.link/f/1j2UN9OGggpRwq0MQ9_vxk3iehx2Bav0-THfgzhqhTtqo4Q/) |
-| French-Canada          | x64  | [fr-ca_windows_10_enterprise_2016_ltsb_x64_dvd_9058278.dvp](https://zerofs.link/f/aPKSfW5u9gX1OWmRvz6HyectVUoeZHUqvMjKeV-2sag5NVA/) |
-| French-Canada          | x86  | [fr-ca_windows_10_enterprise_2016_ltsb_x86_dvd_9058259.dvp](https://zerofs.link/f/Yrgl4HmjqvrPWqnvU184eGK4_2GU4bHHf4HSa0tUA-VIvQU/) |
-| Hebrew                 | x64  | [he_windows_10_enterprise_2016_ltsb_x64_dvd_9059484.dvp](https://zerofs.link/f/KLPaaPsCl025HnqBeHgsM36erPW69HN8793qDY7kDg0sXyA/) |
-| Hebrew                 | x86  | [he_windows_10_enterprise_2016_ltsb_x86_dvd_9060012.dvp](https://zerofs.link/f/Rye2owUD3m5wW0JcZpm2GUUyOWFTHNSETOU9Ug1l44KUMGw/) |
-| Croatian               | x64  | [hr_windows_10_enterprise_2016_ltsb_x64_dvd_9057884.dvp](https://zerofs.link/f/gMWs0SZHHHpx4BaIY6SJv7SYjhe200U2uVbrs-FHvjkO5AM/) |
-| Croatian               | x86  | [hr_windows_10_enterprise_2016_ltsb_x86_dvd_9058120.dvp](https://zerofs.link/f/3wFnfdXZ6JR2nlw5lEf2m2GvORRTgHdzqZ9cfK-xeLaihe8/) |
-| Hungarian              | x64  | [hu_windows_10_enterprise_2016_ltsb_x64_dvd_9060111.dvp](https://zerofs.link/f/oycERouoytV57Z4FeaDR12sZQEXsJpSdSC0O7r6xN5WaLQk/) |
-| Hungarian              | x86  | [hu_windows_10_enterprise_2016_ltsb_x86_dvd_9060087.dvp](https://zerofs.link/f/Du0MvlGA_h44nsJ7Q6_Cuj1scI-HU1dGQLn18xuMPVjb3nE/) |
-| Italian                | x64  | [it_windows_10_enterprise_2016_ltsb_x64_dvd_9060446.dvp](https://zerofs.link/f/nC_jUVCPtzX6Oad2JKIIsBRGvhOGeiKYhQj5DKKclM8Jn3g/) |
-| Italian                | x86  | [it_windows_10_enterprise_2016_ltsb_x86_dvd_9057094.dvp](https://zerofs.link/f/_fKHC2zun8RkrUA5h98_4pTKW5_y8CO2edERsGqMWRKbYOE/) |
-| Japanese               | x64  | [ja_windows_10_enterprise_2016_ltsb_x64_dvd_9057377.dvp](https://zerofs.link/f/ZOvmDe6ayM-10Z8Abcvd_vVJ_iiaAJ-xKKu9dvBT2P048pE/) |
-| Japanese               | x86  | [ja_windows_10_enterprise_2016_ltsb_x86_dvd_9057438.dvp](https://zerofs.link/f/3VEb7SRFfuLAXNPsvhVXw0AlbXMkao7IYxcMgIakeT8uC-o/) |
-| Korean                 | x64  | [ko_windows_10_enterprise_2016_ltsb_x64_dvd_9057889.dvp](https://zerofs.link/f/f3dlc7vnniDy3Pem6MEYS54UvVefc1RRqG6cReWr40tGlDU/) |
-| Korean                 | x86  | [ko_windows_10_enterprise_2016_ltsb_x86_dvd_9058162.dvp](https://zerofs.link/f/vartxltYS-HLJgXc8iuNHY8QuS9sWu-vCl-SKf49zdZO6j4/) |
-| Lithuanian             | x64  | [lt_windows_10_enterprise_2016_ltsb_x64_dvd_9058606.dvp](https://zerofs.link/f/lG3bJY4pAess9xEY0o72Sl-qqizLJtxzgSaWzS20yl8K4yM/) |
-| Lithuanian             | x86  | [lt_windows_10_enterprise_2016_ltsb_x86_dvd_9058906.dvp](https://zerofs.link/f/YeAWlAq5zJNNnop9nfWxcg2sEbymAD0w2IUkDF1Z9-lOioI/) |
-| Latvian                | x64  | [lv_windows_10_enterprise_2016_ltsb_x64_dvd_9058289.dvp](https://zerofs.link/f/ylDNQUvoYV9gQ98xHfdF8b_THsZHU4bFKakgJJvZpZ4oBOM/) |
-| Latvian                | x86  | [lv_windows_10_enterprise_2016_ltsb_x86_dvd_9058263.dvp](https://zerofs.link/f/vqzxsAbhoxVuFpgHWx7DPhprLuM8L03d8tLlD9v6U9wTWcs/) |
-| Norwegian-Bokmal       | x64  | [nb_windows_10_enterprise_2016_ltsb_x64_dvd_9059319.dvp](https://zerofs.link/f/hxDe31n7bfodCJ2Rt_I1metHN2JdzekmB6N0Qad63xUmCOA/) |
-| Norwegian-Bokmal       | x86  | [nb_windows_10_enterprise_2016_ltsb_x86_dvd_9059535.dvp](https://zerofs.link/f/XkoRid27ffb1DmlWubrVEPQMQISYcW9YT7k7SQY_QMQT9yw/) |
-| Dutch                  | x64  | [nl_windows_10_enterprise_2016_ltsb_x64_dvd_9059312.dvp](https://zerofs.link/f/-ILpu9aFpcopCXiO5ZEO5YzyRVk-NzNy0OR_GOS2LNTiqt8/) |
-| Dutch                  | x86  | [nl_windows_10_enterprise_2016_ltsb_x86_dvd_9059526.dvp](https://zerofs.link/f/t6fHLzP3x069TY2pEDuCvVaMYgsCgTZUVGmQRjL_f04w2kE/) |
-| Polish                 | x64  | [pl_windows_10_enterprise_2016_ltsb_x64_dvd_9059490.dvp](https://zerofs.link/f/CGPqSrwTC232lgp66y7EYVfVWSUALNdO8DsyuLRchS6G5AI/) |
-| Polish                 | x86  | [pl_windows_10_enterprise_2016_ltsb_x86_dvd_9060015.dvp](https://zerofs.link/f/o5pyVJxB72zmgGp1TW8ijAjcHeSmCcKI353l6HySLbFxlv4/) |
-| Portuguese-Portugal    | x64  | [pp_windows_10_enterprise_2016_ltsb_x64_dvd_9060465.dvp](https://zerofs.link/f/blGO21-mmf8fcGXOWrvOuuTGMpVFVUduleUwlE3NVoKM4us/) |
-| Portuguese-Portugal    | x86  | [pp_windows_10_enterprise_2016_ltsb_x86_dvd_9057097.dvp](https://zerofs.link/f/HduSc81xMPjszu1fFgdXvocxh0yFzsp7Z-JardHKv3xZDlA/) |
-| Portuguese-Brazil      | x64  | [pt_windows_10_enterprise_2016_ltsb_x64_dvd_9060113.dvp](https://zerofs.link/f/gFLBn7e_D_rJXvWPjMfj1qNChNhbhmunyHR9M8hjhR6TQMc/) |
-| Portuguese-Brazil      | x86  | [pt_windows_10_enterprise_2016_ltsb_x86_dvd_9060088.dvp](https://zerofs.link/f/mi2CvvYXz6FGgDLAVYy33x014dNgOT3TH37toi8ieZflUTs/) |
-| Romanian               | x64  | [ro_windows_10_enterprise_2016_ltsb_x64_dvd_9057388.dvp](https://zerofs.link/f/FJ-HMLiPHggrJT1Q54PuvN31NumenSxIrXewO_zMH3kYSO0/) |
-| Romanian               | x86  | [ro_windows_10_enterprise_2016_ltsb_x86_dvd_9057443.dvp](https://zerofs.link/f/QGGTLKEnxje-RxldqSUehYYSAyXMib3iiJNjebCCFogvo_8/) |
-| Russian                | x64  | [ru_windows_10_enterprise_2016_ltsb_x64_dvd_9057886.dvp](https://zerofs.link/f/05LHcM2P-xnHhqP44HeVN8zlFSFW5CVnCoNMt_9xa476UG4/) |
-| Russian                | x86  | [ru_windows_10_enterprise_2016_ltsb_x86_dvd_9058173.dvp](https://zerofs.link/f/n05XlCA2TubL9GouwsU4Zd0z_KqMDDybwrBXoy5pAgYf4bg/) |
-| Slovak                 | x64  | [sk_windows_10_enterprise_2016_ltsb_x64_dvd_9058612.dvp](https://zerofs.link/f/RRitIZ_KRRBRT3EaLYh2yOZRfvSNAAkZPX4Zpkrhe77RE_Y/) |
-| Slovak                 | x86  | [sk_windows_10_enterprise_2016_ltsb_x86_dvd_9058908.dvp](https://zerofs.link/f/7JgbxkXlaQm5_GkbOjsEsJhFRUwWaxkuZ9Q4JRBpTL1mnrY/) |
-| Slovenian              | x64  | [sl_windows_10_enterprise_2016_ltsb_x64_dvd_9059321.dvp](https://zerofs.link/f/33Wmu9pQcECLWbHwf82HboVEPdqMMTFXMYin3EVm5ReM9lY/) |
-| Slovenian              | x86  | [sl_windows_10_enterprise_2016_ltsb_x86_dvd_9059531.dvp](https://zerofs.link/f/k3V8sEsiUYNPmw0MlRuDs9uBl_RjGgdjHpCF0Gmx1rnOOtM/) |
-| Serbian-Latin          | x64  | [sr-latn_windows_10_enterprise_2016_ltsb_x64_dvd_9058293.dvp](https://zerofs.link/f/22DA7pLn83-nKR6M_YYX-1W4jEtCBVgaoD7ZJ2WonqtArUM/) |
-| Serbian-Latin          | x86  | [sr-latn_windows_10_enterprise_2016_ltsb_x86_dvd_9058276.dvp](https://zerofs.link/f/DlRZxcUpUZEW-XepxN00LGQQwmvHQlhVaGUwhu-dNsvGhgU/) |
-| Swedish                | x64  | [sv_windows_10_enterprise_2016_ltsb_x64_dvd_9060456.dvp](https://zerofs.link/f/jpezg3JBteTr92_bY2v_DU59vDhdzs-1cNkyNC7LerQcaa0/) |
-| Swedish                | x86  | [sv_windows_10_enterprise_2016_ltsb_x86_dvd_9057114.dvp](https://zerofs.link/f/Q81h2lDF5qjDO8UmrC448apadvQGhupPQx4xR0VsCDIFg3M/) |
-| Thai                   | x64  | [th_windows_10_enterprise_2016_ltsb_x64_dvd_9057403.dvp](https://zerofs.link/f/OFOtBF35OJVwTNp3Q6afdXQ0FaHYqTXK8MP2esK6bNML8TY/) |
-| Thai                   | x86  | [th_windows_10_enterprise_2016_ltsb_x86_dvd_9057441.dvp](https://zerofs.link/f/YIVnHMiW4c_wmQumnZUnYU22iKsgIv91AEphqW4wiuHFCFk/) |
-| Turkish                | x64  | [tr_windows_10_enterprise_2016_ltsb_x64_dvd_9057891.dvp](https://zerofs.link/f/C4gtMeVbTc6-9zZ_U2KS43kiujxePjMRjx9kYtkHNNV7O8c/) |
-| Turkish                | x86  | [tr_windows_10_enterprise_2016_ltsb_x86_dvd_9058186.dvp](https://zerofs.link/f/u7IBQiozjRIExe3OFaB7I2z1lkAPpuj2Sa7psorKg25pya8/) |
-| Ukrainian              | x64  | [uk_windows_10_enterprise_2016_ltsb_x64_dvd_9058295.dvp](https://zerofs.link/f/Mn6x8Wa8jdJxnbgtKm3P5wozylHibqFIs2D2PxkEJLCh4Ec/) |
-| Ukrainian              | x86  | [uk_windows_10_enterprise_2016_ltsb_x86_dvd_9058286.dvp](https://zerofs.link/f/t7VxrK49_H1J71_cNu-FprLyQ-lsHvkYCX2HSqHV-Fa6OMA/) |
+| Arabic                 | x64  | [ar_windows_10_enterprise_2016_ltsb_x64_dvd_9059481.dvp](https://zerofs.link/f/qZEznfuapzhltxPuAA6ngp-zkTDsX6JTI-6lpNslp54dphg/) |
+| Arabic                 | x86  | [ar_windows_10_enterprise_2016_ltsb_x86_dvd_9060006.dvp](https://zerofs.link/f/XJwF4ck64CS2U1fLf1mJionR94Ygdae0w8bdqs9lz5n1MeU/) |
+| Bulgarian              | x64  | [bg_windows_10_enterprise_2016_ltsb_x64_dvd_9060109.dvp](https://zerofs.link/f/dA4vRilXvr4CC7l6J4ndeGnav1f0TQEnUzyhxd6HODKIaTQ/) |
+| Bulgarian              | x86  | [bg_windows_10_enterprise_2016_ltsb_x86_dvd_9060079.dvp](https://zerofs.link/f/2sSSbIYRg8fN00cn0ilP-Iq4j7wI8qlIx6TwWASqAeisEoE/) |
+| Chinese-Simplified     | x64  | [cn_windows_10_enterprise_2016_ltsb_x64_dvd_9060409.dvp](https://zerofs.link/f/gEk5xNX6Ee9UjK1HVqoai93ow1X1GnfGSQjo-hnd44EsPug/) |
+| Chinese-Simplified     | x86  | [cn_windows_10_enterprise_2016_ltsb_x86_dvd_9057089.dvp](https://zerofs.link/f/rCWuR8liBF9n0LtSjaO5l-vQsktoNkh92q_Tg9qekorwGso/) |
+| Czech                  | x64  | [cs_windows_10_enterprise_2016_ltsb_x64_dvd_9058277.dvp](https://zerofs.link/f/42Iq7i79rxlhaDwy_FAhFXol02CcZCxXw6zVDFbR0QNLwUQ/) |
+| Czech                  | x86  | [cs_windows_10_enterprise_2016_ltsb_x86_dvd_9058253.dvp](https://zerofs.link/f/0tdBvbE0ptKaixCWgo0hs3T_4gzvIOCbTEyXNUuCXY_ZGIM/) |
+| Chinese-Traditional    | x64  | [ct_windows_10_enterprise_2016_ltsb_x64_dvd_9057374.dvp](https://zerofs.link/f/BFZ7PZrh47cvoxUTA8W8BI5mkf7vqz0eddZsYBlYJfji0nE/) |
+| Chinese-Traditional    | x86  | [ct_windows_10_enterprise_2016_ltsb_x86_dvd_9057437.dvp](https://zerofs.link/f/ByrwgobY5L3RvhuKHpjl7XnOybSgw8-Nm-SDd0d7GbgN0_Y/) |
+| Danish                 | x64  | [da_windows_10_enterprise_2016_ltsb_x64_dvd_9058601.dvp](https://zerofs.link/f/6_QnCM_SGoD36TBkAj-Q2i8FHrseZn5ItuYKB3RgsONcs4M/) |
+| Danish                 | x86  | [da_windows_10_enterprise_2016_ltsb_x86_dvd_9058895.dvp](https://zerofs.link/f/yYjd19-D9MCydu1tnujHAJzoCnCPoLgA_shiLDZHlLhP_Gs/) |
+| German                 | x64  | [de_windows_10_enterprise_2016_ltsb_x64_dvd_9058605.dvp](https://zerofs.link/f/-YYQ6YIzesvJ1P557OIMOtgTQkgL8264h3Y1Wys3H2cGZ2c/) |
+| German                 | x86  | [de_windows_10_enterprise_2016_ltsb_x86_dvd_9058899.dvp](https://zerofs.link/f/ve4q4g7kp7A-RSOTtx-Xok5Z4t7wEsRIJvDYWaFQB85bZTA/) |
+| Greek                  | x64  | [el_windows_10_enterprise_2016_ltsb_x64_dvd_9059317.dvp](https://zerofs.link/f/0tZ37DqI-sMSQBfYRyu_uazDn3o8ZamHzOiNF52MQ69BaBE/) |
+| Greek                  | x86  | [el_windows_10_enterprise_2016_ltsb_x86_dvd_9059530.dvp](https://zerofs.link/f/K0Ct5oMQTtCFT9FXBAqrAdJ23M4xCXWSsIW7YxUDF35Pe24/) |
+| English-United Kingdom | x64  | [en-gb_windows_10_enterprise_2016_ltsb_x64_dvd_9060114.dvp](https://zerofs.link/f/boGqyAihuijZ8lvk-GdTxPYo5_E7SpBgRraDHrn-8Rx7F5A/) |
+| English-United Kingdom | x86  | [en-gb_windows_10_enterprise_2016_ltsb_x86_dvd_9060085.dvp](https://zerofs.link/f/VLyhW3J56JDFd2H775kyakW3cW_mkO6xRzZLNTwVIrpnE2M/) |
+| Spanish                | x64  | [es_windows_10_enterprise_2016_ltsb_x64_dvd_9059485.dvp](https://zerofs.link/f/-xcsGtihqQjc84zex6wKd-8MdLj-oYnWI5kvgL6gZdR2B-c/) |
+| Spanish                | x86  | [es_windows_10_enterprise_2016_ltsb_x86_dvd_9060020.dvp](https://zerofs.link/f/Bs9yP3x0ZHwTQrVxWfS5vCUba3Jr9fcooRK0eVF0wj7AOSE/) |
+| Spanish-Mexico         | x64  | [es-mx_windows_10_enterprise_2016_ltsb_x64_dvd_9060115.dvp](https://zerofs.link/f/JKImhiJMLNMbzvF2QFQE1sXj3AR4GHJhG6uOe8INQRupKf8/) |
+| Spanish-Mexico         | x86  | [es-mx_windows_10_enterprise_2016_ltsb_x86_dvd_9060090.dvp](https://zerofs.link/f/tmdeJINSuNGrpcLcZrOodS0isI3aQ4i_ZrFNVGT5Jraronc/) |
+| Estonian               | x64  | [et_windows_10_enterprise_2016_ltsb_x64_dvd_9060433.dvp](https://zerofs.link/f/DgYN0gzCEd7-9icuSaS2aFqVbXzEg4WgcHS5md1kjOuvBnw/) |
+| Estonian               | x86  | [et_windows_10_enterprise_2016_ltsb_x86_dvd_9057091.dvp](https://zerofs.link/f/eCECIxH8dbrOYxoNFxwtj65FP_Q0FAbrvwic5SZUYHcCWeU/) |
+| Finnish                | x64  | [fi_windows_10_enterprise_2016_ltsb_x64_dvd_9057376.dvp](https://zerofs.link/f/fDHEwUDzjZ8ce7sNy0OZz3aa4c_FDQpyraGQSsK5Jry-WMU/) |
+| Finnish                | x86  | [fi_windows_10_enterprise_2016_ltsb_x86_dvd_9057439.dvp](https://zerofs.link/f/7AMdJnLphZcgrTB923pdBduHj9kzLM9zKrRNajjLwIZqPd4/) |
+| French                 | x64  | [fr_windows_10_enterprise_2016_ltsb_x64_dvd_9057871.dvp](https://zerofs.link/f/kFur-Dun9C2t13-m_SfEaA9-Q22AdCQdhe0Su1nA5k1lrVA/) |
+| French                 | x86  | [fr_windows_10_enterprise_2016_ltsb_x86_dvd_9058127.dvp](https://zerofs.link/f/JYcvOD0OWhnDYag3CYdU6xbEy8P2ZgPGFD9333AKYTspXr4/) |
+| French-Canada          | x64  | [fr-ca_windows_10_enterprise_2016_ltsb_x64_dvd_9058278.dvp](https://zerofs.link/f/67b1-WaeOlR4yNCE8c2phq84CIrJggT5N97Spw0TIUmmwfM/) |
+| French-Canada          | x86  | [fr-ca_windows_10_enterprise_2016_ltsb_x86_dvd_9058259.dvp](https://zerofs.link/f/MauZrxVAcpi2igtwl1V-yOJqmiMxDrdPj-pstKjPzXSdjCw/) |
+| Hebrew                 | x64  | [he_windows_10_enterprise_2016_ltsb_x64_dvd_9059484.dvp](https://zerofs.link/f/BiMj5h8ZZUZ0hbhytiqrOQeJhyXLWl_5yP_Z_86uOU4Wehc/) |
+| Hebrew                 | x86  | [he_windows_10_enterprise_2016_ltsb_x86_dvd_9060012.dvp](https://zerofs.link/f/pd4Qdmlk3mJinLmR9oE5Kta5m00HXA6BPgopp2GuTEi7YiI/) |
+| Croatian               | x64  | [hr_windows_10_enterprise_2016_ltsb_x64_dvd_9057884.dvp](https://zerofs.link/f/lblRidgzgfUjlGOABZ0d6LHXllpD6AYUBgWVXcp2RBz-Y48/) |
+| Croatian               | x86  | [hr_windows_10_enterprise_2016_ltsb_x86_dvd_9058120.dvp](https://zerofs.link/f/We8WfyDyNiyX8Ik8KwIX71Vi5FWPsJy6iT4v6kUZjechfR4/) |
+| Hungarian              | x64  | [hu_windows_10_enterprise_2016_ltsb_x64_dvd_9060111.dvp](https://zerofs.link/f/-j0UPKmFA4eeOS88kMFDIlDCzqzsvfO60HlpjW4y-obL6mk/) |
+| Hungarian              | x86  | [hu_windows_10_enterprise_2016_ltsb_x86_dvd_9060087.dvp](https://zerofs.link/f/jnBYGcFmZCbk-ZjtO-Zs7uU91q5-FqLyprxzrFZBo6ZESyM/) |
+| Italian                | x64  | [it_windows_10_enterprise_2016_ltsb_x64_dvd_9060446.dvp](https://zerofs.link/f/3PecZA97DS3F7tyLLTmHtoJoYs--9kG_lLajY3VGgYxN7BA/) |
+| Italian                | x86  | [it_windows_10_enterprise_2016_ltsb_x86_dvd_9057094.dvp](https://zerofs.link/f/NlcTdl9Zw0QIt78aYlhYy7tGPDLhQmjCYNrhkgoCEmGFxMU/) |
+| Japanese               | x64  | [ja_windows_10_enterprise_2016_ltsb_x64_dvd_9057377.dvp](https://zerofs.link/f/io8Gz0WWryksMf4fFXQ885zxmGxbnVTTt_Yr01jvO7Cx5TM/) |
+| Japanese               | x86  | [ja_windows_10_enterprise_2016_ltsb_x86_dvd_9057438.dvp](https://zerofs.link/f/0GawPkLBpPPamPPpjvLLgcdqxdkfTFnbwW_w7wfzH03l5RI/) |
+| Korean                 | x64  | [ko_windows_10_enterprise_2016_ltsb_x64_dvd_9057889.dvp](https://zerofs.link/f/AB-JkQk9_PfcOl9WI1TFHbmY3xEIh_Tcve4U6aFeOF0DBC8/) |
+| Korean                 | x86  | [ko_windows_10_enterprise_2016_ltsb_x86_dvd_9058162.dvp](https://zerofs.link/f/VPSJPUh8MXzAWBhpQADmEik2iLj6TlS_nIkCKnLg-UPR7KA/) |
+| Lithuanian             | x64  | [lt_windows_10_enterprise_2016_ltsb_x64_dvd_9058606.dvp](https://zerofs.link/f/AkRlgIfIqvaPUIEnbBdxoLybfXZPkQsGbcxLuV-4CpjcxLk/) |
+| Lithuanian             | x86  | [lt_windows_10_enterprise_2016_ltsb_x86_dvd_9058906.dvp](https://zerofs.link/f/BnzsHhb33d9FFBL5HPBhQP8bip1EcbH3tZNmAyf1YPw7ywc/) |
+| Latvian                | x64  | [lv_windows_10_enterprise_2016_ltsb_x64_dvd_9058289.dvp](https://zerofs.link/f/jK9o7fFC4kolfxmtqO8egPUTrBXAd5l1s_GLSTly6_IVaIQ/) |
+| Latvian                | x86  | [lv_windows_10_enterprise_2016_ltsb_x86_dvd_9058263.dvp](https://zerofs.link/f/yXlO6MWG-ZNVVoGI6dPhAMFVX8mOtYmiapBhPKMCgnkozKc/) |
+| Norwegian-Bokmal       | x64  | [nb_windows_10_enterprise_2016_ltsb_x64_dvd_9059319.dvp](https://zerofs.link/f/J99hG2km7iBZrtt4IIsUMmHcDZ_AL37tjo79jQ5iSqVDNI4/) |
+| Norwegian-Bokmal       | x86  | [nb_windows_10_enterprise_2016_ltsb_x86_dvd_9059535.dvp](https://zerofs.link/f/_w6VmS5RFUhDXj4nZzb-J8dw3oEhsn5LiKZlNr8kHSbh7NA/) |
+| Dutch                  | x64  | [nl_windows_10_enterprise_2016_ltsb_x64_dvd_9059312.dvp](https://zerofs.link/f/YHR8_mXIbFs939UigjfbJqTF9P5eM1RDorjbSJqfW1DM_kk/) |
+| Dutch                  | x86  | [nl_windows_10_enterprise_2016_ltsb_x86_dvd_9059526.dvp](https://zerofs.link/f/7hSiXGuzRM10rZUwmuqDUIfHm3j46fIs0D02YUvx9f-ZsEo/) |
+| Polish                 | x64  | [pl_windows_10_enterprise_2016_ltsb_x64_dvd_9059490.dvp](https://zerofs.link/f/NfJ2k0_eRjy24t0kzTnVNREkJHGUx5OBtfHuiZ5TG-U_io0/) |
+| Polish                 | x86  | [pl_windows_10_enterprise_2016_ltsb_x86_dvd_9060015.dvp](https://zerofs.link/f/Xj714drPJk6fDNUIzIUEtsyB5TJSfL2DN2bKHDerAhuQa1s/) |
+| Portuguese-Portugal    | x64  | [pp_windows_10_enterprise_2016_ltsb_x64_dvd_9060465.dvp](https://zerofs.link/f/KV73IWGZAbxt5frMHI3kFm178wG09PRioe5m24yw35dXhuw/) |
+| Portuguese-Portugal    | x86  | [pp_windows_10_enterprise_2016_ltsb_x86_dvd_9057097.dvp](https://zerofs.link/f/ciUMCKrhrX8ZBminnPFyIu7z149kjHN8dLrjTgWs6sr0wWE/) |
+| Portuguese-Brazil      | x64  | [pt_windows_10_enterprise_2016_ltsb_x64_dvd_9060113.dvp](https://zerofs.link/f/X2F8zIkgbgOWfILDWEgM4wTpS5kMBM9gasS5pikGyx5wUBY/) |
+| Portuguese-Brazil      | x86  | [pt_windows_10_enterprise_2016_ltsb_x86_dvd_9060088.dvp](https://zerofs.link/f/gu5uuO2mg5gLua87_ujzu9yuFxSIvBsjJdjDSVX8k8HKIgY/) |
+| Romanian               | x64  | [ro_windows_10_enterprise_2016_ltsb_x64_dvd_9057388.dvp](https://zerofs.link/f/5x5752LJ423f3k_DtnhwuBH_VaXcjxlEzxbzSLhQ58RLIVA/) |
+| Romanian               | x86  | [ro_windows_10_enterprise_2016_ltsb_x86_dvd_9057443.dvp](https://zerofs.link/f/rNVEMuRg1lMEgK6HXsxfLu4k6zWq7W1dfUfZ1iK0_NyhhGM/) |
+| Russian                | x64  | [ru_windows_10_enterprise_2016_ltsb_x64_dvd_9057886.dvp](https://zerofs.link/f/xILUsQ62uA_iyYeiVQ82-YLqaQCpbWD5kPGrW7YL04fCve4/) |
+| Russian                | x86  | [ru_windows_10_enterprise_2016_ltsb_x86_dvd_9058173.dvp](https://zerofs.link/f/YaRf7lhOFFBH7hXyMPx5VOfin8Nlu0alzfORDg4QS1blM9g/) |
+| Slovak                 | x64  | [sk_windows_10_enterprise_2016_ltsb_x64_dvd_9058612.dvp](https://zerofs.link/f/vT90vREPUBX-ZgddNpAdxd49j7UqKxjaqbmt-gMVu3i31e4/) |
+| Slovak                 | x86  | [sk_windows_10_enterprise_2016_ltsb_x86_dvd_9058908.dvp](https://zerofs.link/f/k3LEJeuPE-2PBLKNQB4g3NnGsNiYUgvWBgMUKVsn2RdzMpw/) |
+| Slovenian              | x64  | [sl_windows_10_enterprise_2016_ltsb_x64_dvd_9059321.dvp](https://zerofs.link/f/vZNlXQ69vNBvVQbHN_N4J_s6aZNjdMl1kAGhiZbG5qcHezk/) |
+| Slovenian              | x86  | [sl_windows_10_enterprise_2016_ltsb_x86_dvd_9059531.dvp](https://zerofs.link/f/nS0S_zr3bfXCAHc7rG4EXPFyTf8SM1ynFwjypYQi29cSv30/) |
+| Serbian-Latin          | x64  | [sr-latn_windows_10_enterprise_2016_ltsb_x64_dvd_9058293.dvp](https://zerofs.link/f/fXYqcuMHim4wuMKaCFwMow7JDrqxK_6yOvfl0y0ZiMJHXmo/) |
+| Serbian-Latin          | x86  | [sr-latn_windows_10_enterprise_2016_ltsb_x86_dvd_9058276.dvp](https://zerofs.link/f/Kq_IEdE56OG6n5izPGNdBwN6k1l4KxK8yzYP2Qb1lH5PaMM/) |
+| Swedish                | x64  | [sv_windows_10_enterprise_2016_ltsb_x64_dvd_9060456.dvp](https://zerofs.link/f/qO1jcMOceetnvRRrbd8ckLgrxgInXtZYqjBveRXP1SOLJRc/) |
+| Swedish                | x86  | [sv_windows_10_enterprise_2016_ltsb_x86_dvd_9057114.dvp](https://zerofs.link/f/1TUsxK_OUkvp86ARQKepl_cWJP1m4Xmca4SOtnEzqcfn_tQ/) |
+| Thai                   | x64  | [th_windows_10_enterprise_2016_ltsb_x64_dvd_9057403.dvp](https://zerofs.link/f/opKht_N-QmTZ1LHRRbaeh1bDBospmx07wwJjpHUMEVV5j0w/) |
+| Thai                   | x86  | [th_windows_10_enterprise_2016_ltsb_x86_dvd_9057441.dvp](https://zerofs.link/f/7aVXdGBmDj84zCqClB9ZIhcJcXSJigIak8dsy9qSEzblUwQ/) |
+| Turkish                | x64  | [tr_windows_10_enterprise_2016_ltsb_x64_dvd_9057891.dvp](https://zerofs.link/f/1ptJRLF-SqjuTKuRvBH-FZiJj-3h8PCJx8fmA2GsUnvzXzU/) |
+| Turkish                | x86  | [tr_windows_10_enterprise_2016_ltsb_x86_dvd_9058186.dvp](https://zerofs.link/f/pEfnZQGlc7Et11hO59koSfyUyiq2kx-GxEm8iknftquCDRk/) |
+| Ukrainian              | x64  | [uk_windows_10_enterprise_2016_ltsb_x64_dvd_9058295.dvp](https://zerofs.link/f/nvE1_vrYQWNU1Jrb_G_FPmPuWoov2M9aLyvvaE3nw79qJEg/) |
+| Ukrainian              | x86  | [uk_windows_10_enterprise_2016_ltsb_x86_dvd_9058286.dvp](https://zerofs.link/f/ldanYAa5EjOaBWMGecjITmmBCpPkuZ7_f-4wYxOh4MMu5AA/) |
 
 </TabItem>
 <TabItem value="Windows 10 LTSB 2015" label="Windows 10 LTSB 2015" default>
@@ -568,89 +568,89 @@ The files below are **full** ISO images.
 
 | Language | Arch | Link |
 |:---------|:-----|:---|
-| English  | x64  | [en_windows_10_enterprise_2015_ltsb_x64_dvd_6848446.iso (Buzzheavier)](https://buzzheavier.com/bmfv0akebifm)<br/>[en_windows_10_enterprise_2015_ltsb_x64_dvd_6848446.iso (ZeroFS)](https://zerofs.link/f/fbNZ5647-wlX6-u7cPuK52O_1xgzLI8SnOhYBe-jpMPWfPg/) |
-| English  | x86  | [en_windows_10_enterprise_2015_ltsb_x86_dvd_6848454.iso (Buzzheavier)](https://buzzheavier.com/gp4u6hbn0yvg)<br/>[en_windows_10_enterprise_2015_ltsb_x86_dvd_6848454.iso (ZeroFS)](https://zerofs.link/f/4CZtnqjRozrvg7Oiy65zAmAdnOXknYfRL7BhCGJUbhyGt8c/) |
+| English  | x64  | [en_windows_10_enterprise_2015_ltsb_x64_dvd_6848446.iso (Buzzheavier)](https://buzzheavier.com/bmfv0akebifm)<br/>[en_windows_10_enterprise_2015_ltsb_x64_dvd_6848446.iso (ZeroFS)](https://zerofs.link/f/B1DvRLz76ZiR6g3NYt2-KguF-M-HW5J01nBS_WhIx2-z4HQ/) |
+| English  | x86  | [en_windows_10_enterprise_2015_ltsb_x86_dvd_6848454.iso (Buzzheavier)](https://buzzheavier.com/gp4u6hbn0yvg)<br/>[en_windows_10_enterprise_2015_ltsb_x86_dvd_6848454.iso (ZeroFS)](https://zerofs.link/f/PzL-p0ZcDScgLtXSSuM-4ZOPjdfGq44VPpmp15oq0govPUg/) |
 
 The files below are **DVP patches** that use the above ISO images for their respective architectures as a source. See [here](dumbversion_patches.md) to learn how to use them.
 
 | Language               | Arch | Link |
 |:-----------------------|:-----|:---|
-| Arabic                 | x64  | [ar_windows_10_enterprise_2015_ltsb_x64_dvd_6848420.dvp](https://zerofs.link/f/XKuP9vDAVvJT3rtPXqjfB20PUCSkWsfDIC9V88pujY2Nkek/) |
-| Arabic                 | x86  | [ar_windows_10_enterprise_2015_ltsb_x86_dvd_6848421.dvp](https://zerofs.link/f/qwNRxU1qgCGJzWSaC00SWGYsk1uWjwR-I1dEMP9bXLsrnNM/) |
-| Bulgarian              | x64  | [bg_windows_10_enterprise_2015_ltsb_x64_dvd_6848422.dvp](https://zerofs.link/f/KGu_1WIJ91zhIH1BRBZQmFp-gFzP8Wxz-7hAoBG9LKKG-mc/) |
-| Bulgarian              | x86  | [bg_windows_10_enterprise_2015_ltsb_x86_dvd_6848424.dvp](https://zerofs.link/f/8xk_3ZSbZncx1C3kfqLuNWWa98wTCz890CzJBqCuY-0bGsA/) |
-| Chinese-Simplified     | x64  | [cn_windows_10_enterprise_2015_ltsb_x64_dvd_6848425.dvp](https://zerofs.link/f/EAc61K67gT04EKwgqjWAie1f-uYv0Sc6COTXUtSbJgZ81-Y/) |
-| Chinese-Simplified     | x86  | [cn_windows_10_enterprise_2015_ltsb_x86_dvd_6848426.dvp](https://zerofs.link/f/WAd-jrF3ahe4fa7mrdL2XChL_AWzydO8RjgHjxc6tCkrQeA/) |
-| Czech                  | x64  | [cs_windows_10_enterprise_2015_ltsb_x64_dvd_6848435.dvp](https://zerofs.link/f/7sOTcdSyCHAedpMQbXDQAB0tnXKoTITNyUuXnMlsvF_fLmw/) |
-| Czech                  | x86  | [cs_windows_10_enterprise_2015_ltsb_x86_dvd_6848437.dvp](https://zerofs.link/f/ibM5fYgd2VCq6dwOXsQmqhY6H5s1bPqFhsD5uOaTcSeW2-g/) |
-| Danish                 | x64  | [da_windows_10_enterprise_2015_ltsb_x64_dvd_6848440.dvp](https://zerofs.link/f/-5fadbtGG6mZ5LBBGz_l-vCgMdobT_OHHuNbJUe_lVq7je4/) |
-| Danish                 | x86  | [da_windows_10_enterprise_2015_ltsb_x86_dvd_6848441.dvp](https://zerofs.link/f/ghN3qi5iZXfbvNCLV0YWhMoiauTzT8bP1-IZQtd7OHMN77o/) |
-| German                 | x64  | [de_windows_10_enterprise_2015_ltsb_x64_dvd_6848473.dvp](https://zerofs.link/f/7uITvZ1mjEq2fvCNryGqZWL-bKbvsheD973PPx5LY0fkRnM/) |
-| German                 | x86  | [de_windows_10_enterprise_2015_ltsb_x86_dvd_6848474.dvp](https://zerofs.link/f/NecSEMfBzdxehYozBkJdZeL-DaX4uOr9abGslAjlIdb9XQA/) |
-| Greek                  | x64  | [el_windows_10_enterprise_2015_ltsb_x64_dvd_6848475.dvp](https://zerofs.link/f/-g0P80fkiAGv6NyEp7a-6w7QORjjCpyuy69LRlt6nzIMDsM/) |
-| Greek                  | x86  | [el_windows_10_enterprise_2015_ltsb_x86_dvd_6848476.dvp](https://zerofs.link/f/ZVSyFufBBA5CXRJACvINFI7eq_CipKDWydIwuZcXdle7cYg/) |
-| English-United Kingdom | x64  | [en-gb_windows_10_enterprise_2015_ltsb_x64_dvd_6848456.dvp](https://zerofs.link/f/yVsog38sk9UbLmdJOAaxzWArUrNsWftHnD43NeUqSrl45FY/) |
-| English-United Kingdom | x86  | [en-gb_windows_10_enterprise_2015_ltsb_x86_dvd_6848457.dvp](https://zerofs.link/f/yYgwwFaTHMPfjUY7QOBwAFfyBOVDg7YfhrO_-GcGhZtu3dk/) |
-| Spanish                | x64  | [es_windows_10_enterprise_2015_ltsb_x64_dvd_6850876.dvp](https://zerofs.link/f/qR-N2Xhh1zlTgZu0BLhr91hthjxjCt3wf6TU62_JSYWxDkA/) |
-| Spanish                | x86  | [es_windows_10_enterprise_2015_ltsb_x86_dvd_6850896.dvp](https://zerofs.link/f/LaWVyUHktcgcisIewNoU0O88eA5D5UnwvxChjAMdwijwOaA/) |
-| Spanish-Mexico         | x64  | [es-mx_windows_10_enterprise_2015_ltsb_x64_dvd_6850897.dvp](https://zerofs.link/f/EnMzbMBWBuB8p95FmTU_-eYwy1D5DI46XZqnN3Z_UJelmy4/) |
-| Spanish-Mexico         | x86  | [es-mx_windows_10_enterprise_2015_ltsb_x86_dvd_6850898.dvp](https://zerofs.link/f/XGnX32GT9G_-W0J17mRf47-Bzh1bK9X13YD7IYJtZy_Vvls/) |
-| Estonian               | x64  | [et_windows_10_enterprise_2015_ltsb_x64_dvd_6848458.dvp](https://zerofs.link/f/SNuvMKabGheWAdo99qPGeVMb9aJ-IA_ln9JXKtW3-rW_SMY/) |
-| Estonian               | x86  | [et_windows_10_enterprise_2015_ltsb_x86_dvd_6848460.dvp](https://zerofs.link/f/GwI5PZmUu68lfknqxWtBqByNA8kbxqkD3vx3LXdBaUyPH_Y/) |
-| Finnish                | x64  | [fi_windows_10_enterprise_2015_ltsb_x64_dvd_6848462.dvp](https://zerofs.link/f/e8XWee6lk1IbgkcpRZwx-KlVcDokyjCXcLekiGUKhpf9lOo/) |
-| Finnish                | x86  | [fi_windows_10_enterprise_2015_ltsb_x86_dvd_6848464.dvp](https://zerofs.link/f/ae-pveMGxiZxAjtAx2TxO1ds5vvvzT1ks_Yd2RGr6FchHpo/) |
-| French                 | x64  | [fr_windows_10_enterprise_2015_ltsb_x64_dvd_6848466.dvp](https://zerofs.link/f/qisUD9ihWaqjPP8a_lK5iKG3o-defUsbjAp1Naz14AGS3HA/) |
-| French                 | x86  | [fr_windows_10_enterprise_2015_ltsb_x86_dvd_6848468.dvp](https://zerofs.link/f/Y6L3LFfZLGUAxz1vLKuTvZFAeWvKRw6NuSNcUWdzXkqFLuA/) |
-| French-Canada          | x64  | [fr-ca_windows_10_enterprise_2015_ltsb_x64_dvd_6848470.dvp](https://zerofs.link/f/1Ec8J7akT_XVSppX8fP0WXKAoSM1kmSAj8SxTWa7F8yUhzo/) |
-| French-Canada          | x86  | [fr-ca_windows_10_enterprise_2015_ltsb_x86_dvd_6848472.dvp](https://zerofs.link/f/_R3tempDKSw6T51YrIO8zX3_MGcu93WMBqJD1DL54_wGh6g/) |
-| Hebrew                 | x64  | [he_windows_10_enterprise_2015_ltsb_x64_dvd_6848477.dvp](https://zerofs.link/f/8W1qYl_jUPzNsI0Rs4dUYTadx2gj8EgUEbVOs4L38Sj8xQQ/) |
-| Hebrew                 | x86  | [he_windows_10_enterprise_2015_ltsb_x86_dvd_6850760.dvp](https://zerofs.link/f/pv_-Ws6gXJliUw8rqCmmlL1TjWgl85YeFYpQS0fzOBUZ8Io/) |
-| Chinese-Hong Kong SAR  | x64  | [hk_windows_10_enterprise_2015_ltsb_x64_dvd_6848427.dvp](https://zerofs.link/f/dFTfH1SpQemyXvOszcan3e55Get4tvGQIX5V9YWuC8Fal8s/) |
-| Chinese-Hong Kong SAR  | x86  | [hk_windows_10_enterprise_2015_ltsb_x86_dvd_6848428.dvp](https://zerofs.link/f/0ks3KZ4HzRCccCYzorkYBGaGVHFmUhnLvvlNCcUGJVud2O0/) |
-| Croatian               | x64  | [hr_windows_10_enterprise_2015_ltsb_x64_dvd_6848433.dvp](https://zerofs.link/f/SlYRtOPYAeS_4LCUjUhp9la02jJK_PpGybcgWs5mfVnzwBA/) |
-| Croatian               | x86  | [hr_windows_10_enterprise_2015_ltsb_x86_dvd_6848434.dvp](https://zerofs.link/f/XLupuxJCse0R5RPgUglQqBiJpOqfcFEzv_kTDLmwBiknB-s/) |
-| Hungarian              | x64  | [hu_windows_10_enterprise_2015_ltsb_x64_dvd_6850770.dvp](https://zerofs.link/f/rxZ15wa882DwbCgFlCBkb3_swNAB1c_VEG6SeMrMzieEOUc/) |
-| Hungarian              | x86  | [hu_windows_10_enterprise_2015_ltsb_x86_dvd_6850771.dvp](https://zerofs.link/f/lIPslmNlElai5MSKLVaPXYH-dHMRkslgLqRTC98jgdILTF0/) |
-| Italian                | x64  | [it_windows_10_enterprise_2015_ltsb_x64_dvd_6850772.dvp](https://zerofs.link/f/7qDk2LiLXEDST4wmtR0deHMUmAKHydODh9WrscHLq-tZ1nY/) |
-| Italian                | x86  | [it_windows_10_enterprise_2015_ltsb_x86_dvd_6850773.dvp](https://zerofs.link/f/z-J2JwuliayfpPftsf6orvjdZObjT0g8UH2VbYV6zqJahXg/) |
-| Japanese               | x64  | [ja_windows_10_enterprise_2015_ltsb_x64_dvd_6850774.dvp](https://zerofs.link/f/paRxYYx5uPPgU2V8DDzeDep-kQmSGyBhrpGSPobB73EpKXI/) |
-| Japanese               | x86  | [ja_windows_10_enterprise_2015_ltsb_x86_dvd_6850775.dvp](https://zerofs.link/f/70RcsLEGIZi8kRidGagw4moM5iasV38qgjhkVagJE1SqOl4/) |
-| Korean                 | x64  | [ko_windows_10_enterprise_2015_ltsb_x64_dvd_6850776.dvp](https://zerofs.link/f/wzoo3KMDcqR3dVPSQmTwrGr4eCUBR03wrvzx4tdsBss9u2A/) |
-| Korean                 | x86  | [ko_windows_10_enterprise_2015_ltsb_x86_dvd_6850777.dvp](https://zerofs.link/f/_Q9tJNpIxwy7BWmNDJ0OZDQDgf_41PLpqo4Z0ZzvoGevp1k/) |
-| Lithuanian             | x64  | [lt_windows_10_enterprise_2015_ltsb_x64_dvd_6850780.dvp](https://zerofs.link/f/It-E_bTWxAz6fezsVBqQZE2WJm0JA5VJXVlvARX64YO3ijs/) |
-| Lithuanian             | x86  | [lt_windows_10_enterprise_2015_ltsb_x86_dvd_6850781.dvp](https://zerofs.link/f/b1mlFBJnyrfX8FaNFjaMNGHxaUIiN41-wCgtBh9v-Cto5Kw/) |
-| Latvian                | x64  | [lv_windows_10_enterprise_2015_ltsb_x64_dvd_6850778.dvp](https://zerofs.link/f/iYgEhwQvgrvIsPPhV3_-EJFeWswrJk9F5hhKI097u6afp8M/) |
-| Latvian                | x86  | [lv_windows_10_enterprise_2015_ltsb_x86_dvd_6850779.dvp](https://zerofs.link/f/YYddofdnOQwmTxdsRj4JVtIS_yNsuPOPvdY7hSvK7dxuGP4/) |
-| Norwegian-Bokmal       | x64  | [nb_windows_10_enterprise_2015_ltsb_x64_dvd_6850782.dvp](https://zerofs.link/f/JsOPlqbsMGgcFyHXqzmi0abygZEsPsjl2ASYwGS_zpO0k6k/) |
-| Norwegian-Bokmal       | x86  | [nb_windows_10_enterprise_2015_ltsb_x86_dvd_6850783.dvp](https://zerofs.link/f/ng63Zg5BPq7dO0gC3UYYZlMXFAaZCmar4X6UXEm5UP4WjZ8/) |
-| Dutch                  | x64  | [nl_windows_10_enterprise_2015_ltsb_x64_dvd_6848442.dvp](https://zerofs.link/f/6S6X8XqXjZY3XvilUUC340RdSJ1qagyRqfBA1T8iw2FB_qI/) |
-| Dutch                  | x86  | [nl_windows_10_enterprise_2015_ltsb_x86_dvd_6848443.dvp](https://zerofs.link/f/j_JwItBqCFUXh_8ipUh9sARDsf0l2Uxe9TApkwoQWmciWgc/) |
-| Polish                 | x64  | [pl_windows_10_enterprise_2015_ltsb_x64_dvd_6850784.dvp](https://zerofs.link/f/I_r6wFjDF4W8qzP1qCzxUu-JgUVAsmJA95S79vcq5um7AFQ/) |
-| Polish                 | x86  | [pl_windows_10_enterprise_2015_ltsb_x86_dvd_6850785.dvp](https://zerofs.link/f/fpgGcjqlZmgPLo70Rw9_RvT9hsYDa0i_TcBEDs4DZnF8LVc/) |
-| Portuguese-Portugal    | x64  | [pp_windows_10_enterprise_2015_ltsb_x64_dvd_6850808.dvp](https://zerofs.link/f/rLqLw55elz71Fxyh3KVngmXkxFGrVfiGR-Dtl2IG-ieiy6w/) |
-| Portuguese-Portugal    | x86  | [pp_windows_10_enterprise_2015_ltsb_x86_dvd_6850818.dvp](https://zerofs.link/f/Qs5XWPzcuuQPCfhOJUC9SU4mmxxdTP7GmBsP6sWn6NwcNH4/) |
-| Portuguese-Brazil      | x64  | [pt_windows_10_enterprise_2015_ltsb_x64_dvd_6850787.dvp](https://zerofs.link/f/0hUqKtwgb_Deh_7at3gYYEXb31SdocMS16gVIZCyHPq36c4/) |
-| Portuguese-Brazil      | x86  | [pt_windows_10_enterprise_2015_ltsb_x86_dvd_6850798.dvp](https://zerofs.link/f/OR0eXgUNwJxjOucaWWi4r-sKuxpoBnZ5P9TiHSGOR5YTWjE/) |
-| Romanian               | x64  | [ro_windows_10_enterprise_2015_ltsb_x64_dvd_6850828.dvp](https://zerofs.link/f/z7e_XOWXEmWn5GgaNDSn0GTDpxTyn4XfRHyjl-lblP9vdjg/) |
-| Romanian               | x86  | [ro_windows_10_enterprise_2015_ltsb_x86_dvd_6850837.dvp](https://zerofs.link/f/pSEdcvRTOmkHn9QUC-_-qFPOB1aLg2nM616Qp_b8yRCDktY/) |
-| Russian                | x64  | [ru_windows_10_enterprise_2015_ltsb_x64_dvd_6850847.dvp](https://zerofs.link/f/-9GeqQCrT-5Tp5-h4H1o4NPQ-ZDsNXJFyJV-7Xh-1sW_XHs/) |
-| Russian                | x86  | [ru_windows_10_enterprise_2015_ltsb_x86_dvd_6850858.dvp](https://zerofs.link/f/GRl0z3bZLTvC2_BNrVaiBRDZd3qo55BJDWxVAOukg3LYsWE/) |
-| Slovak                 | x64  | [sk_windows_10_enterprise_2015_ltsb_x64_dvd_6850870.dvp](https://zerofs.link/f/K9yPI_hUOnl2kkKA8Z3uRfu4GmHGc3iV5YqHDLgoVWaCDms/) |
-| Slovak                 | x86  | [sk_windows_10_enterprise_2015_ltsb_x86_dvd_6850871.dvp](https://zerofs.link/f/rcYqj-5PmxHjXcu9lF_71RU_PpptEU1yJhShPzzJ_nA_BUo/) |
-| Slovenian              | x64  | [sl_windows_10_enterprise_2015_ltsb_x64_dvd_6850872.dvp](https://zerofs.link/f/yAU_OfulpDGLwjnRRVSwgnyguv23d1WtchH_Zpde-Yce8UE/) |
-| Slovenian              | x86  | [sl_windows_10_enterprise_2015_ltsb_x86_dvd_6850873.dvp](https://zerofs.link/f/uUHG8geMuZiLbD8gEC3yFb1U8PY758erwtW-zAFlgJd2FcM/) |
-| Serbian-Latin          | x64  | [sr-latn_windows_10_enterprise_2015_ltsb_x64_dvd_6850868.dvp](https://zerofs.link/f/kIzVnlib5CayPGoWG_d5BbFWiDa4L58Ug50abGAt0U2IJ0E/) |
-| Serbian-Latin          | x86  | [sr-latn_windows_10_enterprise_2015_ltsb_x86_dvd_6850869.dvp](https://zerofs.link/f/voglUN5hvkcE1smtGwk4tz4gO4CgVRKeoZey0eeJPukXpd0/) |
-| Swedish                | x64  | [sv_windows_10_enterprise_2015_ltsb_x64_dvd_6850899.dvp](https://zerofs.link/f/udv0D8QFVPYw6mzeTQimwhyagMT7CYtERVO7Qj1Ovmjdzqk/) |
-| Swedish                | x86  | [sv_windows_10_enterprise_2015_ltsb_x86_dvd_6850900.dvp](https://zerofs.link/f/87nljNLXG2xiHZVKTUMrKMfB3OI4_hheg5EP1tht2Mlsglo/) |
-| Thai                   | x64  | [th_windows_10_enterprise_2015_ltsb_x64_dvd_6850901.dvp](https://zerofs.link/f/YGVKVGv5iIEuhmpEZ8oHZ4ILmEFrxQlAY8UP-CIqgIhljeY/) |
-| Thai                   | x86  | [th_windows_10_enterprise_2015_ltsb_x86_dvd_6850902.dvp](https://zerofs.link/f/o2U5zF4cRpO09gBKzSYrPoKWnZ0lPFD7e16efCkDVABDsf4/) |
-| Turkish                | x64  | [tr_windows_10_enterprise_2015_ltsb_x64_dvd_6850904.dvp](https://zerofs.link/f/K0QaF447_qpp3CS05LbiA4JdhnhonElaOALRJ7anq74SGgc/) |
-| Turkish                | x86  | [tr_windows_10_enterprise_2015_ltsb_x86_dvd_6850915.dvp](https://zerofs.link/f/25Q6JbO4o2MMQIa4a4U0BAxhTu52Po9nY9qApJ05YDZBl30/) |
-| Chinese-Traditional    | x64  | [tw_windows_10_enterprise_2015_ltsb_x64_dvd_6848430.dvp](https://zerofs.link/f/NkfsMZ7IpIy_inAfl1LDhokd7AebnNp14PCpG_oKKhLneHg/) |
-| Chinese-Traditional    | x86  | [tw_windows_10_enterprise_2015_ltsb_x86_dvd_6848432.dvp](https://zerofs.link/f/qU7o2fmJw9MQYAM7kDUyavGE1-vOligZ-4A14DqvVF3orBA/) |
-| Ukrainian              | x64  | [uk_windows_10_enterprise_2015_ltsb_x64_dvd_6850925.dvp](https://zerofs.link/f/52H7ZshggQcbTVzRU2zo53y8V8QPSGqnsEVAnoRGtBo-tms/) |
-| Ukrainian              | x86  | [uk_windows_10_enterprise_2015_ltsb_x86_dvd_6850935.dvp](https://zerofs.link/f/1baZVx7lBaTLLjZKh4x0LfHi6UpDVgxZ6miWboeMPe4xwzU/) |
+| Arabic                 | x64  | [ar_windows_10_enterprise_2015_ltsb_x64_dvd_6848420.dvp](https://zerofs.link/f/cvD7Mmcsje_yoH4zKuRDNwvgm1xyuObQhiN8Mb_YtpQ3nRg/) |
+| Arabic                 | x86  | [ar_windows_10_enterprise_2015_ltsb_x86_dvd_6848421.dvp](https://zerofs.link/f/Hv89upslUn79r1gTpom-lJ6_bGXPqN2ecB2deT7IjCOYd8o/) |
+| Bulgarian              | x64  | [bg_windows_10_enterprise_2015_ltsb_x64_dvd_6848422.dvp](https://zerofs.link/f/Zw0eEWoNX4tNzbWZRqFGiE5JsdhM0RT9BE1poCQN252Q_dc/) |
+| Bulgarian              | x86  | [bg_windows_10_enterprise_2015_ltsb_x86_dvd_6848424.dvp](https://zerofs.link/f/MKRGC_w0pwQ50OO2MsvwY1kvHxcWeZruvRRvK78hHeKemho/) |
+| Chinese-Simplified     | x64  | [cn_windows_10_enterprise_2015_ltsb_x64_dvd_6848425.dvp](https://zerofs.link/f/OEX8NMRuXz-AKgqSyFAD7WXkPVklESjjab0tdzlykC8zpsE/) |
+| Chinese-Simplified     | x86  | [cn_windows_10_enterprise_2015_ltsb_x86_dvd_6848426.dvp](https://zerofs.link/f/7Ggy9kPp5DVNS8zoG0lwYPwcPsbl_R1NuqReHlg9WgL0LEs/) |
+| Czech                  | x64  | [cs_windows_10_enterprise_2015_ltsb_x64_dvd_6848435.dvp](https://zerofs.link/f/U8nadnLfDmzWFfbnzYTHPqQoRai0M-ScUm-zkrBLqrd48kc/) |
+| Czech                  | x86  | [cs_windows_10_enterprise_2015_ltsb_x86_dvd_6848437.dvp](https://zerofs.link/f/h6lROYnDuwU0WzKSNDP4TihJkzRP2zDO3M-aANBjeumbsGo/) |
+| Danish                 | x64  | [da_windows_10_enterprise_2015_ltsb_x64_dvd_6848440.dvp](https://zerofs.link/f/0NxxoMj51GRVbu69UyJCmMHc-mhJn5JlOYUMgJ8Id2-Fp2Y/) |
+| Danish                 | x86  | [da_windows_10_enterprise_2015_ltsb_x86_dvd_6848441.dvp](https://zerofs.link/f/7ifjC329UUe8VcFbdgRrxN3qXx3uWODDN79Fsf4tCWp7i6I/) |
+| German                 | x64  | [de_windows_10_enterprise_2015_ltsb_x64_dvd_6848473.dvp](https://zerofs.link/f/E_ohmBAs-mWzx7vd1G3EtryoKObv46huG8p3CQKWdDfP9lo/) |
+| German                 | x86  | [de_windows_10_enterprise_2015_ltsb_x86_dvd_6848474.dvp](https://zerofs.link/f/ROXnySPdYbNdg1rD9xDF5yTHrLvKGU5REmvcwCNIuwVEg3E/) |
+| Greek                  | x64  | [el_windows_10_enterprise_2015_ltsb_x64_dvd_6848475.dvp](https://zerofs.link/f/G8xAv4qRyNnqccwDlL-_spxf5TRWIxKdPcd7IIFV2pstuck/) |
+| Greek                  | x86  | [el_windows_10_enterprise_2015_ltsb_x86_dvd_6848476.dvp](https://zerofs.link/f/yTu1cSKlTIqN9wbdDoRRWCFnRmWwuXGNEoy3kn-N544TpeQ/) |
+| English-United Kingdom | x64  | [en-gb_windows_10_enterprise_2015_ltsb_x64_dvd_6848456.dvp](https://zerofs.link/f/xpfEXFYi4h63SuyNnoUor9yNtCUR6iGQY3wZmxZMv9p1wiw/) |
+| English-United Kingdom | x86  | [en-gb_windows_10_enterprise_2015_ltsb_x86_dvd_6848457.dvp](https://zerofs.link/f/8cZ_VkjIrjubN0kFBBfs0dx1k9QPohmQfIzIOSMboLuxDpk/) |
+| Spanish                | x64  | [es_windows_10_enterprise_2015_ltsb_x64_dvd_6850876.dvp](https://zerofs.link/f/BPO6j2LERfsAFhLgJhYC1kLUl8OrHGny2B99TG9bxt4h_CA/) |
+| Spanish                | x86  | [es_windows_10_enterprise_2015_ltsb_x86_dvd_6850896.dvp](https://zerofs.link/f/lGidU-DIjelvRT4Mq0n8epCsV-XGKVnC5uG0qbArupyx3Us/) |
+| Spanish-Mexico         | x64  | [es-mx_windows_10_enterprise_2015_ltsb_x64_dvd_6850897.dvp](https://zerofs.link/f/pbUemExfQnbUbIACSYO9ehAtPbMsxVRccqNCdNITYLvmADk/) |
+| Spanish-Mexico         | x86  | [es-mx_windows_10_enterprise_2015_ltsb_x86_dvd_6850898.dvp](https://zerofs.link/f/V6NTVw08GpDQgChi2-JOSbYWFj_4jCuI0VaQnO4GOuKld-4/) |
+| Estonian               | x64  | [et_windows_10_enterprise_2015_ltsb_x64_dvd_6848458.dvp](https://zerofs.link/f/N-YziP7-iBSXMqpP2ba5uxMznnsTkYDT0nn1AhJ_47YlB3s/) |
+| Estonian               | x86  | [et_windows_10_enterprise_2015_ltsb_x86_dvd_6848460.dvp](https://zerofs.link/f/Q07OIm7YYSUakT_eelSYIU5uL2Cm0_jNfwLx3p0y0Gc_12E/) |
+| Finnish                | x64  | [fi_windows_10_enterprise_2015_ltsb_x64_dvd_6848462.dvp](https://zerofs.link/f/A6S7asNB7xKrrv1jiUE8KaQa52z2vxm7GuRHtQPvBF75saE/) |
+| Finnish                | x86  | [fi_windows_10_enterprise_2015_ltsb_x86_dvd_6848464.dvp](https://zerofs.link/f/tCn1ODUvarxE7eppGzLjTymVQWkqD3ApU1JC9BaeJ4fPtCM/) |
+| French                 | x64  | [fr_windows_10_enterprise_2015_ltsb_x64_dvd_6848466.dvp](https://zerofs.link/f/DJwwwOqTJy9dwEkTaFhNfQ308lBgwuj1S2BeGggRaHUPqJU/) |
+| French                 | x86  | [fr_windows_10_enterprise_2015_ltsb_x86_dvd_6848468.dvp](https://zerofs.link/f/pmSXDHfOztgLHAzrK5iTjR2n5BIcum8marCbgzhHfZ2H-Ac/) |
+| French-Canada          | x64  | [fr-ca_windows_10_enterprise_2015_ltsb_x64_dvd_6848470.dvp](https://zerofs.link/f/4TF_u6jcgYFzIJvQWfquOfEWmFBPalsOHNQb9-3RniFMg4Y/) |
+| French-Canada          | x86  | [fr-ca_windows_10_enterprise_2015_ltsb_x86_dvd_6848472.dvp](https://zerofs.link/f/Fe-8Rf1RR4PNMgBiW0jA363aE3HDrv2lnES1Z2koV7BDecE/) |
+| Hebrew                 | x64  | [he_windows_10_enterprise_2015_ltsb_x64_dvd_6848477.dvp](https://zerofs.link/f/kyN95hTyxbdbPYwsM3NtfIUEohm7QMhBJCDm4p4CuDevXiE/) |
+| Hebrew                 | x86  | [he_windows_10_enterprise_2015_ltsb_x86_dvd_6850760.dvp](https://zerofs.link/f/PD3xF35Kzly6M_Z226DzAenqwNmA-n8ZVF0zpQ4kS2Ykt-k/) |
+| Chinese-Hong Kong SAR  | x64  | [hk_windows_10_enterprise_2015_ltsb_x64_dvd_6848427.dvp](https://zerofs.link/f/MaaAZiH4WCgBVhhjb7ZSccJfY4SQwyp0uPNS0DA5Z-YYQ_o/) |
+| Chinese-Hong Kong SAR  | x86  | [hk_windows_10_enterprise_2015_ltsb_x86_dvd_6848428.dvp](https://zerofs.link/f/LskCh0mORtq2yJtf5oEAxIDNR9nr0ttGGQj3iCU6kZBXg2A/) |
+| Croatian               | x64  | [hr_windows_10_enterprise_2015_ltsb_x64_dvd_6848433.dvp](https://zerofs.link/f/X9XM7PepdQVBNyg2CNopm3PS8wiYE6NyxxgXS3DAbtaMqnQ/) |
+| Croatian               | x86  | [hr_windows_10_enterprise_2015_ltsb_x86_dvd_6848434.dvp](https://zerofs.link/f/53qWIOZcTricOwaep0x4R6DB2EvIT_liZqneIHXwConJ8aY/) |
+| Hungarian              | x64  | [hu_windows_10_enterprise_2015_ltsb_x64_dvd_6850770.dvp](https://zerofs.link/f/z9a_r4PwfGB4TW3LJ3vMRfNwtSzPWEIvpkkEHWtERsj2fbk/) |
+| Hungarian              | x86  | [hu_windows_10_enterprise_2015_ltsb_x86_dvd_6850771.dvp](https://zerofs.link/f/vAN4sIbgWERqc1SWLq38F-P6dtBOL8DM7xfLaxek5AkNcRY/) |
+| Italian                | x64  | [it_windows_10_enterprise_2015_ltsb_x64_dvd_6850772.dvp](https://zerofs.link/f/jm4-Fhj_9edETb-TAGs1BBX74xONVzN97Au5iNFyOenCVhc/) |
+| Italian                | x86  | [it_windows_10_enterprise_2015_ltsb_x86_dvd_6850773.dvp](https://zerofs.link/f/2_Z7nVon3P6e8e80YnlrFRqZT95DPNBtgPnHZstFT9SmvIU/) |
+| Japanese               | x64  | [ja_windows_10_enterprise_2015_ltsb_x64_dvd_6850774.dvp](https://zerofs.link/f/iE6Vx4rD6MWD6LgDJDsq7AuI5xULu0bS9yFvc5pcLa2ld1s/) |
+| Japanese               | x86  | [ja_windows_10_enterprise_2015_ltsb_x86_dvd_6850775.dvp](https://zerofs.link/f/CZhstWQFSPkyhCgzhP32WXznPmLyoCkx9f1hCykocK4_nrg/) |
+| Korean                 | x64  | [ko_windows_10_enterprise_2015_ltsb_x64_dvd_6850776.dvp](https://zerofs.link/f/RHFzaHjYDZcUMR-tZu5YBurzgOTQqwXCIZXpRCksZOrg4_w/) |
+| Korean                 | x86  | [ko_windows_10_enterprise_2015_ltsb_x86_dvd_6850777.dvp](https://zerofs.link/f/dzPk8IvZgB6Ex4oS5xRHwcIwM8Wdy91Z4eRXRP8E-uCC090/) |
+| Lithuanian             | x64  | [lt_windows_10_enterprise_2015_ltsb_x64_dvd_6850780.dvp](https://zerofs.link/f/LQTzxtNsD6DHoegdb7SmNtnrLCPymaYvkBdFCKlgRt3G7Q8/) |
+| Lithuanian             | x86  | [lt_windows_10_enterprise_2015_ltsb_x86_dvd_6850781.dvp](https://zerofs.link/f/_qBmUE19vEQM0MKatgXp6R-SKq-EMEDZB97Lr_nRHNRMpIQ/) |
+| Latvian                | x64  | [lv_windows_10_enterprise_2015_ltsb_x64_dvd_6850778.dvp](https://zerofs.link/f/tinkwO4ssDdJdhYvJogGkHy7EyWtqf4rwuVjeD_CR5qUvfM/) |
+| Latvian                | x86  | [lv_windows_10_enterprise_2015_ltsb_x86_dvd_6850779.dvp](https://zerofs.link/f/HmteRVtYXLzs_PQ3qjLVM5VTPzL24jnLI-XeQCwauyrHfpQ/) |
+| Norwegian-Bokmal       | x64  | [nb_windows_10_enterprise_2015_ltsb_x64_dvd_6850782.dvp](https://zerofs.link/f/FUehV9Q-4fRMmE5i83DBj-op5iJ0qdbr1Xi9B_Qzh-rpf9o/) |
+| Norwegian-Bokmal       | x86  | [nb_windows_10_enterprise_2015_ltsb_x86_dvd_6850783.dvp](https://zerofs.link/f/lYSydMFZr9ZsJ4rh6LZAwnhwtDSOzYUT6XG3Dg7IfP3_gvI/) |
+| Dutch                  | x64  | [nl_windows_10_enterprise_2015_ltsb_x64_dvd_6848442.dvp](https://zerofs.link/f/1zhEPsofwt2jRmiURPViBsqZIuqsiQ94SQrYPkoLAK7xryU/) |
+| Dutch                  | x86  | [nl_windows_10_enterprise_2015_ltsb_x86_dvd_6848443.dvp](https://zerofs.link/f/XQ3D7XNjW8QPzAPUV8ca5g3PrZ6iWLqmq8NB3tPqHxGH8CE/) |
+| Polish                 | x64  | [pl_windows_10_enterprise_2015_ltsb_x64_dvd_6850784.dvp](https://zerofs.link/f/aKPvOZqQHCZ2c7U_5r1M7vjWZp9diwmE4kxhHDwB-hqx7v4/) |
+| Polish                 | x86  | [pl_windows_10_enterprise_2015_ltsb_x86_dvd_6850785.dvp](https://zerofs.link/f/AoKM9xNwy_YrCu5rvrm7WGjTt0483n_We_m5JGp3oy4nCTA/) |
+| Portuguese-Portugal    | x64  | [pp_windows_10_enterprise_2015_ltsb_x64_dvd_6850808.dvp](https://zerofs.link/f/GyryFE3x0BxkLPeQ6YM1ky3AqBkiLsfvPR8jYDQuOgIwgd8/) |
+| Portuguese-Portugal    | x86  | [pp_windows_10_enterprise_2015_ltsb_x86_dvd_6850818.dvp](https://zerofs.link/f/uaH1wdpMSxvxfM9erPaPX2p5_zYxCtsvyZV5sT4iYmx9yYw/) |
+| Portuguese-Brazil      | x64  | [pt_windows_10_enterprise_2015_ltsb_x64_dvd_6850787.dvp](https://zerofs.link/f/uO8MVLmerLgltCfSAikD_tdMp8dyjw5O3hUc-vPCDVBgVsQ/) |
+| Portuguese-Brazil      | x86  | [pt_windows_10_enterprise_2015_ltsb_x86_dvd_6850798.dvp](https://zerofs.link/f/0pQIMV1x7lYwddoG2aB_dqqGbmpKGr5BDoeETsgAaBhItmA/) |
+| Romanian               | x64  | [ro_windows_10_enterprise_2015_ltsb_x64_dvd_6850828.dvp](https://zerofs.link/f/OilfdRAEsekPMejZ-iGXeQ8KLajP1AXEFQsTtAB40fqzNrY/) |
+| Romanian               | x86  | [ro_windows_10_enterprise_2015_ltsb_x86_dvd_6850837.dvp](https://zerofs.link/f/LMPbeJ-zsvSRBdtydeZqCWvnz3L21JOEHhnd5dooN_u0ed8/) |
+| Russian                | x64  | [ru_windows_10_enterprise_2015_ltsb_x64_dvd_6850847.dvp](https://zerofs.link/f/yyWRBDFxAygWKO2ashG9CpQVyGxb7bp-VnXrLSByDEuEhs8/) |
+| Russian                | x86  | [ru_windows_10_enterprise_2015_ltsb_x86_dvd_6850858.dvp](https://zerofs.link/f/rybdg4ZsPnEMKb35W_yojMMIjfyJp-4eiBeARHsXOmelMUk/) |
+| Slovak                 | x64  | [sk_windows_10_enterprise_2015_ltsb_x64_dvd_6850870.dvp](https://zerofs.link/f/nY866OmICVdy7WYaD_KTCkhNjaNEzmVKXMaWw6qg9U51TjY/) |
+| Slovak                 | x86  | [sk_windows_10_enterprise_2015_ltsb_x86_dvd_6850871.dvp](https://zerofs.link/f/q9RhAgimWUOV4sE5FCp37NdR8chKwNpsxS2M9J3Nyd9vZ_8/) |
+| Slovenian              | x64  | [sl_windows_10_enterprise_2015_ltsb_x64_dvd_6850872.dvp](https://zerofs.link/f/OhANvcF8fSO0r42_d0JRooE0EXOrn_kzJEZrsWyXqiDOnlo/) |
+| Slovenian              | x86  | [sl_windows_10_enterprise_2015_ltsb_x86_dvd_6850873.dvp](https://zerofs.link/f/yp0WGrAk-xH1cderCncVfr9mni-bK6MqfWmqgMKxLYGr_0g/) |
+| Serbian-Latin          | x64  | [sr-latn_windows_10_enterprise_2015_ltsb_x64_dvd_6850868.dvp](https://zerofs.link/f/n6RfCxOWAdsx3sGyT8DJTGQZ_YMSpPDuL8i1P6wryl4R4bE/) |
+| Serbian-Latin          | x86  | [sr-latn_windows_10_enterprise_2015_ltsb_x86_dvd_6850869.dvp](https://zerofs.link/f/BwJ_Dhr9pqvCOEENLZp-1kOyD86wSqEQs9A7zog5S8LwwK4/) |
+| Swedish                | x64  | [sv_windows_10_enterprise_2015_ltsb_x64_dvd_6850899.dvp](https://zerofs.link/f/h8Q7YK3ArDbkA9dVnYYGErovqbcC5cR6_s3YbKgzT9NaBMI/) |
+| Swedish                | x86  | [sv_windows_10_enterprise_2015_ltsb_x86_dvd_6850900.dvp](https://zerofs.link/f/3UGZyouuzD9I936pjUZkG6dQELzSnD0565jaLXM0jTxWvS0/) |
+| Thai                   | x64  | [th_windows_10_enterprise_2015_ltsb_x64_dvd_6850901.dvp](https://zerofs.link/f/XKhhcrk8ZiPcAIgWEKM_Se3uNIK4anLtYJiIj6E7gsHxTt8/) |
+| Thai                   | x86  | [th_windows_10_enterprise_2015_ltsb_x86_dvd_6850902.dvp](https://zerofs.link/f/nPw39fgseIlnRcnLFQ5hQeRcurwJgxPARwG9__aHIqHBCUI/) |
+| Turkish                | x64  | [tr_windows_10_enterprise_2015_ltsb_x64_dvd_6850904.dvp](https://zerofs.link/f/zAIUCipKeGeneHnKwrrxOZVSGjIt3UCURX3NeLa5SMzKirc/) |
+| Turkish                | x86  | [tr_windows_10_enterprise_2015_ltsb_x86_dvd_6850915.dvp](https://zerofs.link/f/5gNk4sBoLVqzzhdvequkjL3PQa5ZPvsKbi6tXRMOGO7p_JQ/) |
+| Chinese-Traditional    | x64  | [tw_windows_10_enterprise_2015_ltsb_x64_dvd_6848430.dvp](https://zerofs.link/f/hMMiIGbZBIX7HkeK1W97Vt3rnmonqNeNe9t8wZCzzK9nq2M/) |
+| Chinese-Traditional    | x86  | [tw_windows_10_enterprise_2015_ltsb_x86_dvd_6848432.dvp](https://zerofs.link/f/tQ8hvlh_SWLlZKT0fDVAQnf5o1MUkJUCW0ELCIrd7J51vEw/) |
+| Ukrainian              | x64  | [uk_windows_10_enterprise_2015_ltsb_x64_dvd_6850925.dvp](https://zerofs.link/f/apajT6anRo9hLyB_fmLt2iuK3798udqfjDOMWXf8b7sYM80/) |
+| Ukrainian              | x86  | [uk_windows_10_enterprise_2015_ltsb_x86_dvd_6850935.dvp](https://zerofs.link/f/8Z0slwpT8iaYWVlcgcW7a0mrAjO4ygXF1BgZjHK_cZTmzgw/) |
 
 </TabItem>
 
